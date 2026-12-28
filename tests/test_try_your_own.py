@@ -163,3 +163,11 @@ def test_page_limit_is_shared_between_documents() -> None:
 
     assert fair_page_counts([50, 2, 20], 12) == [5, 2, 5]
     assert fair_page_counts([3, 1], 30) == [3, 1]
+
+
+def test_notebook_and_package_pin_the_transformers_version_patram_needs():
+    """Newer transformers versions cannot load Patram 1.5 (seen on Kaggle, 28 Dec 2026)."""
+    root = Path(__file__).resolve().parents[1]
+    notebook = next(p for p in (root / "notebooks/try_your_own.ipynb", root / "probe/kaggle/try_your_own.ipynb") if p.is_file())
+    assert "transformers==4.57.6" in notebook.read_text(encoding="utf-8")
+    assert "transformers==4.57.6" in (root / "pyproject.toml").read_text(encoding="utf-8")
