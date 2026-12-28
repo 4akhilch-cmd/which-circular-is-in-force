@@ -35,4 +35,9 @@
 | Markdown, whole page | 45.0% (34.6 to 55.9) | 0.0% | 67.5% |
 | Markdown, page cut in two halves | 42.5% (32.3 to 53.4) | 2.9% | 65.0% |
 
+## Our lead in small steps, resampling the 8 topics
+
+- Over Plain search: 41.2 points (34.6 to 47.4)
+- Over Newest match (best setting): 12.5 points (7.3 to 17.6)
+
 The same small steps on the first test, which they were written after: 95.8% correct, 0.0% outdated.

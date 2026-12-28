@@ -4,7 +4,7 @@
 
 ## Problem
 
-A compliance officer at a small bank or lender asks, "What is the limit today?" The answer sits in a stack of scanned circulars, and several of them give a different number, because each new circular replaces an older one. Ordinary document search returns whichever page matches the words best. That is often a rule that no longer applies. So the system must read the page correctly, then answer only from the version in force on that date.
+A compliance officer at a small bank or lender asks, "What is the limit today?" The answer sits in a stack of scanned circulars, and several of them give a different number, because each new circular replaces an older one. Ordinary document search returns whichever page matches the words best. That is often a rule that no longer applies. So the system must read the page correctly, then set aside the versions already replaced on that date.
 
 ## Approach
 
@@ -47,7 +47,7 @@ No public benchmark we found tests replaced documents, so we wrote three sets of
 
 **How we got there.** On the first test (120 questions, 40 circulars) a simple rule-based answer step scored 94.2% with the filter and 27.5% without, but only after we fixed problems that test had shown (72.5% before). On a second, unseen test (100 questions, 30 circulars) that step fell to 39.0%, while Patram writing the answer in one step got 66.0% with the filter and 43.0% without. We studied those mistakes, wrote the small steps, froze them, and made the third test. Brackets show the 95% range; outdated answers are counted over questions that have an answer.
 
-**Is linking better than taking the newest matching circular?** Yes, but only for "what changed?". On the third test, with the same small steps, ours got 83.8% and the newest match 71.2% at its best setting (a 12.5-point lead, 5.0 to 21.2). The whole lead comes from "what changed?" (11 of 16 against 0), because the newest match has no link to the older rule. On all other questions the two were level.
+**Is linking better than taking the newest matching circular?** Yes, but only for "what changed?". On the third test, with the same small steps, ours got 83.8% and the newest match 71.2% at its best setting (a 12.5-point lead, 5.0 to 21.2; about 7 to 18 if we resample the eight topics instead of the questions). The whole lead comes from "what changed?" (11 of 16 against 0), because the newest match has no link to the older rule. On all other questions the two were level.
 
 **Why the reader matters here.** On one poor scan Tesseract read circular MFCA/2025/CIR/003 as "MFCA202$C R00)" and 10.0% as 100%. Patram read both correctly. If the number is garbled, the replacement link is lost and the filter has nothing to work with. Patram slips too: it read "INR 40 lakh" as "RIR 40 lakhs".
 
@@ -70,6 +70,7 @@ Eight more paragraphs are left out because our parser cannot apply them; countin
 
 - **About one answer in six is wrong on new questions.** "What changed?" is weakest (11 of 16 right), then Hindi (9 of 12).
 - **The simple answer step does not transfer.** It got 39.0% on the second test and 3% to 6% on MMLongBench-Doc. The live demo uses it, on the first test's circulars.
+- **Partial amendments.** Both circulars stay in force, so search can pick the older one. Two third-test answers quoted a 2023 rule (9 months, 8%) that a 2026 circular had changed (6 months, 5%).
 - **Unfamiliar numbering.** Links are found for RBI-style and ORG/YEAR/CODE/NUMBER references. Others get plain search.
 - **Limits of the tests.** All three of our sets are fictional, and an AI tool wrote the second and third. We chose settings on the first. The 27 public documents were chosen within a 600-page limit, which favours shorter ones.
 

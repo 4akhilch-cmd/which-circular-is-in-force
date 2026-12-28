@@ -25,6 +25,30 @@ _ISO_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 _FENCE_RE = re.compile(r"```[a-zA-Z]*\s*|\s*```")
 _REPLACED_WITHOUT_VALUE_RE = re.compile(r"\s*\(replaced [^)\d]*\)$")
 
+_WORD_RE = re.compile(r"[a-z]{3,}")
+# Words that shape a question but say nothing about its subject.
+_QUESTION_WORDS = frozenset(
+    """
+    about accounts according all allowed amount and any apply applicable are ask authority before
+    borrower can cap change changed changes circular circulars could current currently date
+    day did does each for force from full get give given had has have how into its latest let limit loan loans
+    many max maximum may mean min minimum much must need new newest now old older one per please present previous
+    ratio regulator replaced required requirement rule rules say send set should show some tell than that the
+    their them then there these they this today under until used using value was were what when where which who
+    will with would you your rupees inr rate percent percentage number
+    keep hold holds held send store money amounts people person someone customer customers bank banks user users
+    allow permitted possible right upto more less than only time times long often happens happen know want
+    new latest updated update revised revision standard fixed level ceiling cap mandatory compulsory
+    """.split()
+)
+
+
+def missing_subject_words(question: str, page_text: str) -> list[str]:
+    """List the question's subject words that the cited page never mentions."""
+    stems = {word[:5] for word in _WORD_RE.findall(page_text.lower())}
+    words = dict.fromkeys(_WORD_RE.findall(question.lower()))
+    return [word for word in words if word not in _QUESTION_WORDS and word[:5] not in stems]
+
 
 def _clean_inline(text: str) -> str:
     cleaned = _FENCE_RE.sub("", text or "").strip()
@@ -139,6 +163,23 @@ def _format_answer_block(
     return block
 
 
+def _refuse_if_off_topic(
+    res: AnswerResult, question: str, store: CacheStore, language: str
+) -> tuple[AnswerResult, list[str]]:
+    """Turn an answer into "not found" when its page never mentions what was asked about.
+
+    The word check runs on English questions only: translated Hindi leaves too many stray words.
+    """
+    if res.is_not_found or not res.citations:
+        return res, []
+    page = store.get("patram_markdown", res.citations[0].page_id)
+    page_text = f"{res.evidence} {page.text if page else ''}"
+    missing = missing_subject_words(question, page_text) if language == "en" else []
+    if not missing and any(ch.isdigit() for ch in res.answer):
+        return res, []
+    return AnswerResult(answer="not found", is_not_found=True), missing
+
+
 def ask_live(
     question: str,
     as_of: str | None = None,
@@ -180,6 +221,9 @@ def ask_live(
         page_quality=None,
     )
 
+    res_plain, _ = _refuse_if_off_topic(res_plain, english_q, rt.store, language)
+    res_inforce, missing_words = _refuse_if_off_topic(res_inforce, english_q, rt.store, language)
+
     primary_cit = (
         res_inforce.citations[0]
         if res_inforce.citations
@@ -211,6 +255,7 @@ def ask_live(
         "as_of": as_of_date.isoformat() if as_of_date else None,
         "plain": _format_answer_block(res_plain, rt.chain, as_of_date, include_replaced=False),
         "inforce": _format_answer_block(res_inforce, rt.chain, as_of_date, include_replaced=True),
+        "missing_words": missing_words,
         "chain": chain_items,
         "page_image": page_image,
         "patram_text": clean_page_read(patram_pt.text) if patram_pt else "",

@@ -344,7 +344,7 @@
       margin: 0;
       flex: 0 1 25rem;
     }
-    .head-result div { flex: 0 1 11.5rem; min-width: 0; }
+    .head-result div { flex: 0 1 9.5rem; min-width: 0; }
     .head-result dt { font-size: 1rem; line-height: 1.35; color: var(--brand-sub); }
     .head-result dd { margin: 0; font-size: 2.6rem; font-weight: 800; line-height: 1.1; }
     .head-result div:first-child dd { color: #ffc27a; }
@@ -936,16 +936,18 @@
       <p class="eyebrow">Patram Innovision Hackathon: Track 2, Read, then retrieve</p>
       <h1>Which Circular Is In Force?</h1>
       <p class="problem-line">
-        Ordinary search often quotes a rule that has been replaced. This one answers only from what is in force, and shows the page.
+        Ordinary search often quotes a rule that has been replaced. This one filters out replaced circulars and shows the page behind each answer.
       </p>
       <p class="head-links">
+        <a href="https://youtu.be/LsI5ucyCZi8">Video (under 3 min)</a>
         <a href="https://github.com/4akhilch-cmd/which-circular-is-in-force">Code</a>
         <a href="https://github.com/4akhilch-cmd/which-circular-is-in-force/blob/main/docs/WRITEUP.pdf">Two-page write-up</a>
         <a href="https://github.com/4akhilch-cmd/which-circular-is-in-force/blob/main/notebooks/try_your_own.ipynb">Try your own documents</a>
       </p>
       </div>
       <dl class="head-result">
-        <div><dd>84%</dd><dt>right, using only rules in force</dt></div>
+        <div><dd>84%</dd><dt>right on new questions, replaced rules filtered out</dt></div>
+        <div><dd>71%</dd><dt>right if you just take the newest match</dt></div>
         <div><dd>43%</dd><dt>right with ordinary search</dt></div>
       </dl>
     </div>
@@ -976,7 +978,7 @@
         <div id="sample-questions" class="sample-row"></div>
       </div>
       <p class="metrics-sub" style="margin-top:0.65rem;">
-        Searches 40 fictional circulars that Patram 1.5 has read. To run without a GPU, this page picks the answer with a simple rule. With Patram writing the answers, 84% of 80 new questions were right (see results below).
+        Searches 40 fictional circulars that Patram 1.5 has read. To run without a GPU, this page picks the answer with a simple rule. That rule got 45% of our 80 new questions right; with Patram writing the answers it was 84% (see results below).
       </p>
     </section>
 
@@ -1037,9 +1039,9 @@
     <nav class="section-card abilities" aria-labelledby="abilities-heading">
       <h2 id="abilities-heading">What it does, and what we measured</h2>
       <ul class="ability-grid">
-        <li><a href="#third-test"><strong>Answers only from rules in force</strong>84% right on 80 new questions, against 43% for ordinary search.</a></li>
+        <li><a href="#third-test"><strong>Filters out replaced rules</strong>84% right on 80 new questions, 71% for the newest match, 43% for ordinary search. The gain over newest match is all in “what changed?”.</a></li>
         <li><a href="#rbi-demo-panel"><strong>Reads worn scans of real RBI rules</strong>72 of 78 changed paragraphs right, against 2 with Tesseract.</a></li>
-        <li><a href="#third-browser"><strong>Cites the page, or says "not found"</strong>All 12 questions with no answer got "not found". Read all 80 answers.</a></li>
+        <li><a href="#third-browser"><strong>Cites the page, or says "not found"</strong>With Patram answering, all 12 questions with no answer got "not found". Read all 80 answers.</a></li>
         <li><a href="#ask-panel"><strong>Takes questions in Hindi and Hinglish</strong>88% and 81% right over English circulars, on our first test.</a></li>
         <li><a href="#best-way"><strong>Shows how best to use Patram’s output</strong>Markdown, whole pages: 64% of needed pages found, 56% to 59% with smaller pieces.</a></li>
         <li><a href="https://github.com/4akhilch-cmd/which-circular-is-in-force/blob/main/notebooks/try_your_own.ipynb"><strong>Works on your own documents</strong>A Kaggle notebook reads your PDFs with Patram and answers with the page.</a></li>
@@ -1826,14 +1828,17 @@
               "इस प्रश्न के लिए कोई मिलान परिपत्र नहीं मिला।"
             );
           } else {
-            setAskStatus("No matching circular was found for that question.", "warn");
+            const missing = (payload.missing_words || []).map((w) => "“" + w + "”").join(", ");
+            setAskStatus(missing
+              ? "Not found: the closest page never mentions " + missing + "."
+              : "No matching circular was found for that question.", "warn");
           }
         } else {
           setAskStatus("", "");
         }
       }
 
-      // 4 clickable English sample questions + 2 Hindi sample chips (plain and with date)
+      // 4 clickable English sample questions + 2 Hindi ones (plain and with date) + 1 the circulars cannot answer
       data.examples.slice(0, 4).forEach(function (ex) {
         const btn = document.createElement("button");
         btn.type = "button";
@@ -1847,15 +1852,16 @@
         sampleContainer.appendChild(btn);
       });
 
-      const hindiSamples = [
+      const moreSamples = [
         "डिजिटल वॉलेट प्रति लेन-देन सीमा क्या है?",
-        "27 अप्रैल 2022 को डिजिटल वॉलेट की सीमा क्या थी?"
+        "27 अप्रैल 2022 को डिजिटल वॉलेट की सीमा क्या थी?",
+        "What is the wallet limit for minors?"
       ];
-      hindiSamples.forEach(function (qText) {
+      moreSamples.forEach(function (qText) {
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className = "sample-chip";
-        btn.lang = "hi";
+        if (/[^\x00-\x7f]/.test(qText)) btn.lang = "hi";
         btn.textContent = qText;
         btn.addEventListener("click", function () {
           askInput.value = qText;

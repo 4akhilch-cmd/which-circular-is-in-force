@@ -10,6 +10,7 @@ It also compares the forms Patram can return a page in, and a page read in two h
 from __future__ import annotations
 
 import json
+import random
 import sys
 from pathlib import Path
 
@@ -20,6 +21,7 @@ from score_newest import CLOSENESS, READERS, score_reader  # noqa: E402
 from score_steps import run as score_steps  # noqa: E402
 from score_unseen import patram_answers, table  # noqa: E402
 
+from inforce.eval.metrics import is_answer_correct  # noqa: E402
 from inforce.eval.runner import load_corpus_and_questions  # noqa: E402
 from inforce.readers.cached import CacheStore  # noqa: E402
 
@@ -50,6 +52,33 @@ def small_steps(reader: str) -> dict[str, dict]:
     return {name: score_steps(CORPUS, CACHE, use_filter, reader=reader) for name, use_filter in FILTERS}
 
 
+def lead_by_topic(ours: list, other: list, draws: int = 10_000) -> dict:
+    """95% range of our lead when whole topics are resampled, since questions on one topic are related."""
+    topics: dict[str, list[int]] = {}
+    for (question, answer), (_, rival) in zip(ours, other, strict=True):
+        topics.setdefault(question.chain_id, []).append(is_answer_correct(question, answer) - is_answer_correct(question, rival))
+    rng, names, leads = random.Random(0), sorted(topics), []
+    for _ in range(draws):
+        picked = [gap for name in rng.choices(names, k=len(names)) for gap in topics[name]]
+        leads.append(100 * sum(picked) / len(picked))
+    leads.sort()
+    gaps = [gap for values in topics.values() for gap in values]
+    return {
+        "topics": len(names),
+        "lead_points": round(100 * sum(gaps) / len(gaps), 1),
+        "range": [round(leads[int(0.025 * draws)], 1), round(leads[int(0.975 * draws) - 1], 1)],
+    }
+
+
+def topic_leads() -> dict[str, dict]:
+    """Our lead over plain search and over the newest match at its best setting."""
+    kept: dict[str, list] = {"ours": [], "Plain search": [], "Newest match (best setting)": []}
+    score_steps(CORPUS, CACHE, True, keep=kept["ours"])
+    score_steps(CORPUS, CACHE, False, keep=kept["Plain search"])
+    score_steps(CORPUS, CACHE, True, closeness=0.5, keep=kept["Newest match (best setting)"])
+    return {name: lead_by_topic(kept["ours"], answers) for name, answers in kept.items() if name != "ours"}
+
+
 def main() -> None:
     corpus, questions = load_corpus_and_questions(CORPUS)
     store = CacheStore.load(CACHE)
@@ -66,10 +95,13 @@ def main() -> None:
         if len(store.records.get(reader, {})) == len(corpus["pages"])
     }
     first = score_steps(*FIRST, True)
-    OUT.with_suffix(".json").write_text(json.dumps({"readers": readers, "formats": formats, "first_test_small_steps": first}, indent=1), encoding="utf-8")
+    by_topic = topic_leads()
+    topic_lines = "\n".join(f"- Over {name}: {r['lead_points']} points ({r['range'][0]} to {r['range'][1]})" for name, r in by_topic.items())
+    OUT.with_suffix(".json").write_text(json.dumps({"readers": readers, "formats": formats, "first_test_small_steps": first, "lead_by_topic": by_topic}, indent=1), encoding="utf-8")
     text = (
         f"# Third test: {len(questions)} new questions, {corpus['meta']['num_circulars']} new circulars\n\n{table(readers)}\n\n"
         f"## Which form should Patram return?\n\n{format_table(formats)}\n\n"
+        f"## Our lead in small steps, resampling the {len({q.chain_id for q in questions})} topics\n\n{topic_lines}\n\n"
         f"The same small steps on the first test, which they were written after: {first['correct_pct']}% correct, "
         f"{first['outdated_pct']}% outdated.\n"
     )

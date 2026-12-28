@@ -2,7 +2,7 @@
 
 **Ask a stack of scanned circulars a question and get the rule that applies today, with the page to prove it.**
 
-Regulators replace their own rules all the time. Ordinary document search does not know that, so it happily quotes a limit that was withdrawn two years ago. This project reads each page with **Patram 1.5**, works out which circular replaced which, and answers only from the ones in force on the date you ask about.
+Regulators replace their own rules all the time. Ordinary document search does not know that, so it happily quotes a limit that was withdrawn two years ago. This project reads each page with **Patram 1.5**, works out which circular replaced which, filters out the ones already replaced on the date you ask about, and answers from the rest.
 
 [**Try the live demo**](https://which-circular-is-in-force.vercel.app) · [**Watch the video (under 3 min)**](https://youtu.be/LsI5ucyCZi8) · [**Two-page write-up**](docs/WRITEUP.pdf) · Patram Innovision Hackathon, Track 2: Read, then retrieve
 
@@ -16,7 +16,7 @@ Read each page into **Markdown**, search it as **one whole page**, **drop replac
 | --- | --- | --- |
 | Output format | Markdown | 94.2% correct, against 74.2% for plain OCR text and 50.8% for JSON (first test, answers picked by simple rules, not by Patram) |
 | How to split pages | Keep each page whole | 63.6% of needed pages in the best five results, against 56.0% to 58.9% for smaller pieces, which often repeat a page (public benchmark) |
-| Which documents to search | Only those in force | **83.8% correct, against 42.5%** when searching everything (80 new questions, our third test) |
+| Which documents to search | Only those in force | **83.8% correct**, against 71.2% for simply taking the newest match and 42.5% for searching everything (80 new questions, our third test). The gain over newest match is all in "what changed?": 11 of 16 against 0 |
 | Who writes the answer | Patram, one page at a time | **83.8%** in small steps, 68.8% in one step, 45.0% with simple rules (third test) |
 
 **Whole pages or cut pages, and HTML.** Cutting each page in two took twice as long and got 42.5%, against 45.0% for whole pages (third test, simple answer step), which could be chance. HTML took about 85 seconds a page, against 18 for Markdown, so we stopped after 6 of 34 pages and have no score for it.
@@ -29,7 +29,7 @@ Read each page into **Markdown**, search it as **one whole page**, **drop replac
 | "chunking strategies" | Five ways to split a page, on a public benchmark ([finding 1](#what-we-found)) |
 | "whole-page versus cropped parsing" | Whole pages against pages cut in two (above) |
 | "retrieval over tables and charts" | Scored by type of evidence ([`results/chunking.md`](results/chunking.md)) |
-| "Cite source pages and say 'not found'" | Every answer names its document and page. All 12 third-test questions with no answer got "not found" |
+| "Cite source pages and say 'not found'" | Every answer names its document and page. With Patram answering, all 12 third-test questions with no answer got "not found" (plain search did too). The live demo says "not found" when the page never mentions what you asked about |
 | "Indian-language questions over English documents" | Hindi 87.5% and Hinglish 80.8% on the first test ([finding 4](#what-we-found)) |
 | "compare with at least one other document-reading approach" | Tesseract and Docling |
 | Tested on your own documents | [A Kaggle notebook](notebooks/try_your_own.ipynb) for your PDFs or images |
@@ -103,6 +103,8 @@ The first test has 120 questions over 40 circulars and uses the simple answer st
 
 **Read the 94.2% with care.** We fixed several problems after reading the failures of this same test. Before those fixes it scored 72.5%. That is why we made the other two.
 
+**The 80 questions cover only eight topics, so they are not independent.** Resampling whole topics instead of questions, the lead over plain search is 41 points (about 35 to 47) and over the newest match 12.5 (about 7 to 18). With eight topics these ranges are rough.
+
 Brackets show the 95% range. Outdated answers are counted over the questions that have an answer (68, 85 and 102).
 
 **Is linking better than taking the newest matching circular?** Yes, but only for "what changed?". On the third test, with the same small steps, ours got 83.8% and the newest match 71.2% at its best setting (a 12.5-point lead, 5.0 to 21.2). The whole lead comes from "what changed?" (11 of 16 against 0), because the newest match has no link to the older rule. On all other questions the two were level. The first two tests, with the simple answer step, showed the same (75.0% against 94.2%, 35.0% against 39.0%). See [`results/third.md`](results/third.md), [`results/newest.md`](results/newest.md) and [`results/unseen.md`](results/unseen.md).
@@ -169,6 +171,8 @@ There is also `inforce clause`, for amendments that change a single paragraph fr
 
 - **About one answer in six is wrong on new questions.** "What changed?" is weakest (11 of 16 right on the third test), then Hindi (9 of 12).
 - **The simple answer step does not transfer.** It got 39.0% on the second test and about 3% to 6% on MMLongBench-Doc. The live demo uses it, on the first test's circulars.
+- **An amendment that changes part of a circular.** Both circulars stay in force, so search can pick the older one. On the third test Patram read the 2026 change correctly (6 months, 5%), but two answers quoted the 2023 circular it changed (9 months, 8%). `inforce clause` handles such changes for RBI-style paragraphs; it is not joined to question answering yet.
+- **Refusing in the live demo.** It checks the subject words of English questions only. A Hindi question about something the circulars never cover can still get an answer.
 - **Misread currency.** Patram sometimes reads "INR" as "RIR". The demo includes one of these, labelled.
 - **All three of our tests are fictional.** An AI tool wrote the second and third. We chose settings and made fixes on the first, and studied mistakes on the second.
 - **The public test is a sample.** The 27 documents were picked within a 600-page limit, which favours shorter ones.

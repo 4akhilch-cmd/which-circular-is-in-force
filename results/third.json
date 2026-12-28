@@ -992,5 +992,23 @@
     18
    ]
   }
+ },
+ "lead_by_topic": {
+  "Plain search": {
+   "topics": 8,
+   "lead_points": 41.2,
+   "range": [
+    34.6,
+    47.4
+   ]
+  },
+  "Newest match (best setting)": {
+   "topics": 8,
+   "lead_points": 12.5,
+   "range": [
+    7.3,
+    17.6
+   ]
+  }
  }
 }
