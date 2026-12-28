@@ -31,6 +31,10 @@ _REPLACED_WITHOUT_VALUE_RE = re.compile(r"\s*\(replaced [^)\d]*\)$")
 _HINDI_SUBJECTS = {
     "ब्याज": "interest", "byaj": "interest", "interest": "interest", "नाबालिग": "minors", "nabalig": "minors",
     "minor": "minors", "वरिष्ठ": "senior", "senior": "senior", "छात्र": "student", "student": "student",
+    "पेंशन": "pension", "pension": "pension", "किसान": "farmers", "kisan": "farmers", "महिला": "women", "mahila": "women",
+    "जीएसटी": "gst", "gst": "gst", "गृह": "home", "home": "home", "सोने": "gold", "sona": "gold", "gold": "gold",
+    "क्रिप्टो": "crypto", "crypto": "crypto", "पासपोर्ट": "passport", "passport": "passport", "यूपीआई": "upi", "upi": "upi",
+    "दैनिक": "daily", "रोज़": "daily", "roz": "daily", "प्रतिदिन": "daily",
 }
 _WORD_RE = re.compile(r"[a-z]{3,}")
 # Words that shape a question but say nothing about its subject.
@@ -213,7 +217,11 @@ def _refuse_if_off_topic(
     page = rt.store.get("patram_markdown", res.citations[0].page_id)
     page_text = f"{res.evidence} {page.text if page else ''}"
     if language != "en":
-        question = " ".join(english for hindi, english in _HINDI_SUBJECTS.items() if hindi in original.lower())
+        question = " ".join(
+            english
+            for word, english in _HINDI_SUBJECTS.items()
+            if re.search(rf"\b{word}s?\b" if word.isascii() else word, original.lower())
+        )
     missing = missing_subject_words(question, page_text, rt.common)
     if not missing and any(ch.isdigit() for ch in res.answer):
         return res, []
