@@ -980,20 +980,8 @@
       </p>
     </section>
 
-    <nav class="section-card abilities" aria-labelledby="abilities-heading">
-      <h2 id="abilities-heading">What it does, and what we measured</h2>
-      <ul class="ability-grid">
-        <li><a href="#third-test"><strong>Answers only from rules in force</strong>84% right on 80 new questions, against 43% for ordinary search.</a></li>
-        <li><a href="#rbi-demo-panel"><strong>Reads worn scans of real RBI rules</strong>72 of 78 changed paragraphs right, against 2 with Tesseract.</a></li>
-        <li><a href="#third-browser"><strong>Cites the page, or says "not found"</strong>All 12 questions with no answer got "not found". Read all 80 answers.</a></li>
-        <li><a href="#ask-panel"><strong>Takes questions in Hindi and Hinglish</strong>88% and 81% right over English circulars, on our first test.</a></li>
-        <li><a href="#best-way"><strong>Shows how best to use Patram’s output</strong>Markdown, whole pages: 64% of needed pages found, 56% to 59% with smaller pieces.</a></li>
-        <li><a href="https://github.com/4akhilch-cmd/which-circular-is-in-force/blob/main/notebooks/try_your_own.ipynb"><strong>Works on your own documents</strong>A Kaggle notebook reads your PDFs with Patram and answers with the page.</a></li>
-      </ul>
-    </nav>
-
     <!-- 2. TWO ANSWER CARDS WITH EXAMPLE PICKER BELOW -->
-    <section class="section-card" aria-labelledby="worked-heading" aria-live="polite">
+    <section id="answer-panel" class="section-card" aria-labelledby="worked-heading" aria-live="polite">
       <div class="question-bar">
         <div class="question-head">
           <p id="worked-heading" class="question-text">Loading worked example...</p>
@@ -1045,6 +1033,18 @@
         </p>
       </div>
     </section>
+
+    <nav class="section-card abilities" aria-labelledby="abilities-heading">
+      <h2 id="abilities-heading">What it does, and what we measured</h2>
+      <ul class="ability-grid">
+        <li><a href="#third-test"><strong>Answers only from rules in force</strong>84% right on 80 new questions, against 43% for ordinary search.</a></li>
+        <li><a href="#rbi-demo-panel"><strong>Reads worn scans of real RBI rules</strong>72 of 78 changed paragraphs right, against 2 with Tesseract.</a></li>
+        <li><a href="#third-browser"><strong>Cites the page, or says "not found"</strong>All 12 questions with no answer got "not found". Read all 80 answers.</a></li>
+        <li><a href="#ask-panel"><strong>Takes questions in Hindi and Hinglish</strong>88% and 81% right over English circulars, on our first test.</a></li>
+        <li><a href="#best-way"><strong>Shows how best to use Patram’s output</strong>Markdown, whole pages: 64% of needed pages found, 56% to 59% with smaller pieces.</a></li>
+        <li><a href="https://github.com/4akhilch-cmd/which-circular-is-in-force/blob/main/notebooks/try_your_own.ipynb"><strong>Works on your own documents</strong>A Kaggle notebook reads your PDFs with Patram and answers with the page.</a></li>
+      </ul>
+    </nav>
 
     <!-- 2B. REAL RBI RULES -->
     <section id="rbi-demo-panel" class="section-card" aria-labelledby="rbi-heading" hidden>
@@ -1226,6 +1226,7 @@
         </table>
       </div>
       <p class="bench-finding">Share of needed pages found in the best five results, searching all 27 documents of MMLongBench-Doc together. Docling did slightly better on questions about tables.</p>
+      <p class="bench-finding">Output format, on our first test with simple rules picking the answer: Markdown 94.2% correct, plain text 74.2%, JSON 50.8%.</p>
     </section>
 
     <!-- 7. PUBLIC BENCHMARK -->
@@ -1815,6 +1816,8 @@
         }
 
         renderLiveResult(payload);
+        const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        document.getElementById("answer-panel").scrollIntoView({ behavior: calm ? "auto" : "smooth", block: "nearest" });
         if (payload.inforce && payload.inforce.not_found) {
           if (payload.language === "hi" || payload.language === "hinglish") {
             setAskStatus(
