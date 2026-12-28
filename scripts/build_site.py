@@ -171,7 +171,7 @@ def build_site(
 
     # 8. Render/copy every corpus page image into site/assets/
     _render_all_corpus_assets(
-        corpus_path=corpus_src,
+        corpus_path=corpus_dst / "corpus.json",
         corpus_dir=root / "synth_corpus",
         assets_dir=target / "assets",
     )
