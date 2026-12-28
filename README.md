@@ -6,7 +6,7 @@ Regulators replace their own rules all the time. Ordinary document search does n
 
 [**Try the live demo**](https://which-circular-is-in-force.vercel.app) · [**Watch the video (under 3 min)**](https://youtu.be/LsI5ucyCZi8) · [**Two-page write-up**](docs/WRITEUP.pdf) · Patram Innovision Hackathon, Track 2: Read, then retrieve
 
-![A typed question about a wallet limit: plain search answers INR 35,000 from a replaced circular, in-force search answers INR 75,000 from the current one](docs/demo.png)
+![A typed question about cash in a village branch: plain search answers INR 8 lakh from a replaced circular, in-force search and Patram answer INR 24 lakh from the current one](docs/demo.png)
 
 ## The best way we found to use Patram's output
 
