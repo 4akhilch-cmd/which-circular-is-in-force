@@ -277,10 +277,18 @@ def test_question_about_something_the_page_never_mentions_is_refused(question: s
 
 
 def test_boilerplate_without_a_value_is_not_an_answer() -> None:
-    assert ask_live("What is the KYC limit for wallets?", repo_root=REPO_ROOT)["inforce"]["not_found"] is True
+    # This once quoted a standard sentence with no value. It now finds the wallet rule and its value.
+    assert ask_live("What is the KYC limit for wallets?", repo_root=REPO_ROOT)["inforce"]["answer"] == "INR 75,000"
 
 
 def test_plain_wallet_question_is_still_answered() -> None:
     result = ask_live("What is the wallet limit?", repo_root=REPO_ROOT)
     assert result["inforce"]["answer"] == "INR 75,000"
     assert result["missing_words"] == []
+
+
+def test_the_answers_spoken_in_the_video_still_match_the_demo() -> None:
+    question = "What is the digital wallet per-transaction limit for full-KYC accounts?"
+    now, then = ask_live(question), ask_live(question, "2024-01-01")
+    assert (now["plain"]["answer"], now["inforce"]["answer"]) == ("INR 20,000", "INR 75,000")
+    assert then["inforce"]["answer"] == "INR 35,000"

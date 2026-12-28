@@ -1062,7 +1062,7 @@
         <div id="sample-questions" class="sample-row"></div>
       </div>
       <p class="metrics-sub" style="margin-top:0.65rem;">
-        Searches 40 fictional circulars that Patram 1.5 has read. To run without a GPU, this page picks the answer with a simple rule. That rule got 45% of our 80 new questions right; with Patram writing the answers it was 84% (see results below). Under it you also see what Patram itself answered, when we have recorded that question on a GPU.
+        Searches 40 fictional circulars that Patram 1.5 has read. To run without a GPU, this page picks the answer with a simple rule. That rule got 45% of our 80 new questions right; with Patram writing the answers it was 84% (see results below). Under it you also see what Patram itself answered, when we have recorded that question on a GPU. It got 115 of those 120 questions right; one it missed is the digital wallet per-transaction limit.
       </p>
     </section>
 
@@ -1958,25 +1958,12 @@
         }
       }
 
-      // 4 clickable English sample questions + 2 Hindi ones (plain and with date) + 1 the circulars cannot answer
-      data.examples.slice(3, 4).forEach(function (ex) {
-        const btn = document.createElement("button");
-        btn.type = "button";
-        btn.className = "sample-chip";
-        btn.textContent = ex.question;
-        btn.addEventListener("click", function () {
-          askInput.value = ex.question;
-          askDate.value = ex.as_of || "";
-          submitLiveQuestion(askInput.value, askDate.value);
-        });
-        sampleContainer.appendChild(btn);
-      });
-
+      // Sample questions: everyday English, Hindi with a date, a past date, and one the circulars cannot answer
       const moreSamples = [
         "How much cash can a village branch keep overnight?",
         "How soon must a cyber attack be reported?",
-        "डिजिटल वॉलेट प्रति लेन-देन सीमा क्या है?",
         "27 अप्रैल 2022 को डिजिटल वॉलेट की सीमा क्या थी?",
+        "As of 2022-04-27, what is the priority sector micro-enterprise lending cap per borrower?",
         "What is the wallet limit for minors?"
       ];
       moreSamples.forEach(function (qText) {

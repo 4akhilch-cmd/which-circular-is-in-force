@@ -355,7 +355,6 @@ def test_demo_html_hindi_ui_elements() -> None:
     assert "Ask in your own words or in Hindi" in html
     assert "Understood as: " in html
     assert 'lang = "hi"' in html or 'lang="hi"' in html
-    assert "डिजिटल वॉलेट प्रति लेन-देन सीमा क्या है?" in html
     assert "27 अप्रैल 2022 को डिजिटल वॉलेट की सीमा क्या थी?" in html
     assert "इस प्रश्न के लिए कोई मिलान परिपत्र नहीं मिला।" in html
     assert "\u2014" not in html

@@ -18,6 +18,7 @@ _WORD_RE = re.compile(r"[a-z]{3,}")
 _CHANGED_RE = re.compile(r"\bchang(?:e|ed|es)\b|\breplaced\b", re.IGNORECASE)
 _PERIOD_RE = re.compile(r"\b(?:in|during)\s+(?:([a-z]{3,9})\s+)?(20\d\d)\b", re.IGNORECASE)
 _PER_DAY_RE = re.compile(r"\bper[- ]day\b|\beach day\b|\ba day\b", re.IGNORECASE)
+_TELL_ME_RE = re.compile(r"\b(?:tell|give|show) (?:me|us)\b", re.IGNORECASE)
 _MONTHS = {name.lower(): number for number, name in enumerate(calendar.month_name) if name}
 
 # Words that carry no subject of their own.
@@ -25,7 +26,7 @@ _IGNORED = frozenset(
     """
     about accounts all allowed amount and any apply are ask bank banks before can change changed changes circular
     company could extra needed quickly regulator current currently day days did does entities entity for from get give given had happens has have how
-    into its latest let limit many max maximum may mean minimum money most much must need new now old one over
+    into its kyc latest let limit many max maximum may mean minimum money most much must need new now old one over
     people per person please present regulated required requirement right rule rules say should show since some
     someone take than that the their them then there these they this today under until upto user users
     value was were what when where which who will with would you your
@@ -33,7 +34,7 @@ _IGNORED = frozenset(
 )
 # Words that help choose between names but need not appear in one.
 _HINTS = {
-    "time": ("windo", "deadl"), "long": ("windo", "deadl"), "soon": ("windo", "deadl"), "deadline": ("windo", "deadl"),
+    "time": ("windo", "deadl"), "long": ("windo", "deadl"), "soon": ("windo", "deadl"), "fast": ("windo", "deadl"), "deadline": ("windo", "deadl"),
     "hours": ("windo",), "ratio": ("ratio",), "often": ("frequ",), "mandatory": ("manda",), "cap": ("cap",),
     "ceiling": ("ceili",), "single": ("per",), "standard": ("stand",),
 }
@@ -79,7 +80,7 @@ def subject_text(text: str) -> str:
 
 def as_rule_question(question: str, names: list[str]) -> str | None:
     """Reword an everyday question with the rule's own name, or None when no name fits it."""
-    asked = subject_text(question).replace("how late", "grace late")
+    asked = _TELL_ME_RE.sub(" ", subject_text(question)).replace("how late", "grace late")
     words = [w for w in dict.fromkeys(_WORD_RE.findall(asked)) if w not in _IGNORED]
     if not any(word not in _HINTS for word in words):
         return None
