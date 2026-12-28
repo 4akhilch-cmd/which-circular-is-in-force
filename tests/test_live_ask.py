@@ -229,7 +229,7 @@ def test_build_site_bundles_expected_files_without_leaks(tmp_path: Path) -> None
 
     # No leaked extra cache or corpus files
     assert {p.name for p in (site_dir / "cache").iterdir()} == {"recorded_cache.json"}
-    assert {p.name for p in (site_dir / "synth_corpus").iterdir()} == {"corpus.json"}
+    assert {p.name for p in (site_dir / "synth_corpus").iterdir()} == {"corpus.json", "questions.json"}
     assert {p.name for p in (site_dir / "api").iterdir()} == {"ask.py"}
     assert not list((site_dir / "src").rglob("__pycache__"))
 
