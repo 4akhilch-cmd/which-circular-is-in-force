@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inforce"
+version = "0.1.0"
+description = "Which Circular Is In Force? Read, link supersessions, retrieve, and answer with page citations."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pillow>=10.0",
+]
+
+[project.scripts]
+inforce = "inforce.cli:main"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+patram = [
+    "transformers>=4.45",
+    "torch>=2.2",
+    "accelerate>=0.30",
+]
+tesseract = [
+    "pytesseract>=0.3.10",
+]
+docling = [
+    "docling>=2.0",
+]
+pdf = [
+    "pypdf>=4.0",
+    "pypdfium2>=4.0",
+]
+benchmark = [
+    "datasets>=2.18",
+    "pyarrow>=15.0",
+]
+dense = [
+    "sentence-transformers>=3.0",
+    "numpy>=1.26",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

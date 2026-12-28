@@ -1,0 +1,182 @@
+{
+  "meta": {
+    "simulated_cache": false,
+    "cache_warning": "",
+    "corpus_meta": {
+      "synthetic": true,
+      "regulator": "Meridian Financial & Credit Authority (MFCA - Fictional)",
+      "seed": 42,
+      "num_chains": 12,
+      "num_circulars": 40,
+      "num_pages": 68,
+      "num_questions": 120
+    },
+    "top_k": 5
+  },
+  "rows": [
+    {
+      "reader": "oracle",
+      "chunker": "page",
+      "status_filter": false,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 32,
+        "total": 120,
+        "rate": 0.26666666666666666,
+        "ci_low": 0.19568454997492324,
+        "ci_high": 0.35212439457508493
+      },
+      "stale_rate": {
+        "successes": 88,
+        "total": 102,
+        "rate": 0.8627450980392157,
+        "ci_low": 0.7827125850984187,
+        "ci_high": 0.9164463341204951
+      },
+      "citation_acc": {
+        "successes": 32,
+        "total": 120,
+        "rate": 0.26666666666666666,
+        "ci_low": 0.19568454997492324,
+        "ci_high": 0.35212439457508493
+      },
+      "recall_at_k": {
+        "successes": 101,
+        "total": 102,
+        "rate": 0.9901960784313726,
+        "ci_low": 0.9465420846741037,
+        "ci_high": 0.9982672656217257
+      },
+      "not_found_acc": {
+        "successes": 18,
+        "total": 18,
+        "rate": 1.0,
+        "ci_low": 0.8241207740667156,
+        "ci_high": 1.0
+      }
+    },
+    {
+      "reader": "oracle",
+      "chunker": "page",
+      "status_filter": true,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 120,
+        "total": 120,
+        "rate": 1.0,
+        "ci_low": 0.9689808331071251,
+        "ci_high": 0.9999999999999999
+      },
+      "stale_rate": {
+        "successes": 0,
+        "total": 102,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.03629446269825417
+      },
+      "citation_acc": {
+        "successes": 120,
+        "total": 120,
+        "rate": 1.0,
+        "ci_low": 0.9689808331071251,
+        "ci_high": 0.9999999999999999
+      },
+      "recall_at_k": {
+        "successes": 102,
+        "total": 102,
+        "rate": 1.0,
+        "ci_low": 0.9637055373017458,
+        "ci_high": 1.0
+      },
+      "not_found_acc": {
+        "successes": 18,
+        "total": 18,
+        "rate": 1.0,
+        "ci_low": 0.8241207740667156,
+        "ci_high": 1.0
+      }
+    },
+    {
+      "reader": "oracle",
+      "chunker": "paragraph",
+      "status_filter": false,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 30,
+        "total": 120,
+        "rate": 0.25,
+        "ci_low": 0.18109821609474103,
+        "ci_high": 0.33441136735169624
+      },
+      "stale_rate": {
+        "successes": 90,
+        "total": 102,
+        "rate": 0.8823529411764706,
+        "ci_low": 0.8055457603299903,
+        "ci_high": 0.9314055329007564
+      },
+      "citation_acc": {
+        "successes": 30,
+        "total": 120,
+        "rate": 0.25,
+        "ci_low": 0.18109821609474103,
+        "ci_high": 0.33441136735169624
+      },
+      "recall_at_k": {
+        "successes": 95,
+        "total": 102,
+        "rate": 0.9313725490196079,
+        "ci_low": 0.8650704489534455,
+        "ci_high": 0.9663617793068844
+      },
+      "not_found_acc": {
+        "successes": 18,
+        "total": 18,
+        "rate": 1.0,
+        "ci_low": 0.8241207740667156,
+        "ci_high": 1.0
+      }
+    },
+    {
+      "reader": "oracle",
+      "chunker": "paragraph",
+      "status_filter": true,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 120,
+        "total": 120,
+        "rate": 1.0,
+        "ci_low": 0.9689808331071251,
+        "ci_high": 0.9999999999999999
+      },
+      "stale_rate": {
+        "successes": 0,
+        "total": 102,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.03629446269825417
+      },
+      "citation_acc": {
+        "successes": 120,
+        "total": 120,
+        "rate": 1.0,
+        "ci_low": 0.9689808331071251,
+        "ci_high": 0.9999999999999999
+      },
+      "recall_at_k": {
+        "successes": 102,
+        "total": 102,
+        "rate": 1.0,
+        "ci_low": 0.9637055373017458,
+        "ci_high": 1.0
+      },
+      "not_found_acc": {
+        "successes": 18,
+        "total": 18,
+        "rate": 1.0,
+        "ci_low": 0.8241207740667156,
+        "ci_high": 1.0
+      }
+    }
+  ]
+}

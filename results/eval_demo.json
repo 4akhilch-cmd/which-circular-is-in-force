@@ -1,0 +1,2071 @@
+{
+  "meta": {
+    "simulated_cache": true,
+    "cache_warning": "SIMULATED DEMO CACHE ONLY (not real Patram/Tesseract GPU reads). Use scripts/record_gpu.py for real benchmark results.",
+    "corpus_meta": {
+      "synthetic": true,
+      "regulator": "Meridian Financial & Credit Authority (MFCA - Fictional)",
+      "seed": 42,
+      "num_chains": 12,
+      "num_circulars": 40,
+      "num_pages": 68,
+      "num_questions": 120
+    },
+    "top_k": 5,
+    "has_patram_answers": false
+  },
+  "rows": [
+    {
+      "reader": "demo_sim_patram_markdown",
+      "chunker": "page",
+      "status_filter": false,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 35,
+        "total": 120,
+        "rate": 0.2916666666666667,
+        "ci_low": 0.21781563569134585,
+        "ci_high": 0.37844235051401853
+      },
+      "stale_rate": {
+        "successes": 67,
+        "total": 102,
+        "rate": 0.6568627450980392,
+        "ci_low": 0.5605440576500687,
+        "ci_high": 0.7417949344445967
+      },
+      "citation_acc": {
+        "successes": 35,
+        "total": 120,
+        "rate": 0.2916666666666667,
+        "ci_low": 0.21781563569134585,
+        "ci_high": 0.37844235051401853
+      },
+      "recall_at_k": {
+        "successes": 85,
+        "total": 102,
+        "rate": 0.8333333333333334,
+        "ci_low": 0.74921252340934,
+        "ci_high": 0.893257834791824
+      },
+      "not_found_acc": {
+        "successes": 18,
+        "total": 18,
+        "rate": 1.0,
+        "ci_low": 0.8241207740667156,
+        "ci_high": 1.0
+      },
+      "quality_gate": false,
+      "answered_wrong_rate": {
+        "successes": 85,
+        "total": 120,
+        "rate": 0.7083333333333334,
+        "ci_low": 0.6215576494859814,
+        "ci_high": 0.7821843643086541
+      },
+      "sent_to_review_rate": {
+        "successes": 0,
+        "total": 120,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.03101916689287469
+      },
+      "patram_answer_acc": null
+    },
+    {
+      "reader": "demo_sim_patram_markdown",
+      "chunker": "page",
+      "status_filter": false,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 26,
+        "total": 120,
+        "rate": 0.21666666666666667,
+        "ci_low": 0.15236723520915835,
+        "ci_high": 0.2985436260301373
+      },
+      "stale_rate": {
+        "successes": 48,
+        "total": 102,
+        "rate": 0.47058823529411764,
+        "ci_low": 0.3765591443527703,
+        "ci_high": 0.5667522946294801
+      },
+      "citation_acc": {
+        "successes": 26,
+        "total": 120,
+        "rate": 0.21666666666666667,
+        "ci_low": 0.15236723520915835,
+        "ci_high": 0.2985436260301373
+      },
+      "recall_at_k": {
+        "successes": 85,
+        "total": 102,
+        "rate": 0.8333333333333334,
+        "ci_low": 0.74921252340934,
+        "ci_high": 0.893257834791824
+      },
+      "not_found_acc": {
+        "successes": 16,
+        "total": 18,
+        "rate": 0.8888888888888888,
+        "ci_low": 0.6720023466389031,
+        "ci_high": 0.9689804776352089
+      },
+      "quality_gate": true,
+      "answered_wrong_rate": {
+        "successes": 66,
+        "total": 120,
+        "rate": 0.55,
+        "ci_low": 0.4608154335031565,
+        "ci_high": 0.6360826498075562
+      },
+      "sent_to_review_rate": {
+        "successes": 28,
+        "total": 120,
+        "rate": 0.23333333333333334,
+        "ci_low": 0.16665575087844448,
+        "ci_high": 0.316554471464422
+      },
+      "patram_answer_acc": null
+    },
+    {
+      "reader": "demo_sim_patram_markdown",
+      "chunker": "page",
+      "status_filter": true,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 95,
+        "total": 120,
+        "rate": 0.7916666666666666,
+        "ci_low": 0.7105232149721635,
+        "ci_high": 0.854715604340326
+      },
+      "stale_rate": {
+        "successes": 2,
+        "total": 102,
+        "rate": 0.0196078431372549,
+        "ci_low": 0.005393752121060413,
+        "ci_high": 0.06869308458902693
+      },
+      "citation_acc": {
+        "successes": 95,
+        "total": 120,
+        "rate": 0.7916666666666666,
+        "ci_low": 0.7105232149721635,
+        "ci_high": 0.854715604340326
+      },
+      "recall_at_k": {
+        "successes": 85,
+        "total": 102,
+        "rate": 0.8333333333333334,
+        "ci_low": 0.74921252340934,
+        "ci_high": 0.893257834791824
+      },
+      "not_found_acc": {
+        "successes": 18,
+        "total": 18,
+        "rate": 1.0,
+        "ci_low": 0.8241207740667156,
+        "ci_high": 1.0
+      },
+      "quality_gate": false,
+      "answered_wrong_rate": {
+        "successes": 25,
+        "total": 120,
+        "rate": 0.20833333333333334,
+        "ci_low": 0.14528439565967385,
+        "ci_high": 0.28947678502783636
+      },
+      "sent_to_review_rate": {
+        "successes": 0,
+        "total": 120,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.03101916689287469
+      },
+      "patram_answer_acc": null
+    },
+    {
+      "reader": "demo_sim_patram_markdown",
+      "chunker": "page",
+      "status_filter": true,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 78,
+        "total": 120,
+        "rate": 0.65,
+        "ci_low": 0.5612132452610987,
+        "ci_high": 0.7294810046710389
+      },
+      "stale_rate": {
+        "successes": 2,
+        "total": 102,
+        "rate": 0.0196078431372549,
+        "ci_low": 0.005393752121060413,
+        "ci_high": 0.06869308458902693
+      },
+      "citation_acc": {
+        "successes": 78,
+        "total": 120,
+        "rate": 0.65,
+        "ci_low": 0.5612132452610987,
+        "ci_high": 0.7294810046710389
+      },
+      "recall_at_k": {
+        "successes": 85,
+        "total": 102,
+        "rate": 0.8333333333333334,
+        "ci_low": 0.74921252340934,
+        "ci_high": 0.893257834791824
+      },
+      "not_found_acc": {
+        "successes": 17,
+        "total": 18,
+        "rate": 0.9444444444444444,
+        "ci_low": 0.7424269900391908,
+        "ci_high": 0.990124809131223
+      },
+      "quality_gate": true,
+      "answered_wrong_rate": {
+        "successes": 25,
+        "total": 120,
+        "rate": 0.20833333333333334,
+        "ci_low": 0.14528439565967385,
+        "ci_high": 0.28947678502783636
+      },
+      "sent_to_review_rate": {
+        "successes": 17,
+        "total": 120,
+        "rate": 0.14166666666666666,
+        "ci_low": 0.09036879071257839,
+        "ci_high": 0.21519494556064842
+      },
+      "patram_answer_acc": null
+    },
+    {
+      "reader": "demo_sim_patram_markdown",
+      "chunker": "paragraph",
+      "status_filter": false,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 30,
+        "total": 120,
+        "rate": 0.25,
+        "ci_low": 0.18109821609474103,
+        "ci_high": 0.33441136735169624
+      },
+      "stale_rate": {
+        "successes": 72,
+        "total": 102,
+        "rate": 0.7058823529411765,
+        "ci_low": 0.6112835085088869,
+        "ci_high": 0.7855364186153614
+      },
+      "citation_acc": {
+        "successes": 30,
+        "total": 120,
+        "rate": 0.25,
+        "ci_low": 0.18109821609474103,
+        "ci_high": 0.33441136735169624
+      },
+      "recall_at_k": {
+        "successes": 83,
+        "total": 102,
+        "rate": 0.8137254901960784,
+        "ci_low": 0.7272987807737044,
+        "ci_high": 0.8773792034156265
+      },
+      "not_found_acc": {
+        "successes": 18,
+        "total": 18,
+        "rate": 1.0,
+        "ci_low": 0.8241207740667156,
+        "ci_high": 1.0
+      },
+      "quality_gate": false,
+      "answered_wrong_rate": {
+        "successes": 90,
+        "total": 120,
+        "rate": 0.75,
+        "ci_low": 0.6655886326483037,
+        "ci_high": 0.8189017839052589
+      },
+      "sent_to_review_rate": {
+        "successes": 0,
+        "total": 120,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.03101916689287469
+      },
+      "patram_answer_acc": null
+    },
+    {
+      "reader": "demo_sim_patram_markdown",
+      "chunker": "paragraph",
+      "status_filter": false,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 23,
+        "total": 120,
+        "rate": 0.19166666666666668,
+        "ci_low": 0.1312502588508454,
+        "ci_high": 0.271211560733094
+      },
+      "stale_rate": {
+        "successes": 48,
+        "total": 102,
+        "rate": 0.47058823529411764,
+        "ci_low": 0.3765591443527703,
+        "ci_high": 0.5667522946294801
+      },
+      "citation_acc": {
+        "successes": 23,
+        "total": 120,
+        "rate": 0.19166666666666668,
+        "ci_low": 0.1312502588508454,
+        "ci_high": 0.271211560733094
+      },
+      "recall_at_k": {
+        "successes": 83,
+        "total": 102,
+        "rate": 0.8137254901960784,
+        "ci_low": 0.7272987807737044,
+        "ci_high": 0.8773792034156265
+      },
+      "not_found_acc": {
+        "successes": 16,
+        "total": 18,
+        "rate": 0.8888888888888888,
+        "ci_low": 0.6720023466389031,
+        "ci_high": 0.9689804776352089
+      },
+      "quality_gate": true,
+      "answered_wrong_rate": {
+        "successes": 66,
+        "total": 120,
+        "rate": 0.55,
+        "ci_low": 0.4608154335031565,
+        "ci_high": 0.6360826498075562
+      },
+      "sent_to_review_rate": {
+        "successes": 31,
+        "total": 120,
+        "rate": 0.25833333333333336,
+        "ci_low": 0.18837396270364365,
+        "ci_high": 0.34328530129457907
+      },
+      "patram_answer_acc": null
+    },
+    {
+      "reader": "demo_sim_patram_markdown",
+      "chunker": "paragraph",
+      "status_filter": true,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 95,
+        "total": 120,
+        "rate": 0.7916666666666666,
+        "ci_low": 0.7105232149721635,
+        "ci_high": 0.854715604340326
+      },
+      "stale_rate": {
+        "successes": 1,
+        "total": 102,
+        "rate": 0.00980392156862745,
+        "ci_low": 0.0017327343782743837,
+        "ci_high": 0.053457915325896374
+      },
+      "citation_acc": {
+        "successes": 96,
+        "total": 120,
+        "rate": 0.8,
+        "ci_low": 0.7196332642424819,
+        "ci_high": 0.8617552356217935
+      },
+      "recall_at_k": {
+        "successes": 85,
+        "total": 102,
+        "rate": 0.8333333333333334,
+        "ci_low": 0.74921252340934,
+        "ci_high": 0.893257834791824
+      },
+      "not_found_acc": {
+        "successes": 18,
+        "total": 18,
+        "rate": 1.0,
+        "ci_low": 0.8241207740667156,
+        "ci_high": 1.0
+      },
+      "quality_gate": false,
+      "answered_wrong_rate": {
+        "successes": 25,
+        "total": 120,
+        "rate": 0.20833333333333334,
+        "ci_low": 0.14528439565967385,
+        "ci_high": 0.28947678502783636
+      },
+      "sent_to_review_rate": {
+        "successes": 0,
+        "total": 120,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.03101916689287469
+      },
+      "patram_answer_acc": null
+    },
+    {
+      "reader": "demo_sim_patram_markdown",
+      "chunker": "paragraph",
+      "status_filter": true,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 78,
+        "total": 120,
+        "rate": 0.65,
+        "ci_low": 0.5612132452610987,
+        "ci_high": 0.7294810046710389
+      },
+      "stale_rate": {
+        "successes": 1,
+        "total": 102,
+        "rate": 0.00980392156862745,
+        "ci_low": 0.0017327343782743837,
+        "ci_high": 0.053457915325896374
+      },
+      "citation_acc": {
+        "successes": 79,
+        "total": 120,
+        "rate": 0.6583333333333333,
+        "ci_low": 0.5697483136029076,
+        "ci_high": 0.7370956168810154
+      },
+      "recall_at_k": {
+        "successes": 85,
+        "total": 102,
+        "rate": 0.8333333333333334,
+        "ci_low": 0.74921252340934,
+        "ci_high": 0.893257834791824
+      },
+      "not_found_acc": {
+        "successes": 17,
+        "total": 18,
+        "rate": 0.9444444444444444,
+        "ci_low": 0.7424269900391908,
+        "ci_high": 0.990124809131223
+      },
+      "quality_gate": true,
+      "answered_wrong_rate": {
+        "successes": 25,
+        "total": 120,
+        "rate": 0.20833333333333334,
+        "ci_low": 0.14528439565967385,
+        "ci_high": 0.28947678502783636
+      },
+      "sent_to_review_rate": {
+        "successes": 17,
+        "total": 120,
+        "rate": 0.14166666666666666,
+        "ci_low": 0.09036879071257839,
+        "ci_high": 0.21519494556064842
+      },
+      "patram_answer_acc": null
+    },
+    {
+      "reader": "demo_sim_patram_markdown",
+      "chunker": "table",
+      "status_filter": false,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 29,
+        "total": 120,
+        "rate": 0.24166666666666667,
+        "ci_low": 0.1738584117118548,
+        "ci_high": 0.32550149118279714
+      },
+      "stale_rate": {
+        "successes": 73,
+        "total": 102,
+        "rate": 0.7156862745098039,
+        "ci_low": 0.6215651975330171,
+        "ci_high": 0.7941509165971478
+      },
+      "citation_acc": {
+        "successes": 29,
+        "total": 120,
+        "rate": 0.24166666666666667,
+        "ci_low": 0.1738584117118548,
+        "ci_high": 0.32550149118279714
+      },
+      "recall_at_k": {
+        "successes": 78,
+        "total": 102,
+        "rate": 0.7647058823529411,
+        "ci_low": 0.673717980949697,
+        "ci_high": 0.8364790682100506
+      },
+      "not_found_acc": {
+        "successes": 18,
+        "total": 18,
+        "rate": 1.0,
+        "ci_low": 0.8241207740667156,
+        "ci_high": 1.0
+      },
+      "quality_gate": false,
+      "answered_wrong_rate": {
+        "successes": 91,
+        "total": 120,
+        "rate": 0.7583333333333333,
+        "ci_low": 0.6744985088172029,
+        "ci_high": 0.8261415882881451
+      },
+      "sent_to_review_rate": {
+        "successes": 0,
+        "total": 120,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.03101916689287469
+      },
+      "patram_answer_acc": null
+    },
+    {
+      "reader": "demo_sim_patram_markdown",
+      "chunker": "table",
+      "status_filter": false,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 21,
+        "total": 120,
+        "rate": 0.175,
+        "ci_low": 0.11740535907103217,
+        "ci_high": 0.2527570994093363
+      },
+      "stale_rate": {
+        "successes": 49,
+        "total": 102,
+        "rate": 0.4803921568627451,
+        "ci_low": 0.38591889776471605,
+        "ci_high": 0.576288728223451
+      },
+      "citation_acc": {
+        "successes": 21,
+        "total": 120,
+        "rate": 0.175,
+        "ci_low": 0.11740535907103217,
+        "ci_high": 0.2527570994093363
+      },
+      "recall_at_k": {
+        "successes": 78,
+        "total": 102,
+        "rate": 0.7647058823529411,
+        "ci_low": 0.673717980949697,
+        "ci_high": 0.8364790682100506
+      },
+      "not_found_acc": {
+        "successes": 15,
+        "total": 18,
+        "rate": 0.8333333333333334,
+        "ci_low": 0.6077796169796655,
+        "ci_high": 0.9416342323981449
+      },
+      "quality_gate": true,
+      "answered_wrong_rate": {
+        "successes": 67,
+        "total": 120,
+        "rate": 0.5583333333333333,
+        "ci_low": 0.46904523021663397,
+        "ci_high": 0.6440025336458641
+      },
+      "sent_to_review_rate": {
+        "successes": 32,
+        "total": 120,
+        "rate": 0.26666666666666666,
+        "ci_low": 0.19568454997492324,
+        "ci_high": 0.35212439457508493
+      },
+      "patram_answer_acc": null
+    },
+    {
+      "reader": "demo_sim_patram_markdown",
+      "chunker": "table",
+      "status_filter": true,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 95,
+        "total": 120,
+        "rate": 0.7916666666666666,
+        "ci_low": 0.7105232149721635,
+        "ci_high": 0.854715604340326
+      },
+      "stale_rate": {
+        "successes": 1,
+        "total": 102,
+        "rate": 0.00980392156862745,
+        "ci_low": 0.0017327343782743837,
+        "ci_high": 0.053457915325896374
+      },
+      "citation_acc": {
+        "successes": 96,
+        "total": 120,
+        "rate": 0.8,
+        "ci_low": 0.7196332642424819,
+        "ci_high": 0.8617552356217935
+      },
+      "recall_at_k": {
+        "successes": 85,
+        "total": 102,
+        "rate": 0.8333333333333334,
+        "ci_low": 0.74921252340934,
+        "ci_high": 0.893257834791824
+      },
+      "not_found_acc": {
+        "successes": 18,
+        "total": 18,
+        "rate": 1.0,
+        "ci_low": 0.8241207740667156,
+        "ci_high": 1.0
+      },
+      "quality_gate": false,
+      "answered_wrong_rate": {
+        "successes": 25,
+        "total": 120,
+        "rate": 0.20833333333333334,
+        "ci_low": 0.14528439565967385,
+        "ci_high": 0.28947678502783636
+      },
+      "sent_to_review_rate": {
+        "successes": 0,
+        "total": 120,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.03101916689287469
+      },
+      "patram_answer_acc": null
+    },
+    {
+      "reader": "demo_sim_patram_markdown",
+      "chunker": "table",
+      "status_filter": true,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 78,
+        "total": 120,
+        "rate": 0.65,
+        "ci_low": 0.5612132452610987,
+        "ci_high": 0.7294810046710389
+      },
+      "stale_rate": {
+        "successes": 1,
+        "total": 102,
+        "rate": 0.00980392156862745,
+        "ci_low": 0.0017327343782743837,
+        "ci_high": 0.053457915325896374
+      },
+      "citation_acc": {
+        "successes": 79,
+        "total": 120,
+        "rate": 0.6583333333333333,
+        "ci_low": 0.5697483136029076,
+        "ci_high": 0.7370956168810154
+      },
+      "recall_at_k": {
+        "successes": 85,
+        "total": 102,
+        "rate": 0.8333333333333334,
+        "ci_low": 0.74921252340934,
+        "ci_high": 0.893257834791824
+      },
+      "not_found_acc": {
+        "successes": 17,
+        "total": 18,
+        "rate": 0.9444444444444444,
+        "ci_low": 0.7424269900391908,
+        "ci_high": 0.990124809131223
+      },
+      "quality_gate": true,
+      "answered_wrong_rate": {
+        "successes": 25,
+        "total": 120,
+        "rate": 0.20833333333333334,
+        "ci_low": 0.14528439565967385,
+        "ci_high": 0.28947678502783636
+      },
+      "sent_to_review_rate": {
+        "successes": 17,
+        "total": 120,
+        "rate": 0.14166666666666666,
+        "ci_low": 0.09036879071257839,
+        "ci_high": 0.21519494556064842
+      },
+      "patram_answer_acc": null
+    },
+    {
+      "reader": "demo_sim_patram_ocr",
+      "chunker": "page",
+      "status_filter": false,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 36,
+        "total": 120,
+        "rate": 0.3,
+        "ci_low": 0.22525624171524739,
+        "ci_high": 0.38715142504190236
+      },
+      "stale_rate": {
+        "successes": 65,
+        "total": 102,
+        "rate": 0.6372549019607843,
+        "ci_low": 0.5405417229065332,
+        "ci_high": 0.724004895176299
+      },
+      "citation_acc": {
+        "successes": 36,
+        "total": 120,
+        "rate": 0.3,
+        "ci_low": 0.22525624171524739,
+        "ci_high": 0.38715142504190236
+      },
+      "recall_at_k": {
+        "successes": 85,
+        "total": 102,
+        "rate": 0.8333333333333334,
+        "ci_low": 0.74921252340934,
+        "ci_high": 0.893257834791824
+      },
+      "not_found_acc": {
+        "successes": 18,
+        "total": 18,
+        "rate": 1.0,
+        "ci_low": 0.8241207740667156,
+        "ci_high": 1.0
+      },
+      "quality_gate": false,
+      "answered_wrong_rate": {
+        "successes": 84,
+        "total": 120,
+        "rate": 0.7,
+        "ci_low": 0.6128485749580974,
+        "ci_high": 0.7747437582847525
+      },
+      "sent_to_review_rate": {
+        "successes": 0,
+        "total": 120,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.03101916689287469
+      },
+      "patram_answer_acc": null
+    },
+    {
+      "reader": "demo_sim_patram_ocr",
+      "chunker": "page",
+      "status_filter": false,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 29,
+        "total": 120,
+        "rate": 0.24166666666666667,
+        "ci_low": 0.1738584117118548,
+        "ci_high": 0.32550149118279714
+      },
+      "stale_rate": {
+        "successes": 47,
+        "total": 102,
+        "rate": 0.46078431372549017,
+        "ci_low": 0.36723486502378905,
+        "ci_high": 0.5571803869525447
+      },
+      "citation_acc": {
+        "successes": 29,
+        "total": 120,
+        "rate": 0.24166666666666667,
+        "ci_low": 0.1738584117118548,
+        "ci_high": 0.32550149118279714
+      },
+      "recall_at_k": {
+        "successes": 85,
+        "total": 102,
+        "rate": 0.8333333333333334,
+        "ci_low": 0.74921252340934,
+        "ci_high": 0.893257834791824
+      },
+      "not_found_acc": {
+        "successes": 16,
+        "total": 18,
+        "rate": 0.8888888888888888,
+        "ci_low": 0.6720023466389031,
+        "ci_high": 0.9689804776352089
+      },
+      "quality_gate": true,
+      "answered_wrong_rate": {
+        "successes": 66,
+        "total": 120,
+        "rate": 0.55,
+        "ci_low": 0.4608154335031565,
+        "ci_high": 0.6360826498075562
+      },
+      "sent_to_review_rate": {
+        "successes": 25,
+        "total": 120,
+        "rate": 0.20833333333333334,
+        "ci_low": 0.14528439565967385,
+        "ci_high": 0.28947678502783636
+      },
+      "patram_answer_acc": null
+    },
+    {
+      "reader": "demo_sim_patram_ocr",
+      "chunker": "page",
+      "status_filter": true,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 90,
+        "total": 120,
+        "rate": 0.75,
+        "ci_low": 0.6655886326483037,
+        "ci_high": 0.8189017839052589
+      },
+      "stale_rate": {
+        "successes": 7,
+        "total": 102,
+        "rate": 0.06862745098039216,
+        "ci_low": 0.0336382206931157,
+        "ci_high": 0.13492955104655457
+      },
+      "citation_acc": {
+        "successes": 90,
+        "total": 120,
+        "rate": 0.75,
+        "ci_low": 0.6655886326483037,
+        "ci_high": 0.8189017839052589
+      },
+      "recall_at_k": {
+        "successes": 85,
+        "total": 102,
+        "rate": 0.8333333333333334,
+        "ci_low": 0.74921252340934,
+        "ci_high": 0.893257834791824
+      },
+      "not_found_acc": {
+        "successes": 18,
+        "total": 18,
+        "rate": 1.0,
+        "ci_low": 0.8241207740667156,
+        "ci_high": 1.0
+      },
+      "quality_gate": false,
+      "answered_wrong_rate": {
+        "successes": 30,
+        "total": 120,
+        "rate": 0.25,
+        "ci_low": 0.18109821609474103,
+        "ci_high": 0.33441136735169624
+      },
+      "sent_to_review_rate": {
+        "successes": 0,
+        "total": 120,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.03101916689287469
+      },
+      "patram_answer_acc": null
+    },
+    {
+      "reader": "demo_sim_patram_ocr",
+      "chunker": "page",
+      "status_filter": true,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 79,
+        "total": 120,
+        "rate": 0.6583333333333333,
+        "ci_low": 0.5697483136029076,
+        "ci_high": 0.7370956168810154
+      },
+      "stale_rate": {
+        "successes": 7,
+        "total": 102,
+        "rate": 0.06862745098039216,
+        "ci_low": 0.0336382206931157,
+        "ci_high": 0.13492955104655457
+      },
+      "citation_acc": {
+        "successes": 79,
+        "total": 120,
+        "rate": 0.6583333333333333,
+        "ci_low": 0.5697483136029076,
+        "ci_high": 0.7370956168810154
+      },
+      "recall_at_k": {
+        "successes": 85,
+        "total": 102,
+        "rate": 0.8333333333333334,
+        "ci_low": 0.74921252340934,
+        "ci_high": 0.893257834791824
+      },
+      "not_found_acc": {
+        "successes": 18,
+        "total": 18,
+        "rate": 1.0,
+        "ci_low": 0.8241207740667156,
+        "ci_high": 1.0
+      },
+      "quality_gate": true,
+      "answered_wrong_rate": {
+        "successes": 30,
+        "total": 120,
+        "rate": 0.25,
+        "ci_low": 0.18109821609474103,
+        "ci_high": 0.33441136735169624
+      },
+      "sent_to_review_rate": {
+        "successes": 11,
+        "total": 120,
+        "rate": 0.09166666666666666,
+        "ci_low": 0.051957182618456145,
+        "ci_high": 0.1567084703440582
+      },
+      "patram_answer_acc": null
+    },
+    {
+      "reader": "demo_sim_patram_ocr",
+      "chunker": "paragraph",
+      "status_filter": false,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 30,
+        "total": 120,
+        "rate": 0.25,
+        "ci_low": 0.18109821609474103,
+        "ci_high": 0.33441136735169624
+      },
+      "stale_rate": {
+        "successes": 71,
+        "total": 102,
+        "rate": 0.696078431372549,
+        "ci_low": 0.6010479522736643,
+        "ci_high": 0.7768757878446675
+      },
+      "citation_acc": {
+        "successes": 30,
+        "total": 120,
+        "rate": 0.25,
+        "ci_low": 0.18109821609474103,
+        "ci_high": 0.33441136735169624
+      },
+      "recall_at_k": {
+        "successes": 84,
+        "total": 102,
+        "rate": 0.8235294117647058,
+        "ci_low": 0.7382173226457678,
+        "ci_high": 0.8853568485494794
+      },
+      "not_found_acc": {
+        "successes": 18,
+        "total": 18,
+        "rate": 1.0,
+        "ci_low": 0.8241207740667156,
+        "ci_high": 1.0
+      },
+      "quality_gate": false,
+      "answered_wrong_rate": {
+        "successes": 90,
+        "total": 120,
+        "rate": 0.75,
+        "ci_low": 0.6655886326483037,
+        "ci_high": 0.8189017839052589
+      },
+      "sent_to_review_rate": {
+        "successes": 0,
+        "total": 120,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.03101916689287469
+      },
+      "patram_answer_acc": null
+    },
+    {
+      "reader": "demo_sim_patram_ocr",
+      "chunker": "paragraph",
+      "status_filter": false,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 25,
+        "total": 120,
+        "rate": 0.20833333333333334,
+        "ci_low": 0.14528439565967385,
+        "ci_high": 0.28947678502783636
+      },
+      "stale_rate": {
+        "successes": 57,
+        "total": 102,
+        "rate": 0.5588235294117647,
+        "ci_low": 0.46207044759072957,
+        "ci_high": 0.65130667444477
+      },
+      "citation_acc": {
+        "successes": 25,
+        "total": 120,
+        "rate": 0.20833333333333334,
+        "ci_low": 0.14528439565967385,
+        "ci_high": 0.28947678502783636
+      },
+      "recall_at_k": {
+        "successes": 84,
+        "total": 102,
+        "rate": 0.8235294117647058,
+        "ci_low": 0.7382173226457678,
+        "ci_high": 0.8853568485494794
+      },
+      "not_found_acc": {
+        "successes": 17,
+        "total": 18,
+        "rate": 0.9444444444444444,
+        "ci_low": 0.7424269900391908,
+        "ci_high": 0.990124809131223
+      },
+      "quality_gate": true,
+      "answered_wrong_rate": {
+        "successes": 76,
+        "total": 120,
+        "rate": 0.6333333333333333,
+        "ci_low": 0.5442242401408416,
+        "ci_high": 0.7141706486877252
+      },
+      "sent_to_review_rate": {
+        "successes": 19,
+        "total": 120,
+        "rate": 0.15833333333333333,
+        "ci_low": 0.10376977324488977,
+        "ci_high": 0.23409332413190787
+      },
+      "patram_answer_acc": null
+    },
+    {
+      "reader": "demo_sim_patram_ocr",
+      "chunker": "paragraph",
+      "status_filter": true,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 90,
+        "total": 120,
+        "rate": 0.75,
+        "ci_low": 0.6655886326483037,
+        "ci_high": 0.8189017839052589
+      },
+      "stale_rate": {
+        "successes": 6,
+        "total": 102,
+        "rate": 0.058823529411764705,
+        "ci_low": 0.027235639186030024,
+        "ci_high": 0.12243594554772366
+      },
+      "citation_acc": {
+        "successes": 91,
+        "total": 120,
+        "rate": 0.7583333333333333,
+        "ci_low": 0.6744985088172029,
+        "ci_high": 0.8261415882881451
+      },
+      "recall_at_k": {
+        "successes": 85,
+        "total": 102,
+        "rate": 0.8333333333333334,
+        "ci_low": 0.74921252340934,
+        "ci_high": 0.893257834791824
+      },
+      "not_found_acc": {
+        "successes": 18,
+        "total": 18,
+        "rate": 1.0,
+        "ci_low": 0.8241207740667156,
+        "ci_high": 1.0
+      },
+      "quality_gate": false,
+      "answered_wrong_rate": {
+        "successes": 30,
+        "total": 120,
+        "rate": 0.25,
+        "ci_low": 0.18109821609474103,
+        "ci_high": 0.33441136735169624
+      },
+      "sent_to_review_rate": {
+        "successes": 0,
+        "total": 120,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.03101916689287469
+      },
+      "patram_answer_acc": null
+    },
+    {
+      "reader": "demo_sim_patram_ocr",
+      "chunker": "paragraph",
+      "status_filter": true,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 79,
+        "total": 120,
+        "rate": 0.6583333333333333,
+        "ci_low": 0.5697483136029076,
+        "ci_high": 0.7370956168810154
+      },
+      "stale_rate": {
+        "successes": 6,
+        "total": 102,
+        "rate": 0.058823529411764705,
+        "ci_low": 0.027235639186030024,
+        "ci_high": 0.12243594554772366
+      },
+      "citation_acc": {
+        "successes": 80,
+        "total": 120,
+        "rate": 0.6666666666666666,
+        "ci_low": 0.5783110154890602,
+        "ci_high": 0.7446825955466482
+      },
+      "recall_at_k": {
+        "successes": 85,
+        "total": 102,
+        "rate": 0.8333333333333334,
+        "ci_low": 0.74921252340934,
+        "ci_high": 0.893257834791824
+      },
+      "not_found_acc": {
+        "successes": 18,
+        "total": 18,
+        "rate": 1.0,
+        "ci_low": 0.8241207740667156,
+        "ci_high": 1.0
+      },
+      "quality_gate": true,
+      "answered_wrong_rate": {
+        "successes": 30,
+        "total": 120,
+        "rate": 0.25,
+        "ci_low": 0.18109821609474103,
+        "ci_high": 0.33441136735169624
+      },
+      "sent_to_review_rate": {
+        "successes": 11,
+        "total": 120,
+        "rate": 0.09166666666666666,
+        "ci_low": 0.051957182618456145,
+        "ci_high": 0.1567084703440582
+      },
+      "patram_answer_acc": null
+    },
+    {
+      "reader": "demo_sim_patram_ocr",
+      "chunker": "table",
+      "status_filter": false,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 27,
+        "total": 120,
+        "rate": 0.225,
+        "ci_low": 0.159491546240828,
+        "ci_high": 0.307568995550253
+      },
+      "stale_rate": {
+        "successes": 74,
+        "total": 102,
+        "rate": 0.7254901960784313,
+        "ci_low": 0.6318943700654256,
+        "ci_high": 0.8027179310706558
+      },
+      "citation_acc": {
+        "successes": 27,
+        "total": 120,
+        "rate": 0.225,
+        "ci_low": 0.159491546240828,
+        "ci_high": 0.307568995550253
+      },
+      "recall_at_k": {
+        "successes": 79,
+        "total": 102,
+        "rate": 0.7745098039215687,
+        "ci_low": 0.6843101640510453,
+        "ci_high": 0.8447830721146191
+      },
+      "not_found_acc": {
+        "successes": 18,
+        "total": 18,
+        "rate": 1.0,
+        "ci_low": 0.8241207740667156,
+        "ci_high": 1.0
+      },
+      "quality_gate": false,
+      "answered_wrong_rate": {
+        "successes": 93,
+        "total": 120,
+        "rate": 0.775,
+        "ci_low": 0.6924310044497469,
+        "ci_high": 0.8405084537591719
+      },
+      "sent_to_review_rate": {
+        "successes": 0,
+        "total": 120,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.03101916689287469
+      },
+      "patram_answer_acc": null
+    },
+    {
+      "reader": "demo_sim_patram_ocr",
+      "chunker": "table",
+      "status_filter": false,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 21,
+        "total": 120,
+        "rate": 0.175,
+        "ci_low": 0.11740535907103217,
+        "ci_high": 0.2527570994093363
+      },
+      "stale_rate": {
+        "successes": 59,
+        "total": 102,
+        "rate": 0.5784313725490197,
+        "ci_low": 0.48146538616279994,
+        "ci_high": 0.6697041098845329
+      },
+      "citation_acc": {
+        "successes": 21,
+        "total": 120,
+        "rate": 0.175,
+        "ci_low": 0.11740535907103217,
+        "ci_high": 0.2527570994093363
+      },
+      "recall_at_k": {
+        "successes": 79,
+        "total": 102,
+        "rate": 0.7745098039215687,
+        "ci_low": 0.6843101640510453,
+        "ci_high": 0.8447830721146191
+      },
+      "not_found_acc": {
+        "successes": 15,
+        "total": 18,
+        "rate": 0.8333333333333334,
+        "ci_low": 0.6077796169796655,
+        "ci_high": 0.9416342323981449
+      },
+      "quality_gate": true,
+      "answered_wrong_rate": {
+        "successes": 78,
+        "total": 120,
+        "rate": 0.65,
+        "ci_low": 0.5612132452610987,
+        "ci_high": 0.7294810046710389
+      },
+      "sent_to_review_rate": {
+        "successes": 21,
+        "total": 120,
+        "rate": 0.175,
+        "ci_low": 0.11740535907103217,
+        "ci_high": 0.2527570994093363
+      },
+      "patram_answer_acc": null
+    },
+    {
+      "reader": "demo_sim_patram_ocr",
+      "chunker": "table",
+      "status_filter": true,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 90,
+        "total": 120,
+        "rate": 0.75,
+        "ci_low": 0.6655886326483037,
+        "ci_high": 0.8189017839052589
+      },
+      "stale_rate": {
+        "successes": 6,
+        "total": 102,
+        "rate": 0.058823529411764705,
+        "ci_low": 0.027235639186030024,
+        "ci_high": 0.12243594554772366
+      },
+      "citation_acc": {
+        "successes": 91,
+        "total": 120,
+        "rate": 0.7583333333333333,
+        "ci_low": 0.6744985088172029,
+        "ci_high": 0.8261415882881451
+      },
+      "recall_at_k": {
+        "successes": 85,
+        "total": 102,
+        "rate": 0.8333333333333334,
+        "ci_low": 0.74921252340934,
+        "ci_high": 0.893257834791824
+      },
+      "not_found_acc": {
+        "successes": 18,
+        "total": 18,
+        "rate": 1.0,
+        "ci_low": 0.8241207740667156,
+        "ci_high": 1.0
+      },
+      "quality_gate": false,
+      "answered_wrong_rate": {
+        "successes": 30,
+        "total": 120,
+        "rate": 0.25,
+        "ci_low": 0.18109821609474103,
+        "ci_high": 0.33441136735169624
+      },
+      "sent_to_review_rate": {
+        "successes": 0,
+        "total": 120,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.03101916689287469
+      },
+      "patram_answer_acc": null
+    },
+    {
+      "reader": "demo_sim_patram_ocr",
+      "chunker": "table",
+      "status_filter": true,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 79,
+        "total": 120,
+        "rate": 0.6583333333333333,
+        "ci_low": 0.5697483136029076,
+        "ci_high": 0.7370956168810154
+      },
+      "stale_rate": {
+        "successes": 6,
+        "total": 102,
+        "rate": 0.058823529411764705,
+        "ci_low": 0.027235639186030024,
+        "ci_high": 0.12243594554772366
+      },
+      "citation_acc": {
+        "successes": 80,
+        "total": 120,
+        "rate": 0.6666666666666666,
+        "ci_low": 0.5783110154890602,
+        "ci_high": 0.7446825955466482
+      },
+      "recall_at_k": {
+        "successes": 85,
+        "total": 102,
+        "rate": 0.8333333333333334,
+        "ci_low": 0.74921252340934,
+        "ci_high": 0.893257834791824
+      },
+      "not_found_acc": {
+        "successes": 18,
+        "total": 18,
+        "rate": 1.0,
+        "ci_low": 0.8241207740667156,
+        "ci_high": 1.0
+      },
+      "quality_gate": true,
+      "answered_wrong_rate": {
+        "successes": 30,
+        "total": 120,
+        "rate": 0.25,
+        "ci_low": 0.18109821609474103,
+        "ci_high": 0.33441136735169624
+      },
+      "sent_to_review_rate": {
+        "successes": 11,
+        "total": 120,
+        "rate": 0.09166666666666666,
+        "ci_low": 0.051957182618456145,
+        "ci_high": 0.1567084703440582
+      },
+      "patram_answer_acc": null
+    },
+    {
+      "reader": "demo_sim_tesseract",
+      "chunker": "page",
+      "status_filter": false,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 35,
+        "total": 120,
+        "rate": 0.2916666666666667,
+        "ci_low": 0.21781563569134585,
+        "ci_high": 0.37844235051401853
+      },
+      "stale_rate": {
+        "successes": 63,
+        "total": 102,
+        "rate": 0.6176470588235294,
+        "ci_low": 0.5206975529263199,
+        "ci_high": 0.7060566911446792
+      },
+      "citation_acc": {
+        "successes": 37,
+        "total": 120,
+        "rate": 0.30833333333333335,
+        "ci_low": 0.23272736935342025,
+        "ci_high": 0.39582997795551506
+      },
+      "recall_at_k": {
+        "successes": 85,
+        "total": 102,
+        "rate": 0.8333333333333334,
+        "ci_low": 0.74921252340934,
+        "ci_high": 0.893257834791824
+      },
+      "not_found_acc": {
+        "successes": 18,
+        "total": 18,
+        "rate": 1.0,
+        "ci_low": 0.8241207740667156,
+        "ci_high": 1.0
+      },
+      "quality_gate": false,
+      "answered_wrong_rate": {
+        "successes": 85,
+        "total": 120,
+        "rate": 0.7083333333333334,
+        "ci_low": 0.6215576494859814,
+        "ci_high": 0.7821843643086541
+      },
+      "sent_to_review_rate": {
+        "successes": 0,
+        "total": 120,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.03101916689287469
+      },
+      "patram_answer_acc": null
+    },
+    {
+      "reader": "demo_sim_tesseract",
+      "chunker": "page",
+      "status_filter": false,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 29,
+        "total": 120,
+        "rate": 0.24166666666666667,
+        "ci_low": 0.1738584117118548,
+        "ci_high": 0.32550149118279714
+      },
+      "stale_rate": {
+        "successes": 45,
+        "total": 102,
+        "rate": 0.4411764705882353,
+        "ci_low": 0.3486933255552301,
+        "ci_high": 0.5379295524092704
+      },
+      "citation_acc": {
+        "successes": 30,
+        "total": 120,
+        "rate": 0.25,
+        "ci_low": 0.18109821609474103,
+        "ci_high": 0.33441136735169624
+      },
+      "recall_at_k": {
+        "successes": 85,
+        "total": 102,
+        "rate": 0.8333333333333334,
+        "ci_low": 0.74921252340934,
+        "ci_high": 0.893257834791824
+      },
+      "not_found_acc": {
+        "successes": 16,
+        "total": 18,
+        "rate": 0.8888888888888888,
+        "ci_low": 0.6720023466389031,
+        "ci_high": 0.9689804776352089
+      },
+      "quality_gate": true,
+      "answered_wrong_rate": {
+        "successes": 65,
+        "total": 120,
+        "rate": 0.5416666666666666,
+        "ci_low": 0.45260968993299583,
+        "ci_high": 0.6281387128259314
+      },
+      "sent_to_review_rate": {
+        "successes": 26,
+        "total": 120,
+        "rate": 0.21666666666666667,
+        "ci_low": 0.15236723520915835,
+        "ci_high": 0.2985436260301373
+      },
+      "patram_answer_acc": null
+    },
+    {
+      "reader": "demo_sim_tesseract",
+      "chunker": "page",
+      "status_filter": true,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 88,
+        "total": 120,
+        "rate": 0.7333333333333333,
+        "ci_low": 0.647875605424915,
+        "ci_high": 0.8043154500250768
+      },
+      "stale_rate": {
+        "successes": 3,
+        "total": 102,
+        "rate": 0.029411764705882353,
+        "ci_low": 0.010052448124720038,
+        "ci_high": 0.08293057559128389
+      },
+      "citation_acc": {
+        "successes": 95,
+        "total": 120,
+        "rate": 0.7916666666666666,
+        "ci_low": 0.7105232149721635,
+        "ci_high": 0.854715604340326
+      },
+      "recall_at_k": {
+        "successes": 85,
+        "total": 102,
+        "rate": 0.8333333333333334,
+        "ci_low": 0.74921252340934,
+        "ci_high": 0.893257834791824
+      },
+      "not_found_acc": {
+        "successes": 18,
+        "total": 18,
+        "rate": 1.0,
+        "ci_low": 0.8241207740667156,
+        "ci_high": 1.0
+      },
+      "quality_gate": false,
+      "answered_wrong_rate": {
+        "successes": 32,
+        "total": 120,
+        "rate": 0.26666666666666666,
+        "ci_low": 0.19568454997492324,
+        "ci_high": 0.35212439457508493
+      },
+      "sent_to_review_rate": {
+        "successes": 0,
+        "total": 120,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.03101916689287469
+      },
+      "patram_answer_acc": null
+    },
+    {
+      "reader": "demo_sim_tesseract",
+      "chunker": "page",
+      "status_filter": true,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 75,
+        "total": 120,
+        "rate": 0.625,
+        "ci_low": 0.5357695055468038,
+        "ci_high": 0.7064757027299774
+      },
+      "stale_rate": {
+        "successes": 2,
+        "total": 102,
+        "rate": 0.0196078431372549,
+        "ci_low": 0.005393752121060413,
+        "ci_high": 0.06869308458902693
+      },
+      "citation_acc": {
+        "successes": 78,
+        "total": 120,
+        "rate": 0.65,
+        "ci_low": 0.5612132452610987,
+        "ci_high": 0.7294810046710389
+      },
+      "recall_at_k": {
+        "successes": 85,
+        "total": 102,
+        "rate": 0.8333333333333334,
+        "ci_low": 0.74921252340934,
+        "ci_high": 0.893257834791824
+      },
+      "not_found_acc": {
+        "successes": 17,
+        "total": 18,
+        "rate": 0.9444444444444444,
+        "ci_low": 0.7424269900391908,
+        "ci_high": 0.990124809131223
+      },
+      "quality_gate": true,
+      "answered_wrong_rate": {
+        "successes": 28,
+        "total": 120,
+        "rate": 0.23333333333333334,
+        "ci_low": 0.16665575087844448,
+        "ci_high": 0.316554471464422
+      },
+      "sent_to_review_rate": {
+        "successes": 17,
+        "total": 120,
+        "rate": 0.14166666666666666,
+        "ci_low": 0.09036879071257839,
+        "ci_high": 0.21519494556064842
+      },
+      "patram_answer_acc": null
+    },
+    {
+      "reader": "demo_sim_tesseract",
+      "chunker": "paragraph",
+      "status_filter": false,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 32,
+        "total": 120,
+        "rate": 0.26666666666666666,
+        "ci_low": 0.19568454997492324,
+        "ci_high": 0.35212439457508493
+      },
+      "stale_rate": {
+        "successes": 69,
+        "total": 102,
+        "rate": 0.6764705882352942,
+        "ci_low": 0.5807104308299592,
+        "ci_high": 0.7594209352765394
+      },
+      "citation_acc": {
+        "successes": 32,
+        "total": 120,
+        "rate": 0.26666666666666666,
+        "ci_low": 0.19568454997492324,
+        "ci_high": 0.35212439457508493
+      },
+      "recall_at_k": {
+        "successes": 84,
+        "total": 102,
+        "rate": 0.8235294117647058,
+        "ci_low": 0.7382173226457678,
+        "ci_high": 0.8853568485494794
+      },
+      "not_found_acc": {
+        "successes": 18,
+        "total": 18,
+        "rate": 1.0,
+        "ci_low": 0.8241207740667156,
+        "ci_high": 1.0
+      },
+      "quality_gate": false,
+      "answered_wrong_rate": {
+        "successes": 88,
+        "total": 120,
+        "rate": 0.7333333333333333,
+        "ci_low": 0.647875605424915,
+        "ci_high": 0.8043154500250768
+      },
+      "sent_to_review_rate": {
+        "successes": 0,
+        "total": 120,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.03101916689287469
+      },
+      "patram_answer_acc": null
+    },
+    {
+      "reader": "demo_sim_tesseract",
+      "chunker": "paragraph",
+      "status_filter": false,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 25,
+        "total": 120,
+        "rate": 0.20833333333333334,
+        "ci_low": 0.14528439565967385,
+        "ci_high": 0.28947678502783636
+      },
+      "stale_rate": {
+        "successes": 51,
+        "total": 102,
+        "rate": 0.5,
+        "ci_low": 0.4047444716850327,
+        "ci_high": 0.5952555283149673
+      },
+      "citation_acc": {
+        "successes": 25,
+        "total": 120,
+        "rate": 0.20833333333333334,
+        "ci_low": 0.14528439565967385,
+        "ci_high": 0.28947678502783636
+      },
+      "recall_at_k": {
+        "successes": 84,
+        "total": 102,
+        "rate": 0.8235294117647058,
+        "ci_low": 0.7382173226457678,
+        "ci_high": 0.8853568485494794
+      },
+      "not_found_acc": {
+        "successes": 16,
+        "total": 18,
+        "rate": 0.8888888888888888,
+        "ci_low": 0.6720023466389031,
+        "ci_high": 0.9689804776352089
+      },
+      "quality_gate": true,
+      "answered_wrong_rate": {
+        "successes": 70,
+        "total": 120,
+        "rate": 0.5833333333333334,
+        "ci_low": 0.4938803262975904,
+        "ci_high": 0.6676164792202639
+      },
+      "sent_to_review_rate": {
+        "successes": 25,
+        "total": 120,
+        "rate": 0.20833333333333334,
+        "ci_low": 0.14528439565967385,
+        "ci_high": 0.28947678502783636
+      },
+      "patram_answer_acc": null
+    },
+    {
+      "reader": "demo_sim_tesseract",
+      "chunker": "paragraph",
+      "status_filter": true,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 86,
+        "total": 120,
+        "rate": 0.7166666666666667,
+        "ci_low": 0.6302979747536237,
+        "ci_high": 0.7895937195927973
+      },
+      "stale_rate": {
+        "successes": 5,
+        "total": 102,
+        "rate": 0.049019607843137254,
+        "ci_low": 0.021117596415234828,
+        "ci_high": 0.10965780131260228
+      },
+      "citation_acc": {
+        "successes": 93,
+        "total": 120,
+        "rate": 0.775,
+        "ci_low": 0.6924310044497469,
+        "ci_high": 0.8405084537591719
+      },
+      "recall_at_k": {
+        "successes": 85,
+        "total": 102,
+        "rate": 0.8333333333333334,
+        "ci_low": 0.74921252340934,
+        "ci_high": 0.893257834791824
+      },
+      "not_found_acc": {
+        "successes": 18,
+        "total": 18,
+        "rate": 1.0,
+        "ci_low": 0.8241207740667156,
+        "ci_high": 1.0
+      },
+      "quality_gate": false,
+      "answered_wrong_rate": {
+        "successes": 34,
+        "total": 120,
+        "rate": 0.2833333333333333,
+        "ci_low": 0.2104062804072026,
+        "ci_high": 0.36970202524637635
+      },
+      "sent_to_review_rate": {
+        "successes": 0,
+        "total": 120,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.03101916689287469
+      },
+      "patram_answer_acc": null
+    },
+    {
+      "reader": "demo_sim_tesseract",
+      "chunker": "paragraph",
+      "status_filter": true,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 73,
+        "total": 120,
+        "rate": 0.6083333333333333,
+        "ci_low": 0.518937816289318,
+        "ci_high": 0.6910080308838923
+      },
+      "stale_rate": {
+        "successes": 4,
+        "total": 102,
+        "rate": 0.0392156862745098,
+        "ci_low": 0.015354071421846104,
+        "ci_high": 0.09652513930007442
+      },
+      "citation_acc": {
+        "successes": 76,
+        "total": 120,
+        "rate": 0.6333333333333333,
+        "ci_low": 0.5442242401408416,
+        "ci_high": 0.7141706486877252
+      },
+      "recall_at_k": {
+        "successes": 85,
+        "total": 102,
+        "rate": 0.8333333333333334,
+        "ci_low": 0.74921252340934,
+        "ci_high": 0.893257834791824
+      },
+      "not_found_acc": {
+        "successes": 17,
+        "total": 18,
+        "rate": 0.9444444444444444,
+        "ci_low": 0.7424269900391908,
+        "ci_high": 0.990124809131223
+      },
+      "quality_gate": true,
+      "answered_wrong_rate": {
+        "successes": 30,
+        "total": 120,
+        "rate": 0.25,
+        "ci_low": 0.18109821609474103,
+        "ci_high": 0.33441136735169624
+      },
+      "sent_to_review_rate": {
+        "successes": 17,
+        "total": 120,
+        "rate": 0.14166666666666666,
+        "ci_low": 0.09036879071257839,
+        "ci_high": 0.21519494556064842
+      },
+      "patram_answer_acc": null
+    },
+    {
+      "reader": "demo_sim_tesseract",
+      "chunker": "table",
+      "status_filter": false,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 29,
+        "total": 120,
+        "rate": 0.24166666666666667,
+        "ci_low": 0.1738584117118548,
+        "ci_high": 0.32550149118279714
+      },
+      "stale_rate": {
+        "successes": 72,
+        "total": 102,
+        "rate": 0.7058823529411765,
+        "ci_low": 0.6112835085088869,
+        "ci_high": 0.7855364186153614
+      },
+      "citation_acc": {
+        "successes": 29,
+        "total": 120,
+        "rate": 0.24166666666666667,
+        "ci_low": 0.1738584117118548,
+        "ci_high": 0.32550149118279714
+      },
+      "recall_at_k": {
+        "successes": 79,
+        "total": 102,
+        "rate": 0.7745098039215687,
+        "ci_low": 0.6843101640510453,
+        "ci_high": 0.8447830721146191
+      },
+      "not_found_acc": {
+        "successes": 18,
+        "total": 18,
+        "rate": 1.0,
+        "ci_low": 0.8241207740667156,
+        "ci_high": 1.0
+      },
+      "quality_gate": false,
+      "answered_wrong_rate": {
+        "successes": 91,
+        "total": 120,
+        "rate": 0.7583333333333333,
+        "ci_low": 0.6744985088172029,
+        "ci_high": 0.8261415882881451
+      },
+      "sent_to_review_rate": {
+        "successes": 0,
+        "total": 120,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.03101916689287469
+      },
+      "patram_answer_acc": null
+    },
+    {
+      "reader": "demo_sim_tesseract",
+      "chunker": "table",
+      "status_filter": false,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 23,
+        "total": 120,
+        "rate": 0.19166666666666668,
+        "ci_low": 0.1312502588508454,
+        "ci_high": 0.271211560733094
+      },
+      "stale_rate": {
+        "successes": 56,
+        "total": 102,
+        "rate": 0.5490196078431373,
+        "ci_low": 0.4524271337811965,
+        "ci_high": 0.6420538012483865
+      },
+      "citation_acc": {
+        "successes": 23,
+        "total": 120,
+        "rate": 0.19166666666666668,
+        "ci_low": 0.1312502588508454,
+        "ci_high": 0.271211560733094
+      },
+      "recall_at_k": {
+        "successes": 79,
+        "total": 102,
+        "rate": 0.7745098039215687,
+        "ci_low": 0.6843101640510453,
+        "ci_high": 0.8447830721146191
+      },
+      "not_found_acc": {
+        "successes": 15,
+        "total": 18,
+        "rate": 0.8333333333333334,
+        "ci_low": 0.6077796169796655,
+        "ci_high": 0.9416342323981449
+      },
+      "quality_gate": true,
+      "answered_wrong_rate": {
+        "successes": 75,
+        "total": 120,
+        "rate": 0.625,
+        "ci_low": 0.5357695055468038,
+        "ci_high": 0.7064757027299774
+      },
+      "sent_to_review_rate": {
+        "successes": 22,
+        "total": 120,
+        "rate": 0.18333333333333332,
+        "ci_low": 0.12430300317332818,
+        "ci_high": 0.2620091358588257
+      },
+      "patram_answer_acc": null
+    },
+    {
+      "reader": "demo_sim_tesseract",
+      "chunker": "table",
+      "status_filter": true,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 86,
+        "total": 120,
+        "rate": 0.7166666666666667,
+        "ci_low": 0.6302979747536237,
+        "ci_high": 0.7895937195927973
+      },
+      "stale_rate": {
+        "successes": 5,
+        "total": 102,
+        "rate": 0.049019607843137254,
+        "ci_low": 0.021117596415234828,
+        "ci_high": 0.10965780131260228
+      },
+      "citation_acc": {
+        "successes": 93,
+        "total": 120,
+        "rate": 0.775,
+        "ci_low": 0.6924310044497469,
+        "ci_high": 0.8405084537591719
+      },
+      "recall_at_k": {
+        "successes": 85,
+        "total": 102,
+        "rate": 0.8333333333333334,
+        "ci_low": 0.74921252340934,
+        "ci_high": 0.893257834791824
+      },
+      "not_found_acc": {
+        "successes": 18,
+        "total": 18,
+        "rate": 1.0,
+        "ci_low": 0.8241207740667156,
+        "ci_high": 1.0
+      },
+      "quality_gate": false,
+      "answered_wrong_rate": {
+        "successes": 34,
+        "total": 120,
+        "rate": 0.2833333333333333,
+        "ci_low": 0.2104062804072026,
+        "ci_high": 0.36970202524637635
+      },
+      "sent_to_review_rate": {
+        "successes": 0,
+        "total": 120,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.03101916689287469
+      },
+      "patram_answer_acc": null
+    },
+    {
+      "reader": "demo_sim_tesseract",
+      "chunker": "table",
+      "status_filter": true,
+      "top_k": 5,
+      "answer_acc": {
+        "successes": 73,
+        "total": 120,
+        "rate": 0.6083333333333333,
+        "ci_low": 0.518937816289318,
+        "ci_high": 0.6910080308838923
+      },
+      "stale_rate": {
+        "successes": 4,
+        "total": 102,
+        "rate": 0.0392156862745098,
+        "ci_low": 0.015354071421846104,
+        "ci_high": 0.09652513930007442
+      },
+      "citation_acc": {
+        "successes": 76,
+        "total": 120,
+        "rate": 0.6333333333333333,
+        "ci_low": 0.5442242401408416,
+        "ci_high": 0.7141706486877252
+      },
+      "recall_at_k": {
+        "successes": 85,
+        "total": 102,
+        "rate": 0.8333333333333334,
+        "ci_low": 0.74921252340934,
+        "ci_high": 0.893257834791824
+      },
+      "not_found_acc": {
+        "successes": 17,
+        "total": 18,
+        "rate": 0.9444444444444444,
+        "ci_low": 0.7424269900391908,
+        "ci_high": 0.990124809131223
+      },
+      "quality_gate": true,
+      "answered_wrong_rate": {
+        "successes": 30,
+        "total": 120,
+        "rate": 0.25,
+        "ci_low": 0.18109821609474103,
+        "ci_high": 0.33441136735169624
+      },
+      "sent_to_review_rate": {
+        "successes": 17,
+        "total": 120,
+        "rate": 0.14166666666666666,
+        "ci_low": 0.09036879071257839,
+        "ci_high": 0.21519494556064842
+      },
+      "patram_answer_acc": null
+    }
+  ]
+}

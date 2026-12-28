@@ -1,0 +1,685 @@
+{
+  "meta": {
+    "synthetic": true,
+    "seed": 2812,
+    "num_circulars": 24,
+    "num_pages": 34,
+    "num_questions": 80
+  },
+  "circulars": [
+    {
+      "circular_no": "MFCA/2019/DIR/018",
+      "chain_id": "T01",
+      "issue_date": "2019-05-10",
+      "subject": "ATM Cash Replenishment and Downtime Standards",
+      "relation": "initial",
+      "target_circular": null,
+      "degradation_tier": "hard",
+      "page_ids": [
+        "MFCA_2019_DIR_018_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2022/DIR/109",
+      "chain_id": "T01",
+      "issue_date": "2022-04-01",
+      "subject": "ATM Cash Replenishment and Downtime Standards",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2019/DIR/018",
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2022_DIR_109_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2025/DIR/214",
+      "chain_id": "T01",
+      "issue_date": "2025-07-01",
+      "subject": "ATM Cash Replenishment and Downtime Standards",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2022/DIR/109",
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2025_DIR_214_p1",
+        "MFCA_2025_DIR_214_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2019/DIR/042",
+      "chain_id": "T02",
+      "issue_date": "2019-09-01",
+      "subject": "Bank Guarantee and Letter of Credit Margin Norms",
+      "relation": "initial",
+      "target_circular": null,
+      "degradation_tier": "clean",
+      "page_ids": [
+        "MFCA_2019_DIR_042_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2022/DIR/137",
+      "chain_id": "T02",
+      "issue_date": "2022-08-15",
+      "subject": "Bank Guarantee and Letter of Credit Margin Norms",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2019/DIR/042",
+      "degradation_tier": "hard",
+      "page_ids": [
+        "MFCA_2022_DIR_137_p1",
+        "MFCA_2022_DIR_137_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2025/DIR/241",
+      "chain_id": "T02",
+      "issue_date": "2025-10-01",
+      "subject": "Bank Guarantee and Letter of Credit Margin Norms",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2022/DIR/137",
+      "degradation_tier": "clean",
+      "page_ids": [
+        "MFCA_2025_DIR_241_p1",
+        "MFCA_2025_DIR_241_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2019/DIR/067",
+      "chain_id": "T03",
+      "issue_date": "2019-11-15",
+      "subject": "Automated Clearing House Debit Mandate Standards",
+      "relation": "initial",
+      "target_circular": null,
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2019_DIR_067_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2023/DIR/152",
+      "chain_id": "T03",
+      "issue_date": "2023-01-10",
+      "subject": "Automated Clearing House Debit Mandate Standards",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2019/DIR/067",
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2023_DIR_152_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2025/DIR/278",
+      "chain_id": "T03",
+      "issue_date": "2025-11-01",
+      "subject": "Automated Clearing House Debit Mandate Standards",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2023/DIR/152",
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2025_DIR_278_p1",
+        "MFCA_2025_DIR_278_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2020/DIR/023",
+      "chain_id": "T04",
+      "issue_date": "2020-03-01",
+      "subject": "Statutory Auditor Rotation and Empanelment Norms",
+      "relation": "initial",
+      "target_circular": null,
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2020_DIR_023_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2023/DIR/164",
+      "chain_id": "T04",
+      "issue_date": "2023-04-01",
+      "subject": "Statutory Auditor Rotation and Empanelment Norms",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2020/DIR/023",
+      "degradation_tier": "hard",
+      "page_ids": [
+        "MFCA_2023_DIR_164_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2026/DIR/305",
+      "chain_id": "T04",
+      "issue_date": "2026-01-15",
+      "subject": "Statutory Auditor Rotation and Empanelment Norms",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2023/DIR/164",
+      "degradation_tier": "hard",
+      "page_ids": [
+        "MFCA_2026_DIR_305_p1",
+        "MFCA_2026_DIR_305_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2020/DIR/051",
+      "chain_id": "T05",
+      "issue_date": "2020-06-01",
+      "subject": "Dormant and Inoperative Account Management",
+      "relation": "initial",
+      "target_circular": null,
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2020_DIR_051_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2023/DIR/179",
+      "chain_id": "T05",
+      "issue_date": "2023-07-01",
+      "subject": "Dormant and Inoperative Account Management",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2020/DIR/051",
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2023_DIR_179_p1",
+        "MFCA_2023_DIR_179_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2026/DIR/319",
+      "chain_id": "T05",
+      "issue_date": "2026-02-01",
+      "subject": "Dormant and Inoperative Account Management",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2023/DIR/179",
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2026_DIR_319_p1",
+        "MFCA_2026_DIR_319_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2020/DIR/084",
+      "chain_id": "T06",
+      "issue_date": "2020-10-01",
+      "subject": "Factoring and Trade Receivables Discounting Norms",
+      "relation": "initial",
+      "target_circular": null,
+      "degradation_tier": "hard",
+      "page_ids": [
+        "MFCA_2020_DIR_084_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2023/DIR/195",
+      "chain_id": "T06",
+      "issue_date": "2023-10-15",
+      "subject": "Factoring and Trade Receivables Discounting Norms",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2020/DIR/084",
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2023_DIR_195_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2026/DIR/331",
+      "chain_id": "T06",
+      "issue_date": "2026-03-01",
+      "subject": "Factoring and Trade Receivables Discounting Norms",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2023/DIR/195",
+      "degradation_tier": "hard",
+      "page_ids": [
+        "MFCA_2026_DIR_331_p1",
+        "MFCA_2026_DIR_331_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2020/DIR/096",
+      "chain_id": "T07",
+      "issue_date": "2020-12-01",
+      "subject": "Loan Securitization and Direct Assignment Rules",
+      "relation": "initial",
+      "target_circular": null,
+      "degradation_tier": "hard",
+      "page_ids": [
+        "MFCA_2020_DIR_096_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2023/DIR/208",
+      "chain_id": "T07",
+      "issue_date": "2023-12-01",
+      "subject": "Loan Securitization and Direct Assignment Rules",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2020/DIR/096",
+      "degradation_tier": "hard",
+      "page_ids": [
+        "MFCA_2023_DIR_208_p1",
+        "MFCA_2023_DIR_208_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2026/DIR/347",
+      "chain_id": "T07",
+      "issue_date": "2026-04-01",
+      "subject": "Loan Securitization and Direct Assignment Rules",
+      "relation": "amends",
+      "target_circular": "MFCA/2023/DIR/208",
+      "degradation_tier": "clean",
+      "page_ids": [
+        "MFCA_2026_DIR_347_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2021/DIR/019",
+      "chain_id": "T08",
+      "issue_date": "2021-02-01",
+      "subject": "Interbank Call Money and Notice Money Borrowing Limits",
+      "relation": "initial",
+      "target_circular": null,
+      "degradation_tier": "clean",
+      "page_ids": [
+        "MFCA_2021_DIR_019_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2024/DIR/226",
+      "chain_id": "T08",
+      "issue_date": "2024-01-15",
+      "subject": "Interbank Call Money and Notice Money Borrowing Limits",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2021/DIR/019",
+      "degradation_tier": "hard",
+      "page_ids": [
+        "MFCA_2024_DIR_226_p1",
+        "MFCA_2024_DIR_226_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2026/DIR/362",
+      "chain_id": "T08",
+      "issue_date": "2026-05-01",
+      "subject": "Interbank Call Money and Notice Money Borrowing Limits",
+      "relation": "amends",
+      "target_circular": "MFCA/2024/DIR/226",
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2026_DIR_362_p1"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "MFCA_2019_DIR_018_p1",
+      "circular_no": "MFCA/2019/DIR/018",
+      "chain_id": "T01",
+      "issue_date": "2019-05-10",
+      "page_num": 1,
+      "total_pages": 1,
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2019_DIR_018_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2019/DIR/018\nEffective Date: 2019-05-10\nSubject: ATM Cash Replenishment and Downtime Standards\n\n## 1. Cash Availability and Penalty\nScheduled commercial banks shall monitor cash levels across all owned\nand managed Automated Teller Machines (ATMs). Where an ATM remains out\nof cash for more than 20 hours in a calendar month, the operating bank\nshall incur a flat penalty of INR 5,000 per affected ATM for that month.\n\n## 2. Service Uptime and Security\n| Parameter | Requirement |\n| --- | --- |\n| Minimum monthly uptime | 92% |\n| CCTV footage retention | 90 days |\n| Reconciliation review | 30 days |\n\nBanks must file a monthly cash-out return by the 7th of the following\nmonth. The Board Operations Committee shall review ATM downtime logs\nonce every quarter and document corrective steps for persistent faults."
+    },
+    {
+      "page_id": "MFCA_2022_DIR_109_p1",
+      "circular_no": "MFCA/2022/DIR/109",
+      "chain_id": "T01",
+      "issue_date": "2022-04-01",
+      "page_num": 1,
+      "total_pages": 1,
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2022_DIR_109_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2022/DIR/109\nEffective Date: 2022-04-01\nSubject: ATM Cash Replenishment and Downtime Standards\nSupersession: Issued in supersession of MFCA/2019/DIR/018 dated 2019-05-10.\n\n## 1. Revised Cash-Out Thresholds\n1. Maximum permissible cash-out duration: 14 hours per calendar month.\n2. Penalty per ATM exceeding threshold: INR 8,000 per month.\n3. Banks shall submit monthly exception reports by the 7th of the next\nmonth and conduct a quarterly audit of cash-replenishment agencies.\n\n## 2. Uptime and Surveillance Benchmarks\n| Metric | Standard |\n| --- | --- |\n| Minimum monthly uptime | 95% |\n| CCTV footage retention | 90 days |\n| Vendor SLA audit cycle | 6 months |\n\nExceptions caused by declared natural disasters shall be documented\nwithin 15 days of the event for supervisory waiver consideration."
+    },
+    {
+      "page_id": "MFCA_2025_DIR_214_p1",
+      "circular_no": "MFCA/2025/DIR/214",
+      "chain_id": "T01",
+      "issue_date": "2025-07-01",
+      "page_num": 1,
+      "total_pages": 2,
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2025_DIR_214_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2025/DIR/214\nEffective Date: 2025-07-01\nSubject: ATM Cash Replenishment and Downtime Standards\nSupersession: Issued in supersession of MFCA/2022/DIR/109 dated 2022-04-01.\n\n## 1. Tightened Cash-Out Controls\nTo improve retail currency access, MFCA has tightened ATM replenishment\nnorms across all bank networks. No deployed ATM shall remain without\ndispensable cash for more than 10 hours in any calendar month.\n\nWhere a machine breaches this ceiling, the bank shall pay a flat\npenalty of INR 12,000 per ATM for that billing cycle. Penalties must be\nremitted to the supervisory fund within 15 days of assessment notice.\n\n## 2. Reporting and Governance\nBanks shall transmit automated cash-out logs by the 5th of each month.\nThe Risk Committee of the Board shall review regional outage trends\nevery 90 days and approve contingency routing for high-footfall sites."
+    },
+    {
+      "page_id": "MFCA_2025_DIR_214_p2",
+      "circular_no": "MFCA/2025/DIR/214",
+      "chain_id": "T01",
+      "issue_date": "2025-07-01",
+      "page_num": 2,
+      "total_pages": 2,
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2025_DIR_214_p2.png",
+      "markdown": "# ATM Cash Replenishment and Downtime Standards\nCircular No.: MFCA/2025/DIR/214\nEffective Date: 2025-07-01\n\n## 3. Uptime and Security Requirements\nEvery bank shall ensure that its ATM fleet satisfies the operational\nstandards set out below across urban, semi-urban, and rural centres.\n\n| Operational Metric | Mandatory Standard |\n| --- | --- |\n| Minimum monthly uptime | 98% |\n| CCTV footage retention | 90 days |\n| Hardware fault log | 180 days |\n\n## 4. White-Label and Outsourced Units\n1. Service-level agreements with cash-in-transit vendors must be\nrenewed at least 45 days before expiry.\n2. CCTV recordings must remain tamper-evident and retrievable within\n48 hours of any supervisory or law-enforcement request."
+    },
+    {
+      "page_id": "MFCA_2019_DIR_042_p1",
+      "circular_no": "MFCA/2019/DIR/042",
+      "chain_id": "T02",
+      "issue_date": "2019-09-01",
+      "page_num": 1,
+      "total_pages": 1,
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2019_DIR_042_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2019/DIR/042\nEffective Date: 2019-09-01\nSubject: Bank Guarantee and Letter of Credit Margin Norms\n\n## 1. Margin and Tenure Controls\nBanks issuing unsecured financial guarantees must collect a minimum\ncash margin of 25% of the guarantee face value prior to issuance.\nMaximum original tenure of any bank guarantee: 5 years.\n\n## 2. Exposure Caps and Settlement\n| Control Item | Limit or Period |\n| --- | --- |\n| Mid-tier single cap | INR 25 crore |\n| Invocation settlement | 3 working days |\n| Policy review cycle | 12 months |\n\nThe single-beneficiary guarantee cap above applies to mid-tier banks.\nRenewal applications must be logged at least 15 days before expiry,\nand credit committees shall audit off-balance-sheet books half-yearly."
+    },
+    {
+      "page_id": "MFCA_2022_DIR_137_p1",
+      "circular_no": "MFCA/2022/DIR/137",
+      "chain_id": "T02",
+      "issue_date": "2022-08-15",
+      "page_num": 1,
+      "total_pages": 2,
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2022_DIR_137_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2022/DIR/137\nEffective Date: 2022-08-15\nSubject: Bank Guarantee and Letter of Credit Margin Norms\nSupersession: Issued in supersession of MFCA/2019/DIR/042 dated 2019-09-01.\n\n## 1. Cash Margin Requirements\n1. For all unsecured financial guarantees, banks shall hold a minimum\ncash margin of 30% in a lien-marked deposit before release.\n2. Letters of credit for domestic trade shall be verified against\nunderlying transport documents within 5 working days of presentation.\n\n## 2. Claim Settlement\nUpon receipt of a compliant invocation demand, the issuing bank shall\nhonour payment within 3 working days without awaiting applicant consent.\nHalf-yearly stress testing of contingent liabilities remains mandatory."
+    },
+    {
+      "page_id": "MFCA_2022_DIR_137_p2",
+      "circular_no": "MFCA/2022/DIR/137",
+      "chain_id": "T02",
+      "issue_date": "2022-08-15",
+      "page_num": 2,
+      "total_pages": 2,
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2022_DIR_137_p2.png",
+      "markdown": "# Bank Guarantee and Letter of Credit Margin Norms\nCircular No.: MFCA/2022/DIR/137\nEffective Date: 2022-08-15\n\n## 3. Tenure and Beneficiary Limits\nThe revised tenure ceiling and single-beneficiary exposure cap for\nmid-tier banks are specified in the table below.\n\n| Guarantee Parameter | Prescribed Limit |\n| --- | --- |\n| Max original tenure | 7 years |\n| Mid-tier single cap | INR 40 crore |\n| Internal audit cycle | 180 days |\n\nRequests for tenure extension beyond the original maturity must be\napproved by the Credit Committee at least 20 days prior to expiry."
+    },
+    {
+      "page_id": "MFCA_2025_DIR_241_p1",
+      "circular_no": "MFCA/2025/DIR/241",
+      "chain_id": "T02",
+      "issue_date": "2025-10-01",
+      "page_num": 1,
+      "total_pages": 2,
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2025_DIR_241_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2025/DIR/241\nEffective Date: 2025-10-01\nSubject: Bank Guarantee and Letter of Credit Margin Norms\nSupersession: Issued in supersession of MFCA/2022/DIR/137 dated 2022-08-15.\n\n## 1. Revised Margin Safeguards\nIn view of elevated contingent exposures, banks issuing unsecured\nfinancial guarantees shall maintain a minimum cash margin of 35% of\nthe sanctioned guarantee amount throughout the validity period.\n\n## 2. Invocation and Internal Oversight\nInvocation claim settlement window: 3 working days from receipt of a\nconforming written claim at the designated branch.\nBanks shall file quarterly off-balance-sheet exposure returns within\n15 days of quarter-end and conduct half-yearly portfolio reviews."
+    },
+    {
+      "page_id": "MFCA_2025_DIR_241_p2",
+      "circular_no": "MFCA/2025/DIR/241",
+      "chain_id": "T02",
+      "issue_date": "2025-10-01",
+      "page_num": 2,
+      "total_pages": 2,
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2025_DIR_241_p2.png",
+      "markdown": "# Bank Guarantee and Letter of Credit Margin Norms\nCircular No.: MFCA/2025/DIR/241\nEffective Date: 2025-10-01\n\n## 3. Long-Term Infrastructure and Beneficiary Caps\nTo support multi-year infrastructure projects while containing\nconcentration risk, the following limits apply immediately:\n\n| Guarantee Parameter | Revised Limit |\n| --- | --- |\n| Max original tenure | 10 years |\n| Mid-tier single cap | INR 60 crore |\n| Renewal notice lead | 15 days |\n\n## 4. Electronic Confirmation\nAll guarantees exceeding INR 5 crore must be authenticated via the\ncentral electronic registry within 24 hours of issuance."
+    },
+    {
+      "page_id": "MFCA_2019_DIR_067_p1",
+      "circular_no": "MFCA/2019/DIR/067",
+      "chain_id": "T03",
+      "issue_date": "2019-11-15",
+      "page_num": 1,
+      "total_pages": 1,
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2019_DIR_067_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2019/DIR/067\nEffective Date: 2019-11-15\nSubject: Automated Clearing House Debit Mandate Standards\n\n## 1. Mandate Ceilings and Dishonour Fees\nSponsor and destination banks participating in the Automated Clearing\nHouse (ACH) shall enforce a ceiling of INR 5 lakh per transaction for\nstandard recurring debit mandates. Where a debit fails due to\ninsufficient funds, the maximum dishonour charge shall not exceed\nINR 250 per failed presentation.\n\n## 2. Processing Timelines\n| Activity | Timeline |\n| --- | --- |\n| Mandate registration | 10 business days |\n| Pre-debit alert | 24 hours |\n| Dispute escalation | 60 days |\n\nMonthly settlement reconciliations must be signed off by the 5th of\neach month and archived for annual clearing house certification."
+    },
+    {
+      "page_id": "MFCA_2023_DIR_152_p1",
+      "circular_no": "MFCA/2023/DIR/152",
+      "chain_id": "T03",
+      "issue_date": "2023-01-10",
+      "page_num": 1,
+      "total_pages": 1,
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2023_DIR_152_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2023/DIR/152\nEffective Date: 2023-01-10\nSubject: Automated Clearing House Debit Mandate Standards\nSupersession: Issued in supersession of MFCA/2019/DIR/067 dated 2019-11-15.\n\n## 1. Updated Mandate Parameters\n1. Single-transaction ceiling for standard recurring ACH debit\nmandates: INR 10 lakh.\n2. Maximum dishonour charge for insufficient funds: INR 350 per item.\n3. Destination banks must dispatch a pre-debit alert to the account\nholder at least 24 hours before executing any scheduled debit.\n\n## 2. Registration SLA\n| Clearing Function | Prescribed SLA |\n| --- | --- |\n| Mandate registration | 5 business days |\n| Return reason upload | 1 business day |\n| Monthly recon sign-off | 5th of month |\n\nAnnual technical certification of clearing gateways remains mandatory."
+    },
+    {
+      "page_id": "MFCA_2025_DIR_278_p1",
+      "circular_no": "MFCA/2025/DIR/278",
+      "chain_id": "T03",
+      "issue_date": "2025-11-01",
+      "page_num": 1,
+      "total_pages": 2,
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2025_DIR_278_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2025/DIR/278\nEffective Date: 2025-11-01\nSubject: Automated Clearing House Debit Mandate Standards\nSupersession: Issued in supersession of MFCA/2023/DIR/152 dated 2023-01-10.\n\n## 1. Higher Recurring Debit Ceiling\nTo accommodate larger utility, insurance, and institutional collections,\nthe single-transaction ceiling for standard recurring ACH debit\nmandates is enhanced to INR 20 lakh across all member banks.\n\n## 2. Customer Notification\nBanks shall continue to send an electronic pre-debit alert at least\n24 hours prior to the debit date, specifying the exact amount and\nmerchant name. Monthly settlement exceptions must be closed within\n10 calendar days of each clearing cycle."
+    },
+    {
+      "page_id": "MFCA_2025_DIR_278_p2",
+      "circular_no": "MFCA/2025/DIR/278",
+      "chain_id": "T03",
+      "issue_date": "2025-11-01",
+      "page_num": 2,
+      "total_pages": 2,
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2025_DIR_278_p2.png",
+      "markdown": "# Automated Clearing House Debit Mandate Standards\nCircular No.: MFCA/2025/DIR/278\nEffective Date: 2025-11-01\n\n## 3. Fees and Registration Turnaround\nMember banks shall strictly observe the updated fee ceiling and\nregistration turnaround standards tabulated below.\n\n| ACH Parameter | Revised Standard |\n| --- | --- |\n| Max dishonour charge | INR 500 |\n| Mandate registration | 2 business days |\n| Dispute closure SLA | 45 days |\n\n## 4. Mandate Cancellation\nCustomers may revoke any recurring mandate through mobile or branch\nchannels, and destination banks shall honour cancellations immediately."
+    },
+    {
+      "page_id": "MFCA_2020_DIR_023_p1",
+      "circular_no": "MFCA/2020/DIR/023",
+      "chain_id": "T04",
+      "issue_date": "2020-03-01",
+      "page_num": 1,
+      "total_pages": 1,
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2020_DIR_023_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2020/DIR/023\nEffective Date: 2020-03-01\nSubject: Statutory Auditor Rotation and Empanelment Norms\n\n## 1. Tenure and Cooling-Off\nTo safeguard audit independence, no statutory audit firm shall be\nappointed by a scheduled bank for a continuous tenure exceeding\n4 years. Upon completing its term, the firm shall observe a mandatory\ncooling-off period of 2 years before becoming eligible for reappointment\nat the same bank.\n\n## 2. Firm Capacity and Eligibility\n| Eligibility Criterion | Norm |\n| --- | --- |\n| Max concurrent bank audits | 8 banks |\n| Min full-time partners | 5 partners |\n| Peer review validity | 12 months |\n\nThe minimum full-time partner rule applies to Tier-1 bank audits.\nBanks must file appointment letters with MFCA within 30 days of AGM."
+    },
+    {
+      "page_id": "MFCA_2023_DIR_164_p1",
+      "circular_no": "MFCA/2023/DIR/164",
+      "chain_id": "T04",
+      "issue_date": "2023-04-01",
+      "page_num": 1,
+      "total_pages": 1,
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2023_DIR_164_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2023/DIR/164\nEffective Date: 2023-04-01\nSubject: Statutory Auditor Rotation and Empanelment Norms\nSupersession: Issued in supersession of MFCA/2020/DIR/023 dated 2020-03-01.\n\n## 1. Revised Rotation Framework\n1. Maximum continuous tenure of a statutory audit firm: 3 years.\n2. Mandatory cooling-off period after tenure completion: 4 years.\n3. Audit Committee approval must be obtained at least 45 days before\nthe Annual General Meeting.\n\n## 2. Concurrent Limits and Partner Strength\n| Criterion | Requirement |\n| --- | --- |\n| Max concurrent bank audits | 6 banks |\n| Min full-time partners | 5 partners |\n| Appointment filing window | 30 days |\n\nTier-1 banks shall verify that empanelled firms maintain at least\n5 partners continuously throughout the engagement."
+    },
+    {
+      "page_id": "MFCA_2026_DIR_305_p1",
+      "circular_no": "MFCA/2026/DIR/305",
+      "chain_id": "T04",
+      "issue_date": "2026-01-15",
+      "page_num": 1,
+      "total_pages": 2,
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2026_DIR_305_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2026/DIR/305\nEffective Date: 2026-01-15\nSubject: Statutory Auditor Rotation and Empanelment Norms\nSupersession: Issued in supersession of MFCA/2023/DIR/164 dated 2023-04-01.\n\n## 1. Shortened Tenure and Extended Cooling-Off\nFollowing supervisory reviews of audit quality, MFCA directs that the\nmaximum continuous tenure of a statutory audit firm at any bank shall\nbe capped at 2 years.\n\nAfter completing this tenure, the outgoing firm and its network\naffiliates shall undergo a mandatory cooling-off period of 6 years\nbefore seeking reappointment in the same institution.\n\n## 2. Board Filing Timelines\nBoards shall shortlist eligible firms 45 days ahead of the AGM and\nnotify MFCA of final appointments within 30 days of shareholder vote."
+    },
+    {
+      "page_id": "MFCA_2026_DIR_305_p2",
+      "circular_no": "MFCA/2026/DIR/305",
+      "chain_id": "T04",
+      "issue_date": "2026-01-15",
+      "page_num": 2,
+      "total_pages": 2,
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2026_DIR_305_p2.png",
+      "markdown": "# Statutory Auditor Rotation and Empanelment Norms\nCircular No.: MFCA/2026/DIR/305\nEffective Date: 2026-01-15\n\n## 3. Firm Workload and Partner Norms\nTo prevent audit concentration across the banking sector, empanelled\nfirms must comply with the following capacity thresholds:\n\n| Audit Firm Parameter | Mandatory Norm |\n| --- | --- |\n| Max concurrent bank audits | 4 banks |\n| Min full-time partners | 5 partners |\n| Quality review cycle | 12 months |\n\n## 4. Independence Declarations\n1. The minimum partner threshold applies strictly to Tier-1 banks.\n2. Every signing partner must furnish an annual independence affidavit\nto the Audit Committee before the start of each financial year."
+    },
+    {
+      "page_id": "MFCA_2020_DIR_051_p1",
+      "circular_no": "MFCA/2020/DIR/051",
+      "chain_id": "T05",
+      "issue_date": "2020-06-01",
+      "page_num": 1,
+      "total_pages": 1,
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2020_DIR_051_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2020/DIR/051\nEffective Date: 2020-06-01\nSubject: Dormant and Inoperative Account Management\n\n## 1. Classification and Notice\nA savings or current account shall be classified as inoperative if\nthere are no customer-induced transactions for 36 months. Banks must\nsend an advance written notice to the holder at least 30 days prior to\nreclassifying the account.\n\n## 2. Reactivation Standards\n| Account Process | Requirement |\n| --- | --- |\n| Reactivation turnaround | 7 working days |\n| Reactivation fee permitted | INR 0 |\n| Unclaimed reserve transfer | 10 years |\n\nBranches shall conduct an annual review of inoperative ledgers every\nMarch and escalate unresolved customer requests after 15 days."
+    },
+    {
+      "page_id": "MFCA_2023_DIR_179_p1",
+      "circular_no": "MFCA/2023/DIR/179",
+      "chain_id": "T05",
+      "issue_date": "2023-07-01",
+      "page_num": 1,
+      "total_pages": 2,
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2023_DIR_179_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2023/DIR/179\nEffective Date: 2023-07-01\nSubject: Dormant and Inoperative Account Management\nSupersession: Issued in supersession of MFCA/2020/DIR/051 dated 2020-06-01.\n\n## 1. Inactivity Classification\n1. Customer-inactivity period for inoperative status: 24 months.\n2. Advance customer notice window before marking an account\ninoperative: 60 days via registered SMS, email, or letter.\n3. Interest credits and bank-levied charges shall not be treated as\ncustomer-induced transactions.\n\n## 2. Annual Ledger Audit\nEach bank shall reconcile its inoperative account portfolio every\nMarch and transfer balances unclaimed for 10 years to the Depositor\nEducation Reserve."
+    },
+    {
+      "page_id": "MFCA_2023_DIR_179_p2",
+      "circular_no": "MFCA/2023/DIR/179",
+      "chain_id": "T05",
+      "issue_date": "2023-07-01",
+      "page_num": 2,
+      "total_pages": 2,
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2023_DIR_179_p2.png",
+      "markdown": "# Dormant and Inoperative Account Management\nCircular No.: MFCA/2023/DIR/179\nEffective Date: 2023-07-01\n\n## 3. Reactivation Turnaround and Charges\nUpon receiving a valid reactivation request with updated identity\nverification, branches shall restore the account within the limit\nshown below.\n\n| Service Standard | Prescribed Norm |\n| --- | --- |\n| Reactivation turnaround | 4 working days |\n| Reactivation fee permitted | INR 0 |\n| Escalation review limit | 15 days |\n\nNo bank shall levy penal charges for non-maintenance of minimum\nbalance in any account already classified as inoperative."
+    },
+    {
+      "page_id": "MFCA_2026_DIR_319_p1",
+      "circular_no": "MFCA/2026/DIR/319",
+      "chain_id": "T05",
+      "issue_date": "2026-02-01",
+      "page_num": 1,
+      "total_pages": 2,
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2026_DIR_319_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2026/DIR/319\nEffective Date: 2026-02-01\nSubject: Dormant and Inoperative Account Management\nSupersession: Issued in supersession of MFCA/2023/DIR/179 dated 2023-07-01.\n\n## 1. Revised Classification and Advance Alert\nTo reduce fraud risk in unattended accounts, any savings or current\naccount with no customer-induced activity for 18 months shall be\nclassified as inoperative.\n\nBanks shall issue a clear advance notice to the account holder at\nleast 90 days before marking the account inoperative, outlining both\nbranch and digital reactivation options.\n\n## 2. Unclaimed Funds Review\nAnnual portfolio reviews shall conclude by March 31, and balances\nremaining untouched for 10 years shall move to the statutory reserve."
+    },
+    {
+      "page_id": "MFCA_2026_DIR_319_p2",
+      "circular_no": "MFCA/2026/DIR/319",
+      "chain_id": "T05",
+      "issue_date": "2026-02-01",
+      "page_num": 2,
+      "total_pages": 2,
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2026_DIR_319_p2.png",
+      "markdown": "# Dormant and Inoperative Account Management\nCircular No.: MFCA/2026/DIR/319\nEffective Date: 2026-02-01\n\n## 3. Faster Account Reactivation\nBanks shall process verified reactivation requests within the\ntightened turnaround time below without charging any fee.\n\n| Reactivation Rule | Current Standard |\n| --- | --- |\n| Reactivation turnaround | 2 working days |\n| Reactivation fee permitted | INR 0 |\n| Branch escalation window | 15 days |\n\n## 4. Digital Channels\nAll commercial banks shall offer video-assisted reactivation for\nresident individuals in addition to in-branch verification."
+    },
+    {
+      "page_id": "MFCA_2020_DIR_084_p1",
+      "circular_no": "MFCA/2020/DIR/084",
+      "chain_id": "T06",
+      "issue_date": "2020-10-01",
+      "page_num": 1,
+      "total_pages": 1,
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2020_DIR_084_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2020/DIR/084\nEffective Date: 2020-10-01\nSubject: Factoring and Trade Receivables Discounting Norms\n\n## 1. Eligible Invoices and Haircuts\nBanks and registered factors may discount commercial trade invoices\nwith a maximum invoice maturity of 90 days from the date of invoice.\nFor non-recourse factoring facilities, lenders shall retain a minimum\nreserve margin of 20% against the face value of assigned receivables.\n\n## 2. Exposure Limits and Platform Rules\n| Factoring Parameter | Limit or Window |\n| --- | --- |\n| Single-buyer recourse cap | INR 15 crore |\n| Buyer acceptance window | 5 calendar days |\n| Overdue bureau reporting | 14 days |\n\nCredit risk teams shall review factoring portfolios every quarter and\nrenew board-approved counterparty policies annually."
+    },
+    {
+      "page_id": "MFCA_2023_DIR_195_p1",
+      "circular_no": "MFCA/2023/DIR/195",
+      "chain_id": "T06",
+      "issue_date": "2023-10-15",
+      "page_num": 1,
+      "total_pages": 1,
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2023_DIR_195_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2023/DIR/195\nEffective Date: 2023-10-15\nSubject: Factoring and Trade Receivables Discounting Norms\nSupersession: Issued in supersession of MFCA/2020/DIR/084 dated 2020-10-01.\n\n## 1. Revised Discounting Terms\n1. Maximum invoice maturity eligible for discounting: 120 days.\n2. Minimum reserve margin on non-recourse factoring: 15%.\n3. Buyer invoice-acceptance window on electronic trade platforms:\n5 calendar days from upload.\n\n## 2. Single-Buyer Recourse Ceiling\n| Control Metric | Revised Norm |\n| --- | --- |\n| Single-buyer recourse cap | INR 25 crore |\n| Overdue bureau reporting | 14 days |\n| Portfolio risk review | Quarterly |\n\nAll assigned receivables must be registered on the central registry\nwithin 10 days of assignment to establish priority of charge."
+    },
+    {
+      "page_id": "MFCA_2026_DIR_331_p1",
+      "circular_no": "MFCA/2026/DIR/331",
+      "chain_id": "T06",
+      "issue_date": "2026-03-01",
+      "page_num": 1,
+      "total_pages": 2,
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2026_DIR_331_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2026/DIR/331\nEffective Date: 2026-03-01\nSubject: Factoring and Trade Receivables Discounting Norms\nSupersession: Issued in supersession of MFCA/2023/DIR/195 dated 2023-10-15.\n\n## 1. Extended Invoice Eligibility and Lower Haircut\nTo deepen working-capital liquidity for manufacturing supply chains,\nMFCA has revised trade receivables discounting standards. Invoices with\na maximum invoice maturity of 180 days are now eligible for discounting.\n\nOn non-recourse factoring transactions, banks and factors shall hold a\nminimum reserve margin of 12% of the gross invoice amount.\n\n## 2. Platform Acceptance and Oversight\nThe buyer invoice-acceptance window remains 5 calendar days from upload.\nOverdue receivables must be reported to credit bureaus within 14 days,\nand boards shall review factoring policies annually."
+    },
+    {
+      "page_id": "MFCA_2026_DIR_331_p2",
+      "circular_no": "MFCA/2026/DIR/331",
+      "chain_id": "T06",
+      "issue_date": "2026-03-01",
+      "page_num": 2,
+      "total_pages": 2,
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2026_DIR_331_p2.png",
+      "markdown": "# Factoring and Trade Receivables Discounting Norms\nCircular No.: MFCA/2026/DIR/331\nEffective Date: 2026-03-01\n\n## 3. Concentration Caps\nLenders extending recourse factoring lines shall enforce the updated\nsingle-buyer exposure ceiling below.\n\n| Exposure Control | Current Limit |\n| --- | --- |\n| Single-buyer recourse cap | INR 35 crore |\n| Registry filing window | 10 days |\n| Credit risk review | Quarterly |\n\n## 4. Duplicate Financing Check\nEvery lender must verify invoice hashes against the central trade\nrepository prior to disbursement to prevent double discounting."
+    },
+    {
+      "page_id": "MFCA_2020_DIR_096_p1",
+      "circular_no": "MFCA/2020/DIR/096",
+      "chain_id": "T07",
+      "issue_date": "2020-12-01",
+      "page_num": 1,
+      "total_pages": 1,
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2020_DIR_096_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2020/DIR/096\nEffective Date: 2020-12-01\nSubject: Loan Securitization and Direct Assignment Rules\n\n## 1. Holding and Retention Rules\nOriginating banks transferring loans with an original tenor exceeding\n2 years shall observe a minimum holding period (MHP) of 12 months from\nthe date of full disbursement. Originators must also maintain a minimum\nretention requirement (MRR) of 10% of the book value of long-term pools.\n\n## 2. Pool Limits and Records\n| Securitization Control | Prescribed Norm |\n| --- | --- |\n| Single-pool assignment cap | INR 150 crore |\n| Due-diligence retention | 8 years |\n| Trustee intimation | 30 days |\n\nServicers shall furnish semi-annual pool performance reports within\n20 days of each half-year end."
+    },
+    {
+      "page_id": "MFCA_2023_DIR_208_p1",
+      "circular_no": "MFCA/2023/DIR/208",
+      "chain_id": "T07",
+      "issue_date": "2023-12-01",
+      "page_num": 1,
+      "total_pages": 2,
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2023_DIR_208_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2023/DIR/208\nEffective Date: 2023-12-01\nSubject: Loan Securitization and Direct Assignment Rules\nSupersession: Issued in supersession of MFCA/2020/DIR/096 dated 2020-12-01.\n\n## 1. Revised MHP and MRR\n1. Minimum holding period (MHP) for loans with original tenor over\n2 years: 9 months from full disbursement.\n2. Minimum retention requirement (MRR) for originators on long-term\npools: 8% of pool principal.\n3. Quarterly stress testing of securitized pools is mandatory for all\noriginating institutions.\n\n## 2. Servicer Disclosures\nServicers must issue semi-annual performance reports within 20 days\nand notify trustees at least 30 days ahead of any servicer change."
+    },
+    {
+      "page_id": "MFCA_2023_DIR_208_p2",
+      "circular_no": "MFCA/2023/DIR/208",
+      "chain_id": "T07",
+      "issue_date": "2023-12-01",
+      "page_num": 2,
+      "total_pages": 2,
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2023_DIR_208_p2.png",
+      "markdown": "# Loan Securitization and Direct Assignment Rules\nCircular No.: MFCA/2023/DIR/208\nEffective Date: 2023-12-01\n\n## 3. Assignment Caps and Record Retention\nDirect assignment transactions shall comply with the enhanced pool cap\nand continuing documentation rules set out below.\n\n| Assignment Parameter | Standard |\n| --- | --- |\n| Single-pool assignment cap | INR 250 crore |\n| Due-diligence retention | 8 years |\n| Pool audit cycle | 12 months |\n\nPurchasing banks must complete independent loan-level due diligence\nbefore execution and preserve all verification files for 8 years."
+    },
+    {
+      "page_id": "MFCA_2026_DIR_347_p1",
+      "circular_no": "MFCA/2026/DIR/347",
+      "chain_id": "T07",
+      "issue_date": "2026-04-01",
+      "page_num": 1,
+      "total_pages": 1,
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2026_DIR_347_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2026/DIR/347\nEffective Date: 2026-04-01\nSubject: Loan Securitization and Direct Assignment Rules\nModification: Amends MFCA/2023/DIR/208 dated 2023-12-01.\n\n## 1. Partial Amendment to Holding and Retention\nIn partial modification of Section 1 of MFCA/2023/DIR/208, MFCA hereby\nrevises the holding and retention requirements for long-term loan pools:\n\n| Amended Clause | New Norm |\n| --- | --- |\n| Min holding period (MHP) | 6 months |\n| Min retention (MRR) | 5% |\n| Due-diligence retention | 8 years |\n\n## 2. Unchanged Provisions\nAll other provisions of MFCA/2023/DIR/208, including the single-pool\ndirect assignment cap, semi-annual 20-day servicer reporting, and\n8 years due-diligence record retention, remain unchanged and in force."
+    },
+    {
+      "page_id": "MFCA_2021_DIR_019_p1",
+      "circular_no": "MFCA/2021/DIR/019",
+      "chain_id": "T08",
+      "issue_date": "2021-02-01",
+      "page_num": 1,
+      "total_pages": 1,
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2021_DIR_019_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2021/DIR/019\nEffective Date: 2021-02-01\nSubject: Interbank Call Money and Notice Money Borrowing Limits\n\n## 1. Scheduled Bank Borrowing Caps\nScheduled commercial banks borrowing in the call and notice money\nmarket shall cap their fortnightly average borrowing at 100% of capital\nfunds. On any single day during the reporting fortnight, peak borrowing\nshall not exceed 125% of capital funds.\n\n## 2. Cooperative Lending and Reporting\n| Market Rule | Prescribed Limit |\n| --- | --- |\n| Coop bank lending cap | 2% |\n| Deal reporting window | 15 minutes |\n| ALCO review cycle | Quarterly |\n\nThe cooperative bank lending cap is measured against aggregate deposits.\nAll deals must be reported on the central trading platform."
+    },
+    {
+      "page_id": "MFCA_2024_DIR_226_p1",
+      "circular_no": "MFCA/2024/DIR/226",
+      "chain_id": "T08",
+      "issue_date": "2024-01-15",
+      "page_num": 1,
+      "total_pages": 2,
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2024_DIR_226_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2024/DIR/226\nEffective Date: 2024-01-15\nSubject: Interbank Call Money and Notice Money Borrowing Limits\nSupersession: Issued in supersession of MFCA/2021/DIR/019 dated 2021-02-01.\n\n## 1. Revised Borrowing Ceilings\n1. Fortnightly average borrowing limit in call and notice money:\n115% of capital funds.\n2. Single-day peak borrowing limit: 140% of capital funds.\n3. Treasury desks shall submit fortnightly liquidity returns to the\nTreasury Surveillance Desk within 3 business days of fortnight-end.\n\n## 2. Deal Reporting\nEvery call or notice money transaction shall be reported on the central\ntrading platform within 15 minutes of deal execution."
+    },
+    {
+      "page_id": "MFCA_2024_DIR_226_p2",
+      "circular_no": "MFCA/2024/DIR/226",
+      "chain_id": "T08",
+      "issue_date": "2024-01-15",
+      "page_num": 2,
+      "total_pages": 2,
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2024_DIR_226_p2.png",
+      "markdown": "# Interbank Call Money and Notice Money Borrowing Limits\nCircular No.: MFCA/2024/DIR/226\nEffective Date: 2024-01-15\n\n## 3. Cooperative Bank Lending and Oversight\nCooperative banks participating as lenders in the call money market\nshall adhere to the deposit-linked cap tabulated below.\n\n| Treasury Parameter | Prescribed Limit |\n| --- | --- |\n| Coop bank lending cap | 3% |\n| Deal reporting window | 15 minutes |\n| ALCO review frequency | Quarterly |\n\nThe cooperative bank lending cap of 3% is computed as a share of\naggregate deposits as of the preceding March 31."
+    },
+    {
+      "page_id": "MFCA_2026_DIR_362_p1",
+      "circular_no": "MFCA/2026/DIR/362",
+      "chain_id": "T08",
+      "issue_date": "2026-05-01",
+      "page_num": 1,
+      "total_pages": 1,
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2026_DIR_362_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2026/DIR/362\nEffective Date: 2026-05-01\nSubject: Interbank Call Money and Notice Money Borrowing Limits\nModification: Amends MFCA/2024/DIR/226 dated 2024-01-15.\n\n## 1. Revision of Borrowing Limits\nSection 1 of MFCA/2024/DIR/226 is hereby amended to provide additional\nshort-term liquidity headroom for scheduled commercial banks.\n\nFortnightly average borrowing limit in call and notice money: 125% of\ncapital funds. Single-day peak borrowing limit: 150% of capital funds.\n\n## 2. Continuing Requirements\nThe deal reporting window of 15 minutes on the central trading platform,\nthe cooperative bank lending cap set in MFCA/2024/DIR/226, and quarterly\nALCO liquidity reviews remain unaltered."
+    }
+  ]
+}

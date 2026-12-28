@@ -1,0 +1,602 @@
+[
+  {
+    "id": "Q001_current",
+    "hindi": "शाखा स्तर पर प्रायोरिटी सेक्टर के तहत एक सूक्ष्म उद्यम उधारकर्ता को अधिकतम कितने रुपये तक का ऋण स्वीकृत किया जा सकता है?",
+    "hinglish": "Branch level par priority sector ke tahat ek micro-enterprise borrower ko max kitna loan sanction kar sakte hain?"
+  },
+  {
+    "id": "Q002_current",
+    "hindi": "प्रायोरिटी सेक्टर में माइक्रो-एंटरप्राइज सब-टारगेट के लिए अनिवार्य आवंटन अनुपात वर्तमान में कितना निर्धारित है?",
+    "hinglish": "Micro-enterprise sub-target ke liye mandatory allocation ratio abhi kitna fixed hai?"
+  },
+  {
+    "id": "Q003_current",
+    "hindi": "टियर 2 श्रेणी के माइक्रो-एंटरप्राइज ऋणों पर हमें कितना कोलैटरल मार्जिन लेना अनिवार्य है?",
+    "hinglish": "Tier 2 category ke micro-enterprise loans par humein kitna collateral margin lena padta hai?"
+  },
+  {
+    "id": "Q004_as_of",
+    "hindi": "ऑडिट रिकॉर्ड के अनुसार 27-04-2022 की स्थिति में प्रायोरिटी सेक्टर माइक्रो-एंटरप्राइज लेंडिंग की प्रति बॉरोअर सीमा कितनी थी?",
+    "hinglish": "Audit ke hisab se 27-04-2022 ki date par priority sector micro-enterprise lending cap per borrower kya thi?"
+  },
+  {
+    "id": "Q005_as_of",
+    "hindi": "24 मार्च, 2024 को लागू नियमों के अंतर्गत टियर 2 माइक्रो-एंटरप्राइज लोन पर कोलैटरल मार्जिन कितना निर्धारित था?",
+    "hinglish": "24 March 2024 ko lagu rules ke hisab se Tier 2 micro-enterprise loan par collateral margin kitna tha?"
+  },
+  {
+    "id": "Q006_changed",
+    "hindi": "नवीनतम परिपत्र में प्रायोरिटी सेक्टर माइक्रो-एंटरप्राइज लेंडिंग कैप को लेकर क्या संशोधन किया गया है?",
+    "hinglish": "Naye circular me priority sector micro-enterprise lending cap ko lekar kya revision hua hai?"
+  },
+  {
+    "id": "Q007_changed",
+    "hindi": "माइक्रो-एंटरप्राइज कोलैटरल मार्जिन अनुसूची में टियर 2 के प्रावधान में क्या परिवर्तन हुआ है?",
+    "hinglish": "Micro-enterprise collateral margin schedule me Tier 2 ke rule me kya update aaya hai?"
+  },
+  {
+    "id": "Q008_current",
+    "hindi": "पूर्ण केवाईसी वाले डिजिटल वॉलेट खातों के लिए प्रति लेनदेन अधिकतम सीमा क्या तय की गई है?",
+    "hinglish": "Full-KYC digital wallet accounts ke liye single transaction ki upper limit kya rakhi gayi hai?"
+  },
+  {
+    "id": "Q009_current",
+    "hindi": "डिजिटल वॉलेट पर मासिक कुल लेनदेन की अधिकतम सीमा वर्तमान नियम के अनुसार कितनी है?",
+    "hinglish": "Current rule ke according digital wallet ki monthly aggregate limit kitni hai?"
+  },
+  {
+    "id": "Q010_current",
+    "hindi": "टियर 2 डिजिटल वॉलेट खाते में ग्राहक अधिकतम कितना बैलेंस रख सकता है?",
+    "hinglish": "Tier 2 digital wallet account me customer zyada se zyada kitna balance hold kar sakta hai?"
+  },
+  {
+    "id": "Q011_as_of",
+    "hindi": "21-01-2022 की तारीख में फुल-केवाईसी डिजिटल वॉलेट खातों की प्रति ट्रांज़ैक्शन सीमा क्या लागू थी?",
+    "hinglish": "21-01-2022 ki date par full-KYC digital wallet accounts ki per-transaction limit kya thi?"
+  },
+  {
+    "id": "Q012_as_of",
+    "hindi": "16 जून 2023 की स्थिति में टियर 2 डिजिटल वॉलेट खातों के लिए अधिकतम बैलेंस की सीमा कितनी थी?",
+    "hinglish": "16 June 2023 tak Tier 2 digital wallet accounts me maximum balance ki limit kitni thi?"
+  },
+  {
+    "id": "Q013_changed",
+    "hindi": "हाल के परिपत्र में डिजिटल वॉलेट की प्रति ट्रांज़ैक्शन सीमा में क्या संशोधन किया गया है?",
+    "hinglish": "Latest circular me digital wallet ki per-transaction limit me kya update kiya gaya hai?"
+  },
+  {
+    "id": "Q014_changed",
+    "hindi": "डिजिटल वॉलेट बैलेंस सीलिंग अनुसूची के भीतर टियर 2 की सीमा में क्या बदलाव हुआ है?",
+    "hinglish": "Digital wallet balance ceiling schedule me Tier 2 ki ceiling me kya badlav aaya hai?"
+  },
+  {
+    "id": "Q015_current",
+    "hindi": "न्यूनतम शॉर्ट-टर्म लिक्विडिटी कवरेज रेशियो (LCR) का निर्धारित स्तर वर्तमान में कितना है?",
+    "hinglish": "Minimum short-term liquidity coverage ratio (LCR) ka current level kitna hona chahiye?"
+  },
+  {
+    "id": "Q016_current",
+    "hindi": "उच्च गुणवत्ता वाले लिक्विड एसेट बफर की न्यूनतम सीमा अभी कितनी तय की गई है?",
+    "hinglish": "High-quality liquid asset buffer ka minimum floor abhi kitna set kiya gaya hai?"
+  },
+  {
+    "id": "Q017_current",
+    "hindi": "स्लैब B के अनइंश्योर्ड डिजिटल डिपॉजिट के लिए लिक्विडिटी रन-ऑफ फैक्टर कितना निर्धारित है?",
+    "hinglish": "Slab B wale uninsured digital deposits ke liye liquidity run-off factor kitna fixed hai?"
+  },
+  {
+    "id": "Q018_as_of",
+    "hindi": "08-04-2022 को न्यूनतम शॉर्ट-टर्म लिक्विडिटी कवरेज रेशियो (LCR) की अनिवार्यता कितनी थी?",
+    "hinglish": "08-04-2022 ko minimum short-term liquidity coverage ratio (LCR) kitna zaroori tha?"
+  },
+  {
+    "id": "Q019_as_of",
+    "hindi": "13 जनवरी, 2024 की स्थिति में स्लैब B के अनइंश्योर्ड डिजिटल डिपॉजिट पर लिक्विडिटी रन-ऑफ फैक्टर कितना लागू था?",
+    "hinglish": "13 Jan 2024 ke hisab se Slab B uninsured digital deposits par liquidity run-off factor kitna tha?"
+  },
+  {
+    "id": "Q020_changed",
+    "hindi": "ताज़ा परिपत्र में न्यूनतम लिक्विडिटी कवरेज रेशियो (LCR) में क्या परिवर्तन किया गया है?",
+    "hinglish": "Naye circular me minimum liquidity coverage ratio (LCR) me kya revision aaya hai?"
+  },
+  {
+    "id": "Q021_changed",
+    "hindi": "लिक्विडिटी रन-ऑफ फैक्टर अनुसूची में स्लैब B के लिए क्या नया संशोधन हुआ है?",
+    "hinglish": "Liquidity run-off factor schedule me Slab B ke liye kya change aaya hai?"
+  },
+  {
+    "id": "Q022_current",
+    "hindi": "नियामक रिटर्न देर से दाखिल करने पर हमें कितने दिनों की ग्रेस अवधि दी जाती है?",
+    "hinglish": "Regulatory filing late hone par humein kitne din ka grace period milta hai?"
+  },
+  {
+    "id": "Q023_current",
+    "hindi": "लगातार या दोबारा विलंबित फाइलिंग पर एस्केलेशन सरचार्ज की दर वर्तमान में कितनी है?",
+    "hinglish": "Bar-bar late filing karne par escalation surcharge abhi kitna charge hota hai?"
+  },
+  {
+    "id": "Q024_current",
+    "hindi": "स्लैब B के बकाया रिटर्न पर प्रतिदिन विलंब फाइलिंग जुर्माना कितना वसूला जाता है?",
+    "hinglish": "Slab B ke overdue returns par daily late filing penalty kitni lagti hai?"
+  },
+  {
+    "id": "Q025_as_of",
+    "hindi": "03-06-2022 की स्थिति के अनुसार विलंबित रेगुलेटरी फाइलिंग के लिए ग्रेस विंडो कितने दिन की थी?",
+    "hinglish": "03-06-2022 ke rules ke hisab se late regulatory filing ki grace window kitne din ki thi?"
+  },
+  {
+    "id": "Q026_as_of",
+    "hindi": "24 जनवरी, 2024 तक स्लैब B के ओवरड्यू रिटर्न्स पर दैनिक लेट फाइलिंग पेनल्टी कितनी लागू थी?",
+    "hinglish": "24-01-2024 tak Slab B overdue returns par per day late filing penalty kitni thi?"
+  },
+  {
+    "id": "Q027_changed",
+    "hindi": "नवीनतम परिपत्र में मानक विलंबित नियामक फाइलिंग की ग्रेस अवधि में क्या बदलाव किया गया है?",
+    "hinglish": "Naye circular me standard late regulatory filing grace window me kya change aaya hai?"
+  },
+  {
+    "id": "Q028_changed",
+    "hindi": "लेट फाइलिंग दैनिक जुर्माना अनुसूची में स्लैब B की दर में क्या संशोधन हुआ है?",
+    "hinglish": "Late filing daily penalty schedule me Slab B ke rate me kya badlav hua hai?"
+  },
+  {
+    "id": "Q029_current",
+    "hindi": "हमारी ग्रामीण शाखा में रात भर नकद रोकने की निर्धारित सीमा अभी कितनी है?",
+    "hinglish": "Humari rural branch me raat bhar cash hold karne ki retention limit abhi kitni hai?"
+  },
+  {
+    "id": "Q030_current",
+    "hindi": "ग्रामीण शाखा की तिजोरी के लिए न्यूनतम वॉल्ट इंश्योरेंस कवरेज कितना रखना अनिवार्य है?",
+    "hinglish": "Rural branch ke vault ke liye minimum insurance coverage kitna rakhna zaroori hai?"
+  },
+  {
+    "id": "Q031_current",
+    "hindi": "टियर 2 सामान्य ग्रामीण शाखाओं के लिए नकद पारगमन की अधिकतम सीमा कितनी निर्धारित है?",
+    "hinglish": "Tier 2 standard rural branches ke liye cash transit ki upper ceiling kitni fixed hai?"
+  },
+  {
+    "id": "Q032_as_of",
+    "hindi": "16-04-2022 के ऑडिट मानकों के अनुसार ग्रामीण शाखा की ओवरनाइट कैश रिटेंशन सीमा क्या थी?",
+    "hinglish": "16-04-2022 ke hisab se rural branch ki overnight cash retention limit kitni thi?"
+  },
+  {
+    "id": "Q033_as_of",
+    "hindi": "13 अगस्त, 2023 की तारीख पर टियर 2 मानक ग्रामीण शाखाओं की कैश ट्रांज़िट सीमा कितनी लागू थी?",
+    "hinglish": "13 August 2023 ko Tier 2 standard rural branches ke liye cash transit ceiling kya thi?"
+  },
+  {
+    "id": "Q034_changed",
+    "hindi": "नए परिपत्र में ग्रामीण शाखा के ओवरनाइट कैश रिटेंशन की सीमा में क्या संशोधन किया गया है?",
+    "hinglish": "Naye circular me rural branch overnight cash retention limit me kya update aaya hai?"
+  },
+  {
+    "id": "Q035_changed",
+    "hindi": "ग्रामीण शाखा नकद पारगमन सीमा तालिका में टियर 2 के लिए क्या परिवर्तन हुआ है?",
+    "hinglish": "Rural branch cash transit ceiling table me Tier 2 ke liye kya change hua hai?"
+  },
+  {
+    "id": "Q036_current",
+    "hindi": "असुरक्षित उपभोक्ता ऋण पर आधारभूत जोखिम भार वर्तमान में कितना निर्धारित किया गया है?",
+    "hinglish": "Unsecured consumer credit par baseline risk weight abhi kitna lagu hai?"
+  },
+  {
+    "id": "Q037_current",
+    "hindi": "पर्सनल क्रेडिट कार्ड बकाया राशि पर बैंक को कितना रिस्क वेट लागू करना होता है?",
+    "hinglish": "Personal credit card receivables par bank ko kitna risk weight apply karna hota hai?"
+  },
+  {
+    "id": "Q038_current",
+    "hindi": "बैंड 2 के उधारकर्ताओं के लिए असुरक्षित उपभोक्ता ऋण का जोखिम भार कितना है?",
+    "hinglish": "Band 2 borrowers ke liye unsecured consumer credit par risk weight kitna rakha gaya hai?"
+  },
+  {
+    "id": "Q039_as_of",
+    "hindi": "02-09-2022 की स्थिति में अनसिक्योर्ड कंज्यूमर क्रेडिट का बेसलाइन रिस्क वेट क्या था?",
+    "hinglish": "02-09-2022 ke time unsecured consumer credit ka baseline risk weight kya tha?"
+  },
+  {
+    "id": "Q040_as_of",
+    "hindi": "17 मई, 2024 के नियमों के तहत बैंड 2 बॉरोअर्स के अनसिक्योर्ड कंज्यूमर क्रेडिट पर कितना रिस्क वेट था?",
+    "hinglish": "17-05-2024 ko Band 2 borrowers ke unsecured consumer credit par risk weight kitna tha?"
+  },
+  {
+    "id": "Q041_changed",
+    "hindi": "ताज़ा परिपत्र में आधारभूत असुरक्षित उपभोक्ता ऋण के जोखिम भार में क्या बदलाव हुआ है?",
+    "hinglish": "Naye circular me baseline unsecured consumer credit risk weight me kya revision hua hai?"
+  },
+  {
+    "id": "Q042_changed",
+    "hindi": "अनसिक्योर्ड कंज्यूमर क्रेडिट रिस्क वेट बैंड्स में बैंड 2 के स्तर में क्या संशोधन किया गया है?",
+    "hinglish": "Unsecured consumer credit risk weight bands me Band 2 ke liye kya update hua hai?"
+  },
+  {
+    "id": "Q043_current",
+    "hindi": "ग्राहक शिकायत निवारण के लिए निर्धारित टर्नअराउंड अवधि वर्तमान में कितनी है?",
+    "hinglish": "Customer grievance redressal ke liye standard turnaround time abhi kitna hai?"
+  },
+  {
+    "id": "Q044_current",
+    "hindi": "शिकायत निवारण में विलंब होने पर ग्राहक को प्रतिदिन कितना हर्जाना देय होता है?",
+    "hinglish": "Grievance solve karne me delay hone par customer ko per day kitna compensation dena padta hai?"
+  },
+  {
+    "id": "Q045_current",
+    "hindi": "टियर 2 विफल सेटलमेंट शिकायत विवादों के समाधान के लिए अधिकतम कितनी अवधि तय है?",
+    "hinglish": "Tier 2 failed settlement grievance disputes ko resolve karne ka time window kitna hai?"
+  },
+  {
+    "id": "Q046_as_of",
+    "hindi": "21-08-2022 की तारीख में ग्राहक शिकायत निवारण की टर्नअराउंड अवधि कितनी लागू थी?",
+    "hinglish": "21-08-2022 ko customer grievance redressal ka turnaround window kitna tha?"
+  },
+  {
+    "id": "Q047_as_of",
+    "hindi": "6 मार्च, 2024 को टियर 2 फेल्ड सेटलमेंट ग्रीवांस डिस्प्यूट्स के निपटारे की समय-सीमा कितनी थी?",
+    "hinglish": "6 March 2024 ko Tier 2 failed settlement grievance disputes ki resolution window kitni thi?"
+  },
+  {
+    "id": "Q048_changed",
+    "hindi": "नवीनतम परिपत्र में ग्राहक शिकायत निवारण की टर्नअराउंड विंडो में क्या संशोधन हुआ है?",
+    "hinglish": "Latest circular me customer grievance redressal turnaround window me kya change kiya gaya hai?"
+  },
+  {
+    "id": "Q049_changed",
+    "hindi": "ग्रीवांस एस्केलेशन एसएलए तालिका में टियर 2 के लिए क्या परिवर्तन किया गया है?",
+    "hinglish": "Grievance escalation SLA table me Tier 2 ke liye kya update aaya hai?"
+  },
+  {
+    "id": "Q050_current",
+    "hindi": "मर्चेंट क्यूआर भुगतान के निपटान के लिए अनिवार्य सेटलमेंट विंडो वर्तमान में क्या निर्धारित है?",
+    "hinglish": "Merchant QR payments ke liye mandatory settlement window abhi kitni tay hai?"
+  },
+  {
+    "id": "Q051_current",
+    "hindi": "मर्चेंट क्यूआर इंटरचेंज शुल्क की अधिकतम सीमा अभी कितनी लागू है?",
+    "hinglish": "Merchant QR interchange fee ki maximum cap abhi kitni chal rahi hai?"
+  },
+  {
+    "id": "Q052_current",
+    "hindi": "स्लैब B के लेनदेन पर मर्चेंट क्यूआर इंटरचेंज शुल्क की दर क्या निर्धारित है?",
+    "hinglish": "Slab B transactions par merchant QR interchange fee kitni lagti hai?"
+  },
+  {
+    "id": "Q053_as_of",
+    "hindi": "12-05-2022 को मर्चेंट क्यूआर के लिए अनिवार्य सेटलमेंट विंडो कितनी थी?",
+    "hinglish": "12-05-2022 ko mandatory merchant QR settlement window kitni thi?"
+  },
+  {
+    "id": "Q054_as_of",
+    "hindi": "17 जून, 2023 की स्थिति में स्लैब B ट्रांज़ैक्शन के लिए मर्चेंट क्यूआर इंटरचेंज फी कितनी थी?",
+    "hinglish": "17 June 2023 ko Slab B transactions par merchant QR interchange fee kitni thi?"
+  },
+  {
+    "id": "Q055_changed",
+    "hindi": "नवीनतम परिपत्र में मर्चेंट क्यूआर सेटलमेंट विंडो को लेकर क्या बदलाव हुआ है?",
+    "hinglish": "Naye circular me merchant QR settlement window me kya update aaya hai?"
+  },
+  {
+    "id": "Q056_changed",
+    "hindi": "मर्चेंट क्यूआर इंटरचेंज स्लैब अनुसूची में स्लैब B के लिए क्या संशोधन किया गया है?",
+    "hinglish": "Merchant QR interchange slab schedule me Slab B ke liye kya revision hua hai?"
+  },
+  {
+    "id": "Q057_current",
+    "hindi": "ग्रीन बॉन्ड के तहत सत्यापित परियोजनाओं के लिए न्यूनतम आवंटन अनुपात कितना निर्धारित है?",
+    "hinglish": "Green bond ke under verified projects ka minimum allocation ratio abhi kitna hai?"
+  },
+  {
+    "id": "Q058_current",
+    "hindi": "ग्रीन बॉन्ड इम्पैक्ट ऑडिट की अनिवार्य आवृत्ति अभी कितनी तय की गई है?",
+    "hinglish": "Green bond ka impact audit kitne interval par karana mandatory hai?"
+  },
+  {
+    "id": "Q059_current",
+    "hindi": "बैंड 2 के बड़े कॉर्पोरेट ग्रीन बॉन्ड जारीकर्ताओं के लिए न्यूनतम ग्रीन शेयर कितना अनिवार्य है?",
+    "hinglish": "Band 2 large corporate green bond issuers ko kam se kam kitna green share rakhna hota hai?"
+  },
+  {
+    "id": "Q060_as_of",
+    "hindi": "05-11-2022 को ग्रीन बॉन्ड का न्यूनतम सत्यापित प्रोजेक्ट आवंटन अनुपात कितना था?",
+    "hinglish": "05-11-2022 ko green bond ka minimum verified project allocation ratio kitna tha?"
+  },
+  {
+    "id": "Q061_as_of",
+    "hindi": "17 जून, 2024 तक बैंड 2 के बड़े कॉर्पोरेट ग्रीन बॉन्ड इश्यूअर्स के लिए न्यूनतम ग्रीन शेयर कितना था?",
+    "hinglish": "17-06-2024 ko Band 2 large corporate green bond issuers ka minimum green share kitna tha?"
+  },
+  {
+    "id": "Q062_changed",
+    "hindi": "नए परिपत्र में ग्रीन बॉन्ड के न्यूनतम सत्यापित प्रोजेक्ट आवंटन में क्या परिवर्तन हुआ है?",
+    "hinglish": "Naye circular me green bond minimum verified project allocation me kya badlav kiya gaya hai?"
+  },
+  {
+    "id": "Q063_changed",
+    "hindi": "ग्रीन बॉन्ड सेक्टोरल न्यूनतम आवंटन तालिका में बैंड 2 के लिए क्या संशोधन हुआ है?",
+    "hinglish": "Green bond sectoral minimum allocation table me Band 2 ke liye kya update hua hai?"
+  },
+  {
+    "id": "Q064_current",
+    "hindi": "क्रॉस-बॉर्डर व्यक्तिगत प्रेषण के लिए प्रति प्रेषक वार्षिक अधिकतम सीमा कितनी निर्धारित है?",
+    "hinglish": "Cross-border personal remittance me har remitter ke liye annual ceiling kitni fixed hai?"
+  },
+  {
+    "id": "Q065_current",
+    "hindi": "सीमा-पार प्रेषण में प्रति ट्रांसफर अधिकतम सीमा अभी कितनी लागू है?",
+    "hinglish": "Cross-border remittance ke liye per-transfer cap abhi kitni hai?"
+  },
+  {
+    "id": "Q066_current",
+    "hindi": "टियर 2 विदेशी शिक्षा प्रेषण के लिए एकल ट्रांसफर की अधिकतम सीमा क्या है?",
+    "hinglish": "Tier 2 overseas education remittance me ek single transfer ki cap kitni rakhi gayi hai?"
+  },
+  {
+    "id": "Q067_as_of",
+    "hindi": "15-04-2022 की स्थिति के अनुसार क्रॉस-बॉर्डर पर्सनल रेमिटेंस की प्रति रेमिटर वार्षिक सीमा कितनी थी?",
+    "hinglish": "15-04-2022 ko cross-border personal remittance ki per remitter annual ceiling kya thi?"
+  },
+  {
+    "id": "Q068_as_of",
+    "hindi": "17 फरवरी, 2024 को टियर 2 ओवरसीज़ एजुकेशन रेमिटेंस के लिए सिंगल-ट्रांसफर कैप क्या थी?",
+    "hinglish": "17-02-2024 ke rules ke hisab se Tier 2 overseas education remittance ki single-transfer cap kya thi?"
+  },
+  {
+    "id": "Q069_changed",
+    "hindi": "ताज़ा परिपत्र में क्रॉस-बॉर्डर व्यक्तिगत प्रेषण की वार्षिक सीमा में क्या संशोधन किया गया है?",
+    "hinglish": "Latest circular me cross-border personal remittance ki annual ceiling me kya change kiya gaya hai?"
+  },
+  {
+    "id": "Q070_changed",
+    "hindi": "क्रॉस-बॉर्डर रेमिटेंस रिपोर्टिंग थ्रेशोल्ड में टियर 2 के प्रावधान में क्या बदलाव हुआ है?",
+    "hinglish": "Cross-border remittance reporting thresholds me Tier 2 ke liye kya badlav hua hai?"
+  },
+  {
+    "id": "Q071_current",
+    "hindi": "को-लेंडिंग व्यवस्था में ओरिजिनेटर के लिए न्यूनतम जोखिम धारण अनुपात कितना तय है?",
+    "hinglish": "Co-lending arrangement me originator ke liye minimum risk retention ratio kitna fixed hai?"
+  },
+  {
+    "id": "Q072_current",
+    "hindi": "को-लेंडिंग एस्क्रो खातों के मिलान की निर्धारित समय-सीमा वर्तमान में कितनी है?",
+    "hinglish": "Co-lending escrow reconciliation complete karne ki window abhi kitni hai?"
+  },
+  {
+    "id": "Q073_current",
+    "hindi": "स्लैब B वर्किंग कैपिटल लाइन्स पर को-लेंडिंग का न्यूनतम रिटेंशन कितना अनिवार्य है?",
+    "hinglish": "Slab B working capital lines par co-lending minimum retention kitna rakhna padta hai?"
+  },
+  {
+    "id": "Q074_as_of",
+    "hindi": "05-02-2022 को को-लेंडिंग ओरिजिनेटर का न्यूनतम रिस्क रिटेंशन रेशियो कितना लागू था?",
+    "hinglish": "05-02-2022 ko co-lending originator ka minimum risk retention ratio kitna tha?"
+  },
+  {
+    "id": "Q075_as_of",
+    "hindi": "21 जुलाई, 2023 की तारीख में स्लैब B वर्किंग कैपिटल लाइन्स के लिए को-लेंडिंग न्यूनतम रिटेंशन कितना था?",
+    "hinglish": "21 July 2023 ko Slab B working capital lines ke liye co-lending minimum retention kya tha?"
+  },
+  {
+    "id": "Q076_changed",
+    "hindi": "नवीनतम परिपत्र में को-लेंडिंग ओरिजिनेटर के न्यूनतम जोखिम धारण अनुपात में क्या परिवर्तन हुआ है?",
+    "hinglish": "Naye circular me co-lending originator ke minimum risk retention ratio me kya update aaya hai?"
+  },
+  {
+    "id": "Q077_changed",
+    "hindi": "को-लेंडिंग पार्टनर रिटेंशन अनुसूची में स्लैब B के लिए क्या संशोधन हुआ है?",
+    "hinglish": "Co-lending partner retention schedule me Slab B ke liye kya change hua hai?"
+  },
+  {
+    "id": "Q078_current",
+    "hindi": "किसी भी साइबर घटना की सूचना एमएफसीए (MFCA) को अनिवार्य रूप से कितनी अवधि के भीतर देनी होती है?",
+    "hinglish": "Cyber incident ki report MFCA ko kitne time ke andar bhejna mandatory hai?"
+  },
+  {
+    "id": "Q079_current",
+    "hindi": "साइबर घटना की फॉरेंसिक रूट-कॉज़ रिपोर्ट दाखिल करने की अंतिम समय-सीमा क्या निर्धारित है?",
+    "hinglish": "Cyber incident ki forensic root-cause report submit karne ki deadline abhi kya hai?"
+  },
+  {
+    "id": "Q080_current",
+    "hindi": "टियर 2 कोर पेमेंट साइबर आउटेज की स्थिति में बोर्ड को सूचित करने की अधिकतम अवधि कितनी है?",
+    "hinglish": "Tier 2 core payment cyber outage hone par board ko notify karne ka window kitna hai?"
+  },
+  {
+    "id": "Q081_as_of",
+    "hindi": "08-12-2022 की स्थिति के अनुसार एमएफसीए (MFCA) को साइबर घटना रिपोर्ट करने की अनिवार्य अवधि कितनी थी?",
+    "hinglish": "08-12-2022 ke rules ke hisab se MFCA ko cyber incident report karne ka mandatory window kitna tha?"
+  },
+  {
+    "id": "Q082_as_of",
+    "hindi": "15 जून, 2024 को टियर 2 कोर पेमेंट साइबर आउटेज के लिए बोर्ड को सूचित करने की समय-सीमा कितनी थी?",
+    "hinglish": "15 June 2024 ko Tier 2 core payment cyber outages ke liye board notification window kitni thi?"
+  },
+  {
+    "id": "Q083_changed",
+    "hindi": "ताज़ा परिपत्र में अनिवार्य साइबर घटना रिपोर्टिंग समय-सीमा में क्या संशोधन किया गया है?",
+    "hinglish": "Naye circular me mandatory cyber incident reporting window me kya badlav kiya gaya hai?"
+  },
+  {
+    "id": "Q084_changed",
+    "hindi": "साइबर घटना बोर्ड नोटिफिकेशन अनुसूची में टियर 2 की समय-सीमा में क्या बदलाव हुआ है?",
+    "hinglish": "Cyber incident board notification schedule me Tier 2 ke liye kya update hua hai?"
+  },
+  {
+    "id": "Q085_not_found",
+    "hindi": "ऑडिट जांच के लिए बताएं कि क्रिप्टोकरेंसी स्टेकिंग कस्टोडियन्स पर MFCA की पूंजी पर्याप्तता आवश्यकता क्या है?",
+    "hinglish": "Audit ke liye bataiye ki cryptocurrency staking custodians par MFCA ka capital adequacy norm kya hai?"
+  },
+  {
+    "id": "Q086_not_found",
+    "hindi": "MFCA के दिशानिर्देशों के अंतर्गत मैरीटाइम हल रीइंश्योरेंस के लिए न्यूनतम रिटेंशन अनुपात कितना निर्धारित है?",
+    "hinglish": "MFCA guidelines ke tahat maritime hull reinsurance ka minimum retention ratio kitna fixed hai?"
+  },
+  {
+    "id": "Q087_not_found",
+    "hindi": "एविएशन फ्यूल डेरिवेटिव हेजिंग मार्जिन के लिए MFCA द्वारा तय ऊपरी सीमा क्या है?",
+    "hinglish": "MFCA ne aviation fuel derivative hedging margin ki upper ceiling kitni rakhi hai?"
+  },
+  {
+    "id": "Q088_not_found",
+    "hindi": "MFCA नियमों के अनुसार सॉवरेन गोल्ड बॉन्ड के समयपूर्व मोचन की लॉक-इन अवधि कितनी है?",
+    "hinglish": "MFCA rules ke according sovereign gold bond ke early redemption ka lock-in period kitna hai?"
+  },
+  {
+    "id": "Q089_not_found",
+    "hindi": "कृषि गोदाम रसीद कोलैटरल पर MFCA द्वारा निर्धारित हेयरकट प्रतिशत कितना है?",
+    "hinglish": "Agricultural warehouse receipt collateral ke liye MFCA ka prescribed haircut kitna hai?"
+  },
+  {
+    "id": "Q090_not_found",
+    "hindi": "ऑफशोर सैटेलाइट स्पेक्ट्रम लीज़िंग ऋणों पर MFCA की वैधानिक ऋण सीमा कितनी रखी गई है?",
+    "hinglish": "Offshore satellite spectrum leasing loans ke liye MFCA ki statutory limit kitni tay hai?"
+  },
+  {
+    "id": "Q091_not_found",
+    "hindi": "सोलर पैनल टैरिफ सिक्योरिटाइज़ेशन के लिए MFCA द्वारा अनुमत अधिकतम अवधि कितनी है?",
+    "hinglish": "Solar panel tariff securitization ke liye MFCA ne max kitna tenor allow kiya hai?"
+  },
+  {
+    "id": "Q092_not_found",
+    "hindi": "नगरपालिका जल उपयोगिता बॉन्ड्स के लिए MFCA की न्यूनतम आरक्षित आवश्यकता क्या है?",
+    "hinglish": "Municipal water utility bonds par MFCA ka minimum reserve requirement kitna lagta hai?"
+  },
+  {
+    "id": "Q093_not_found",
+    "hindi": "बायोमेट्रिक पासपोर्ट सत्यापन कियोस्क के लिए MFCA द्वारा निर्धारित अधिकतम शुल्क सीमा क्या है?",
+    "hinglish": "Biometric passport verification kiosks par MFCA ne maximum fee cap kitni set ki hai?"
+  },
+  {
+    "id": "Q094_not_found",
+    "hindi": "रेलवे फ्रेट क्लियरिंगहाउस के लिए MFCA द्वारा तय अनिवार्य डाउनटाइम सीमा कितनी है?",
+    "hinglish": "Railway freight clearinghouses ke liye MFCA ne mandatory downtime ceiling kitni rakhi hai?"
+  },
+  {
+    "id": "Q095_not_found",
+    "hindi": "इस्पात उत्पादकों के लिए कार्बन क्रेडिट स्पॉट ऑक्शन सेटलमेंट शुल्क MFCA ने कितना तय किया है?",
+    "hinglish": "Steel producers ke carbon credit spot auction settlement par MFCA ki fee kitni hai?"
+  },
+  {
+    "id": "Q096_not_found",
+    "hindi": "पालतू पशु स्वास्थ्य सूक्ष्म-बीमा पूलों के लिए MFCA का न्यूनतम सॉल्वेंसी मार्जिन कितना है?",
+    "hinglish": "Pet health micro-insurance pools ke liye MFCA ne minimum solvency margin kitna rakha hai?"
+  },
+  {
+    "id": "Q097_not_found",
+    "hindi": "आवासीय रूफटॉप बैटरी लीज़ के लिए MFCA द्वारा निर्धारित अधिकतम लेवरेज अनुपात क्या है?",
+    "hinglish": "Residential rooftop battery leases ke liye MFCA ne maximum leverage ratio kitna fix kiya hai?"
+  },
+  {
+    "id": "Q098_not_found",
+    "hindi": "फ्रैक्शनल कमर्शियल टिंबर ट्रस्ट्स पर MFCA की कूलिंग-ऑफ अवधि कितनी लागू होती है?",
+    "hinglish": "Fractional commercial timber trusts ke liye MFCA ka cooling-off period kitne din ka hai?"
+  },
+  {
+    "id": "Q099_not_found",
+    "hindi": "ऑटोनॉमस ड्रोन डिलीवरी बीमाकर्ताओं के लिए MFCA का वार्षिक रिपोर्टिंग शुल्क कितना निर्धारित है?",
+    "hinglish": "Autonomous drone delivery insurers ko MFCA ki annual reporting fee kitni deni hoti hai?"
+  },
+  {
+    "id": "Q100_not_found",
+    "hindi": "फिल्म निर्माण कम्प्लीशन बॉन्ड्स के लिए MFCA ने न्यूनतम तरलता बफर कितना तय किया है?",
+    "hinglish": "Film production completion bonds par MFCA ka minimum liquidity buffer kitna zaroori hai?"
+  },
+  {
+    "id": "Q101_not_found",
+    "hindi": "विलंबित जियोथर्मल रॉयल्टी फाइलिंग पर MFCA द्वारा लगाया जाने वाला अधिकतम जुर्माना कितना है?",
+    "hinglish": "Delayed geothermal royalty filings par MFCA ne maximum penalty kitni rakhi hai?"
+  },
+  {
+    "id": "Q102_not_found",
+    "hindi": "डीप-सी मिनरल एक्सप्लोरेशन लेटर्स ऑफ क्रेडिट पर MFCA द्वारा निर्धारित मार्जिन कितना है?",
+    "hinglish": "Deep-sea mineral exploration letters of credit par MFCA ne kitna margin prescribe kiya hai?"
+  },
+  {
+    "id": "Q103_hindi",
+    "hindi": "ब्रांच में सूक्ष्म उद्यम ऋण देने की अधिकतम सीमा वर्तमान में कितनी तय है?",
+    "hinglish": "Branch me micro-enterprise loan dene ki maximum limit abhi kitni fixed hai?"
+  },
+  {
+    "id": "Q104_hindi",
+    "hindi": "सूक्ष्म उद्यम ऋण श्रेणी में न्यूनतम अनुपात कितना बनाए रखना आवश्यक है?",
+    "hinglish": "Micro-enterprise loan category me minimum ratio kitna maintain karna hota hai?"
+  },
+  {
+    "id": "Q105_hindi",
+    "hindi": "डिजिटल वॉलेट के माध्यम से एक बार के लेनदेन की अधिकतम सीमा कितनी निर्धारित है?",
+    "hinglish": "Digital wallet ke through ek transaction ki maximum limit kitni tay hai?"
+  },
+  {
+    "id": "Q106_hindi",
+    "hindi": "डिजिटल वॉलेट में पूरे महीने के लेनदेन की सीमा वर्तमान में कितनी है?",
+    "hinglish": "Digital wallet me pure mahine ki transaction limit abhi kitni hai?"
+  },
+  {
+    "id": "Q107_hindi",
+    "hindi": "न्यूनतम तरलता अनुपात (LCR) का वर्तमान मानक कितना निर्धारित किया गया है?",
+    "hinglish": "Minimum liquidity ratio (LCR) ka current norm kitna fixed hai?"
+  },
+  {
+    "id": "Q108_hindi",
+    "hindi": "तरलता अनुपात के अंतर्गत न्यूनतम बफर स्तर कितना रखा जाना चाहिए?",
+    "hinglish": "Liquidity ratio ke under minimum buffer level kitna rakhna chahiye?"
+  },
+  {
+    "id": "Q109_hindi",
+    "hindi": "विलंब जुर्माना लागू होने से पूर्व कितने दिनों की छूट अवधि प्रदान की जाती है?",
+    "hinglish": "Late penalty lagne se pehle kitne din ki chhoot avadhi milti hai?"
+  },
+  {
+    "id": "Q110_hindi",
+    "hindi": "विलंब जुर्माने पर अतिरिक्त सरचार्ज प्रतिशत वर्तमान में कितना लगाया जाता है?",
+    "hinglish": "Late penalty par extra surcharge percentage abhi kitna lagaya jata hai?"
+  },
+  {
+    "id": "Q111_hindi",
+    "hindi": "ग्रामीण शाखा में नकद रखने की ऊपरी सीमा अभी कितनी तय की गई है?",
+    "hinglish": "Rural branch me cash hold karne ki upper limit abhi kitni set ki gayi hai?"
+  },
+  {
+    "id": "Q112_hindi",
+    "hindi": "ग्रामीण शाखा के नकद बीमा के लिए न्यूनतम कवरेज सीमा कितनी निर्धारित है?",
+    "hinglish": "Rural branch ke cash insurance ki minimum coverage limit kitni fixed hai?"
+  },
+  {
+    "id": "Q113_hindi",
+    "hindi": "उपभोक्ता ऋणों पर वर्तमान में कितना जोखिम भार प्रतिशत लागू किया जा रहा है?",
+    "hinglish": "Consumer loans par abhi kitna risk weight percent lagu kiya ja raha hai?"
+  },
+  {
+    "id": "Q114_hindi",
+    "hindi": "उपभोक्ता क्रेडिट कार्ड ऋण पर निर्धारित जोखिम भार कितना है?",
+    "hinglish": "Consumer credit card loans par risk weight kitna fixed hai?"
+  },
+  {
+    "id": "Q115_hindi",
+    "hindi": "ग्राहक शिकायत के निवारण हेतु अधिकतम समय-सीमा कितनी तय की गई है?",
+    "hinglish": "Customer complaint resolve karne ke liye max time limit kitni rakhi gayi hai?"
+  },
+  {
+    "id": "Q116_hindi",
+    "hindi": "व्यापारी क्यूआर निपटान की निर्धारित अवधि वर्तमान में कितनी है?",
+    "hinglish": "Merchant QR settlement ka fixed period abhi kitna hai?"
+  },
+  {
+    "id": "Q117_hindi",
+    "hindi": "ग्रीन बॉन्ड में न्यूनतम आवंटन अनुपात कितना रखना अनिवार्य किया गया है?",
+    "hinglish": "Green bond me minimum allocation ratio kitna maintain karna mandatory hai?"
+  },
+  {
+    "id": "Q118_hindi",
+    "hindi": "विदेशी प्रेषण के लिए वार्षिक अधिकतम सीमा वर्तमान में कितनी निर्धारित है?",
+    "hinglish": "Foreign remittance ke liye annual max ceiling abhi kitni fixed hai?"
+  },
+  {
+    "id": "Q119_hindi",
+    "hindi": "सह-ऋण व्यवस्था में न्यूनतम धारण अनुपात कितना तय किया गया है?",
+    "hinglish": "Co-lending arrangement me minimum retention ratio kitna set kiya gaya hai?"
+  },
+  {
+    "id": "Q120_hindi",
+    "hindi": "साइबर घटना की रिपोर्टिंग करने की अधिकतम समय-सीमा वर्तमान में कितनी है?",
+    "hinglish": "Cyber incident report karne ki max time window abhi kitni hai?"
+  }
+]

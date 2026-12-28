@@ -1,0 +1,1225 @@
+[
+  {
+    "question_id": "V001",
+    "question": "What is the current monthly cash-out limit per ATM before a penalty is triggered?",
+    "qtype": "current",
+    "gold_answer": "10 hours",
+    "gold_circular": "MFCA/2025/DIR/214",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "20 hours",
+      "14 hours"
+    ],
+    "chain_id": "T01",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "V002",
+    "question": "What minimum monthly uptime percentage must our ATM network maintain today?",
+    "qtype": "current",
+    "gold_answer": "98%",
+    "gold_circular": "MFCA/2025/DIR/214",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "92%",
+      "95%"
+    ],
+    "chain_id": "T01",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "V003",
+    "question": "How long are we required to retain CCTV recordings from ATM sites?",
+    "qtype": "current",
+    "gold_answer": "90 days",
+    "gold_circular": "MFCA/2025/DIR/214",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "T01",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "V004",
+    "question": "What minimum cash margin must we collect when issuing an unsecured financial guarantee now?",
+    "qtype": "current",
+    "gold_answer": "35%",
+    "gold_circular": "MFCA/2025/DIR/241",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "25%",
+      "30%"
+    ],
+    "chain_id": "T02",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "V005",
+    "question": "What is the maximum original tenure permitted for a bank guarantee under current rules?",
+    "qtype": "current",
+    "gold_answer": "10 years",
+    "gold_circular": "MFCA/2025/DIR/241",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "5 years",
+      "7 years"
+    ],
+    "chain_id": "T02",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "V006",
+    "question": "For a mid-tier bank, what is the current single-beneficiary guarantee exposure cap?",
+    "qtype": "current",
+    "gold_answer": "INR 60 crore",
+    "gold_circular": "MFCA/2025/DIR/241",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "INR 25 crore",
+      "INR 40 crore"
+    ],
+    "chain_id": "T02",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "V007",
+    "question": "What is the current per-transaction limit for standard recurring ACH debit mandates?",
+    "qtype": "current",
+    "gold_answer": "INR 20 lakh",
+    "gold_circular": "MFCA/2025/DIR/278",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "INR 5 lakh",
+      "INR 10 lakh"
+    ],
+    "chain_id": "T03",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "V008",
+    "question": "What is the maximum dishonour fee a bank can charge when an ACH debit fails for insufficient funds?",
+    "qtype": "current",
+    "gold_answer": "INR 500",
+    "gold_circular": "MFCA/2025/DIR/278",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "INR 250",
+      "INR 350"
+    ],
+    "chain_id": "T03",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "V009",
+    "question": "How quickly must we complete ACH mandate registration under the latest circular?",
+    "qtype": "current",
+    "gold_answer": "2 business days",
+    "gold_circular": "MFCA/2025/DIR/278",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "10 business days",
+      "5 business days"
+    ],
+    "chain_id": "T03",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "V010",
+    "question": "What is the maximum continuous tenure allowed for a bank's statutory audit firm today?",
+    "qtype": "current",
+    "gold_answer": "2 years",
+    "gold_circular": "MFCA/2026/DIR/305",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "4 years",
+      "3 years"
+    ],
+    "chain_id": "T04",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "V011",
+    "question": "How many banks can a single statutory audit firm audit concurrently right now?",
+    "qtype": "current",
+    "gold_answer": "4 banks",
+    "gold_circular": "MFCA/2026/DIR/305",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "8 banks",
+      "6 banks"
+    ],
+    "chain_id": "T04",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "V012",
+    "question": "At least how many full-time partners must an audit firm have to audit a Tier-1 bank?",
+    "qtype": "current",
+    "gold_answer": "5 partners",
+    "gold_circular": "MFCA/2026/DIR/305",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "T04",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "V013",
+    "question": "After how many months of no customer transactions should a savings account be marked inoperative?",
+    "qtype": "current",
+    "gold_answer": "18 months",
+    "gold_circular": "MFCA/2026/DIR/319",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "36 months",
+      "24 months"
+    ],
+    "chain_id": "T05",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "V014",
+    "question": "How many working days do branches have to reactivate an inoperative account once verified?",
+    "qtype": "current",
+    "gold_answer": "2 working days",
+    "gold_circular": "MFCA/2026/DIR/319",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "7 working days",
+      "4 working days"
+    ],
+    "chain_id": "T05",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "V015",
+    "question": "How much fee can a branch charge a customer to reactivate a dormant account?",
+    "qtype": "current",
+    "gold_answer": "INR 0",
+    "gold_circular": "MFCA/2026/DIR/319",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "T05",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "V016",
+    "question": "What is the maximum invoice maturity currently eligible for trade receivables discounting?",
+    "qtype": "current",
+    "gold_answer": "180 days",
+    "gold_circular": "MFCA/2026/DIR/331",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "90 days",
+      "120 days"
+    ],
+    "chain_id": "T06",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "V017",
+    "question": "What minimum reserve margin applies to non-recourse factoring facilities today?",
+    "qtype": "current",
+    "gold_answer": "12%",
+    "gold_circular": "MFCA/2026/DIR/331",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "20%",
+      "15%"
+    ],
+    "chain_id": "T06",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "V018",
+    "question": "What is the current single-buyer exposure cap for recourse factoring?",
+    "qtype": "current",
+    "gold_answer": "INR 35 crore",
+    "gold_circular": "MFCA/2026/DIR/331",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "INR 15 crore",
+      "INR 25 crore"
+    ],
+    "chain_id": "T06",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "V019",
+    "question": "What is the current minimum holding period for securitizing loans with original tenor over 2 years?",
+    "qtype": "current",
+    "gold_answer": "6 months",
+    "gold_circular": "MFCA/2026/DIR/347",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "12 months",
+      "9 months"
+    ],
+    "chain_id": "T07",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "V020",
+    "question": "What minimum retention requirement must originators hold on long-term securitized loan pools now?",
+    "qtype": "current",
+    "gold_answer": "5%",
+    "gold_circular": "MFCA/2026/DIR/347",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "10%",
+      "8%"
+    ],
+    "chain_id": "T07",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "V021",
+    "question": "What is the active single-pool direct assignment cap after the 2026 amendment?",
+    "qtype": "current",
+    "gold_answer": "INR 250 crore",
+    "gold_circular": "MFCA/2023/DIR/208",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "INR 150 crore"
+    ],
+    "chain_id": "T07",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "V022",
+    "question": "What is the current fortnightly average borrowing ceiling in call and notice money for scheduled banks?",
+    "qtype": "current",
+    "gold_answer": "125%",
+    "gold_circular": "MFCA/2026/DIR/362",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "100%",
+      "115%"
+    ],
+    "chain_id": "T08",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "V023",
+    "question": "What is the maximum single-day peak borrowing limit in the call and notice money market today?",
+    "qtype": "current",
+    "gold_answer": "150%",
+    "gold_circular": "MFCA/2026/DIR/362",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "125%",
+      "140%"
+    ],
+    "chain_id": "T08",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "V024",
+    "question": "What lending cap applies to cooperative banks in the call money market under the rules in force?",
+    "qtype": "current",
+    "gold_answer": "3%",
+    "gold_circular": "MFCA/2024/DIR/226",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "2%"
+    ],
+    "chain_id": "T08",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "V025",
+    "question": "As of 2020-08-15, what was the monthly ATM cash-out penalty per machine?",
+    "qtype": "as_of_date",
+    "gold_answer": "INR 5,000",
+    "gold_circular": "MFCA/2019/DIR/018",
+    "gold_page": 1,
+    "as_of": "2020-08-15",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "INR 8,000",
+      "INR 12,000"
+    ],
+    "chain_id": "T01",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "V026",
+    "question": "As of 2023-06-10, what minimum monthly uptime was required for bank ATMs?",
+    "qtype": "as_of_date",
+    "gold_answer": "95%",
+    "gold_circular": "MFCA/2022/DIR/109",
+    "gold_page": 1,
+    "as_of": "2023-06-10",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "92%",
+      "98%"
+    ],
+    "chain_id": "T01",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "V027",
+    "question": "As of 2021-01-20, what was the minimum cash margin for unsecured financial guarantees?",
+    "qtype": "as_of_date",
+    "gold_answer": "25%",
+    "gold_circular": "MFCA/2019/DIR/042",
+    "gold_page": 1,
+    "as_of": "2021-01-20",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "30%",
+      "35%"
+    ],
+    "chain_id": "T02",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "V028",
+    "question": "As of 2024-03-12, what was the single-beneficiary guarantee cap for mid-tier banks?",
+    "qtype": "as_of_date",
+    "gold_answer": "INR 40 crore",
+    "gold_circular": "MFCA/2022/DIR/137",
+    "gold_page": 2,
+    "as_of": "2024-03-12",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "INR 25 crore",
+      "INR 60 crore"
+    ],
+    "chain_id": "T02",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "V029",
+    "question": "As of 2021-05-01, how many business days were allowed for ACH mandate registration?",
+    "qtype": "as_of_date",
+    "gold_answer": "10 business days",
+    "gold_circular": "MFCA/2019/DIR/067",
+    "gold_page": 1,
+    "as_of": "2021-05-01",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "5 business days",
+      "2 business days"
+    ],
+    "chain_id": "T03",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "V030",
+    "question": "As of 2024-09-18, what was the single-transaction ceiling for recurring ACH debit mandates?",
+    "qtype": "as_of_date",
+    "gold_answer": "INR 10 lakh",
+    "gold_circular": "MFCA/2023/DIR/152",
+    "gold_page": 1,
+    "as_of": "2024-09-18",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "INR 5 lakh",
+      "INR 20 lakh"
+    ],
+    "chain_id": "T03",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "V031",
+    "question": "As of 2021-11-10, what was the mandatory cooling-off period for outgoing statutory auditors?",
+    "qtype": "as_of_date",
+    "gold_answer": "2 years",
+    "gold_circular": "MFCA/2020/DIR/023",
+    "gold_page": 1,
+    "as_of": "2021-11-10",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "4 years",
+      "6 years"
+    ],
+    "chain_id": "T04",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "V032",
+    "question": "As of 2025-02-20, how many concurrent bank audits could an audit firm take on?",
+    "qtype": "as_of_date",
+    "gold_answer": "6 banks",
+    "gold_circular": "MFCA/2023/DIR/164",
+    "gold_page": 1,
+    "as_of": "2025-02-20",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "8 banks",
+      "4 banks"
+    ],
+    "chain_id": "T04",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "V033",
+    "question": "As of 2022-04-05, how many months of inactivity made a savings account inoperative?",
+    "qtype": "as_of_date",
+    "gold_answer": "36 months",
+    "gold_circular": "MFCA/2020/DIR/051",
+    "gold_page": 1,
+    "as_of": "2022-04-05",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "24 months",
+      "18 months"
+    ],
+    "chain_id": "T05",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "V034",
+    "question": "As of 2024-11-15, what was the turnaround time to reactivate an inoperative account?",
+    "qtype": "as_of_date",
+    "gold_answer": "4 working days",
+    "gold_circular": "MFCA/2023/DIR/179",
+    "gold_page": 2,
+    "as_of": "2024-11-15",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "7 working days",
+      "2 working days"
+    ],
+    "chain_id": "T05",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "V035",
+    "question": "As of 2022-07-01, what minimum reserve margin was required on non-recourse factoring?",
+    "qtype": "as_of_date",
+    "gold_answer": "20%",
+    "gold_circular": "MFCA/2020/DIR/084",
+    "gold_page": 1,
+    "as_of": "2022-07-01",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "15%",
+      "12%"
+    ],
+    "chain_id": "T06",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "V036",
+    "question": "As of 2025-01-10, what was the maximum invoice maturity allowed for receivables discounting?",
+    "qtype": "as_of_date",
+    "gold_answer": "120 days",
+    "gold_circular": "MFCA/2023/DIR/195",
+    "gold_page": 1,
+    "as_of": "2025-01-10",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "90 days",
+      "180 days"
+    ],
+    "chain_id": "T06",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "V037",
+    "question": "As of 2022-09-01, what was the single-pool direct assignment cap?",
+    "qtype": "as_of_date",
+    "gold_answer": "INR 150 crore",
+    "gold_circular": "MFCA/2020/DIR/096",
+    "gold_page": 1,
+    "as_of": "2022-09-01",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "INR 250 crore"
+    ],
+    "chain_id": "T07",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "V038",
+    "question": "As of 2025-06-15, what minimum holding period applied to loans with tenor over 2 years?",
+    "qtype": "as_of_date",
+    "gold_answer": "9 months",
+    "gold_circular": "MFCA/2023/DIR/208",
+    "gold_page": 1,
+    "as_of": "2025-06-15",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "12 months",
+      "6 months"
+    ],
+    "chain_id": "T07",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "V039",
+    "question": "As of 2022-12-01, what was the fortnightly average call money borrowing limit for scheduled banks?",
+    "qtype": "as_of_date",
+    "gold_answer": "100%",
+    "gold_circular": "MFCA/2021/DIR/019",
+    "gold_page": 1,
+    "as_of": "2022-12-01",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "115%",
+      "125%"
+    ],
+    "chain_id": "T08",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "V040",
+    "question": "As of 2025-08-20, what was the single-day peak borrowing cap in call and notice money?",
+    "qtype": "as_of_date",
+    "gold_answer": "140%",
+    "gold_circular": "MFCA/2024/DIR/226",
+    "gold_page": 1,
+    "as_of": "2025-08-20",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "125%",
+      "150%"
+    ],
+    "chain_id": "T08",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "V041",
+    "question": "How did the monthly ATM cash-out duration limit change in the 2025 circular compared to the previous version?",
+    "qtype": "what_changed",
+    "gold_answer": "10 hours",
+    "gold_circular": "MFCA/2025/DIR/214",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "14 hours",
+    "stale_values": [
+      "20 hours",
+      "14 hours"
+    ],
+    "chain_id": "T01",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "V042",
+    "question": "What did the flat monthly penalty per ATM change to in 2025, and what was it previously?",
+    "qtype": "what_changed",
+    "gold_answer": "INR 12,000",
+    "gold_circular": "MFCA/2025/DIR/214",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "INR 8,000",
+    "stale_values": [
+      "INR 5,000",
+      "INR 8,000"
+    ],
+    "chain_id": "T01",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "V043",
+    "question": "How was the minimum cash margin for unsecured financial guarantees revised in the latest circular?",
+    "qtype": "what_changed",
+    "gold_answer": "35%",
+    "gold_circular": "MFCA/2025/DIR/241",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "30%",
+    "stale_values": [
+      "25%",
+      "30%"
+    ],
+    "chain_id": "T02",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "V044",
+    "question": "What changed for the maximum original tenure of a bank guarantee in 2025 compared to the 2022 circular?",
+    "qtype": "what_changed",
+    "gold_answer": "10 years",
+    "gold_circular": "MFCA/2025/DIR/241",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": "7 years",
+    "stale_values": [
+      "5 years",
+      "7 years"
+    ],
+    "chain_id": "T02",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "V045",
+    "question": "How did the per-transaction recurring ACH debit ceiling change from the 2023 circular to the 2025 circular?",
+    "qtype": "what_changed",
+    "gold_answer": "INR 20 lakh",
+    "gold_circular": "MFCA/2025/DIR/278",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "INR 10 lakh",
+    "stale_values": [
+      "INR 5 lakh",
+      "INR 10 lakh"
+    ],
+    "chain_id": "T03",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "V046",
+    "question": "What did the maximum ACH dishonour fee increase to in the latest revision, up from what prior cap?",
+    "qtype": "what_changed",
+    "gold_answer": "INR 500",
+    "gold_circular": "MFCA/2025/DIR/278",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": "INR 350",
+    "stale_values": [
+      "INR 250",
+      "INR 350"
+    ],
+    "chain_id": "T03",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "V047",
+    "question": "How did the statutory audit firm maximum continuous tenure change in 2026 versus the 2023 norm?",
+    "qtype": "what_changed",
+    "gold_answer": "2 years",
+    "gold_circular": "MFCA/2026/DIR/305",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "3 years",
+    "stale_values": [
+      "4 years",
+      "3 years"
+    ],
+    "chain_id": "T04",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "V048",
+    "question": "What was the statutory auditor cooling-off period raised to in 2026, and what was it before?",
+    "qtype": "what_changed",
+    "gold_answer": "6 years",
+    "gold_circular": "MFCA/2026/DIR/305",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "4 years",
+    "stale_values": [
+      "2 years",
+      "4 years"
+    ],
+    "chain_id": "T04",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "V049",
+    "question": "How did the advance notice period before marking an account inoperative change in 2026?",
+    "qtype": "what_changed",
+    "gold_answer": "90 days",
+    "gold_circular": "MFCA/2026/DIR/319",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "60 days",
+    "stale_values": [
+      "30 days",
+      "60 days"
+    ],
+    "chain_id": "T05",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "V050",
+    "question": "What changed in the dormant account reactivation turnaround time between the 2023 and 2026 circulars?",
+    "qtype": "what_changed",
+    "gold_answer": "2 working days",
+    "gold_circular": "MFCA/2026/DIR/319",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": "4 working days",
+    "stale_values": [
+      "7 working days",
+      "4 working days"
+    ],
+    "chain_id": "T05",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "V051",
+    "question": "How was the maximum invoice maturity for trade receivables discounting modified in 2026?",
+    "qtype": "what_changed",
+    "gold_answer": "180 days",
+    "gold_circular": "MFCA/2026/DIR/331",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "120 days",
+    "stale_values": [
+      "90 days",
+      "120 days"
+    ],
+    "chain_id": "T06",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "V052",
+    "question": "What did the single-buyer recourse factoring cap move to in 2026 compared to the earlier 2023 cap?",
+    "qtype": "what_changed",
+    "gold_answer": "INR 35 crore",
+    "gold_circular": "MFCA/2026/DIR/331",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": "INR 25 crore",
+    "stale_values": [
+      "INR 15 crore",
+      "INR 25 crore"
+    ],
+    "chain_id": "T06",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "V053",
+    "question": "How did the 2026 amendment change the minimum holding period (MHP) for securitizing long-term loans?",
+    "qtype": "what_changed",
+    "gold_answer": "6 months",
+    "gold_circular": "MFCA/2026/DIR/347",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "9 months",
+    "stale_values": [
+      "12 months",
+      "9 months"
+    ],
+    "chain_id": "T07",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "V054",
+    "question": "What was the originator minimum retention requirement (MRR) reduced to in 2026, from what previous level?",
+    "qtype": "what_changed",
+    "gold_answer": "5%",
+    "gold_circular": "MFCA/2026/DIR/347",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "8%",
+    "stale_values": [
+      "10%",
+      "8%"
+    ],
+    "chain_id": "T07",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "V055",
+    "question": "How did the 2026 amendment revise the fortnightly average call money borrowing limit from the 2024 circular?",
+    "qtype": "what_changed",
+    "gold_answer": "125%",
+    "gold_circular": "MFCA/2026/DIR/362",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "115%",
+    "stale_values": [
+      "100%",
+      "115%"
+    ],
+    "chain_id": "T08",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "V056",
+    "question": "What did the single-day peak borrowing limit in call and notice money increase to in 2026, and what was it previously?",
+    "qtype": "what_changed",
+    "gold_answer": "150%",
+    "gold_circular": "MFCA/2026/DIR/362",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "140%",
+    "stale_values": [
+      "125%",
+      "140%"
+    ],
+    "chain_id": "T08",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "V057",
+    "question": "आज के नियम के अनुसार महीने में एटीएम में कैश खत्म रहने की अधिकतम सीमा कितनी है?",
+    "qtype": "hindi",
+    "gold_answer": "10 hours",
+    "gold_circular": "MFCA/2025/DIR/214",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "20 hours",
+      "14 hours"
+    ],
+    "chain_id": "T01",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "V058",
+    "question": "वर्तमान में एटीएम कैश-आउट सीमा पार होने पर प्रति एटीएम मासिक जुर्माना कितना है?",
+    "qtype": "hindi",
+    "gold_answer": "INR 12,000",
+    "gold_circular": "MFCA/2025/DIR/214",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "INR 5,000",
+      "INR 8,000"
+    ],
+    "chain_id": "T01",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "V059",
+    "question": "अनसिक्योर्ड फाइनेंशियल बैंक गारंटी जारी करने पर अभी न्यूनतम कैश मार्जिन कितना रखना होता है?",
+    "qtype": "hindi",
+    "gold_answer": "35%",
+    "gold_circular": "MFCA/2025/DIR/241",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "25%",
+      "30%"
+    ],
+    "chain_id": "T02",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "V060",
+    "question": "बैंक गारंटी इनवोक होने पर भुगतान कितने कार्य दिवसों में करना अनिवार्य है?",
+    "qtype": "hindi",
+    "gold_answer": "3 working days",
+    "gold_circular": "MFCA/2025/DIR/241",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "T02",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "V061",
+    "question": "अब स्टैंडर्ड रिकरिंग एसीएच डेबिट मैंडेट में एक लेन-देन की अधिकतम सीमा क्या है?",
+    "qtype": "hindi",
+    "gold_answer": "INR 20 lakh",
+    "gold_circular": "MFCA/2025/DIR/278",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "INR 5 lakh",
+      "INR 10 lakh"
+    ],
+    "chain_id": "T03",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "V062",
+    "question": "ग्राहक को एसीएच डेबिट से कम से कम कितने घंटे पहले प्री-डेबिट अलर्ट भेजना जरूरी है?",
+    "qtype": "hindi",
+    "gold_answer": "24 hours",
+    "gold_circular": "MFCA/2025/DIR/278",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "T03",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "V063",
+    "question": "किसी बैंक के स्टैच्यूटरी ऑडिटर फर्म के लिए वर्तमान में कूलिंग-ऑफ अवधि कितने साल है?",
+    "qtype": "hindi",
+    "gold_answer": "6 years",
+    "gold_circular": "MFCA/2026/DIR/305",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "2 years",
+      "4 years"
+    ],
+    "chain_id": "T04",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "V064",
+    "question": "एक ऑडिट फर्म आज की तारीख में एक साथ अधिकतम कितने बैंकों का ऑडिट कर सकती है?",
+    "qtype": "hindi",
+    "gold_answer": "4 banks",
+    "gold_circular": "MFCA/2026/DIR/305",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "8 banks",
+      "6 banks"
+    ],
+    "chain_id": "T04",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "V065",
+    "question": "खाते को इनऑपरेटिव घोषित करने से पहले ग्राहक को कितने दिन पहले नोटिस देना होता है?",
+    "qtype": "hindi",
+    "gold_answer": "90 days",
+    "gold_circular": "MFCA/2026/DIR/319",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "30 days",
+      "60 days"
+    ],
+    "chain_id": "T05",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "V066",
+    "question": "नॉन-रिकोर्स फैक्टरिंग में अभी न्यूनतम रिजर्व मार्जिन कितना प्रतिशत तय है?",
+    "qtype": "hindi",
+    "gold_answer": "12%",
+    "gold_circular": "MFCA/2026/DIR/331",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "20%",
+      "15%"
+    ],
+    "chain_id": "T06",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "V067",
+    "question": "लॉन्ग-टर्म लोन सिक्योरिटाइजेशन के लिए अभी मिनिमम होल्डिंग पीरियड कितना है?",
+    "qtype": "hindi",
+    "gold_answer": "6 months",
+    "gold_circular": "MFCA/2026/DIR/347",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "12 months",
+      "9 months"
+    ],
+    "chain_id": "T07",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "V068",
+    "question": "कॉल मनी डील होने के कितने मिनट के भीतर सेंट्रल ट्रेडिंग प्लेटफॉर्म पर रिपोर्ट करनी होती है?",
+    "qtype": "hindi",
+    "gold_answer": "15 minutes",
+    "gold_circular": "MFCA/2026/DIR/362",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "T08",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "V069",
+    "question": "What minimum proportion of INR 100 notes must be loaded in rural ATM cassettes?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "T01",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "V070",
+    "question": "What is the maximum insurance deductible permitted for cash-in-transit vans?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "T01",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "V071",
+    "question": "What is the ceiling on annual commission rates banks may charge on performance guarantees?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "T02",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "V072",
+    "question": "What minimum external credit rating is required for a foreign counter-guaranteeing bank?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "T02",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "V073",
+    "question": "What is the daily batch cutoff time for uploading ACH credit files?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "T03",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "V074",
+    "question": "What penalty applies when a sponsor bank delays settlement of ACH paper mandates?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "T03",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "V075",
+    "question": "What is the maximum statutory audit fee a bank may pay as a percentage of net profit?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "T04",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "V076",
+    "question": "What is the mandatory retirement age limit for signing partners of bank statutory audit firms?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "T04",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "V077",
+    "question": "What interest rate must banks credit on unclaimed balances transferred to the statutory reserve?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "T05",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "V078",
+    "question": "What is the maximum discount rate spread permitted on export factoring invoices?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "T06",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "V079",
+    "question": "What minimum credit rating must a securitization special purpose vehicle obtain before issuance?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "T07",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "V080",
+    "question": "What is the overnight lending limit for foreign bank branches in the notice money market?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "T08",
+    "degradation_tier": "clean"
+  }
+]

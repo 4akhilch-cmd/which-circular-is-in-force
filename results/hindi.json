@@ -1,0 +1,122 @@
+{
+ "Original wording": {
+  "questions": 120,
+  "answer_acc": {
+   "successes": 113,
+   "total": 120,
+   "rate": 0.9416666666666667,
+   "ci_low": 0.8844740790888672,
+   "ci_high": 0.97145899015576
+  },
+  "stale_rate": {
+   "successes": 1,
+   "total": 102,
+   "rate": 0.00980392156862745,
+   "ci_low": 0.0017327343782743837,
+   "ci_high": 0.053457915325896374
+  },
+  "citation_acc": {
+   "successes": 119,
+   "total": 120,
+   "rate": 0.9916666666666667,
+   "ci_low": 0.9543037082724115,
+   "ci_high": 0.9985274442829282
+  }
+ },
+ "Hindi": {
+  "questions": 120,
+  "answer_acc": {
+   "successes": 105,
+   "total": 120,
+   "rate": 0.875,
+   "ci_low": 0.8039705972707158,
+   "ci_high": 0.922765027559628
+  },
+  "stale_rate": {
+   "successes": 2,
+   "total": 102,
+   "rate": 0.0196078431372549,
+   "ci_low": 0.005393752121060413,
+   "ci_high": 0.06869308458902693
+  },
+  "citation_acc": {
+   "successes": 114,
+   "total": 120,
+   "rate": 0.95,
+   "ci_low": 0.8951971140756136,
+   "ci_high": 0.9768856357207989
+  }
+ },
+ "Hinglish": {
+  "questions": 120,
+  "answer_acc": {
+   "successes": 97,
+   "total": 120,
+   "rate": 0.8083333333333333,
+   "ci_low": 0.7287884392669061,
+   "ci_high": 0.8687497411491546
+  },
+  "stale_rate": {
+   "successes": 0,
+   "total": 102,
+   "rate": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 0.03629446269825417
+  },
+  "citation_acc": {
+   "successes": 101,
+   "total": 120,
+   "rate": 0.8416666666666667,
+   "ci_low": 0.765906675868092,
+   "ci_high": 0.8962302267551102
+  }
+ },
+ "Hindi, word list off": {
+  "questions": 120,
+  "answer_acc": {
+   "successes": 18,
+   "total": 120,
+   "rate": 0.15,
+   "ci_low": 0.09703812258991285,
+   "ci_high": 0.2246752942350994
+  },
+  "stale_rate": {
+   "successes": 0,
+   "total": 102,
+   "rate": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 0.03629446269825417
+  },
+  "citation_acc": {
+   "successes": 18,
+   "total": 120,
+   "rate": 0.15,
+   "ci_low": 0.09703812258991285,
+   "ci_high": 0.2246752942350994
+  }
+ },
+ "Hinglish, word list off": {
+  "questions": 120,
+  "answer_acc": {
+   "successes": 36,
+   "total": 120,
+   "rate": 0.3,
+   "ci_low": 0.22525624171524739,
+   "ci_high": 0.38715142504190236
+  },
+  "stale_rate": {
+   "successes": 15,
+   "total": 102,
+   "rate": 0.14705882352941177,
+   "ci_low": 0.09119114576339783,
+   "ci_high": 0.22854612202360514
+  },
+  "citation_acc": {
+   "successes": 36,
+   "total": 120,
+   "rate": 0.3,
+   "ci_low": 0.22525624171524739,
+   "ci_high": 0.38715142504190236
+  }
+ }
+}

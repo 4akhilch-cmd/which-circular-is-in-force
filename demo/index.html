@@ -1,0 +1,2101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Which Circular Is In Force? - Patram 1.5 Demo</title>
+  <style>
+    :root {
+      --bg: #eaf1f8;
+      --surface: #f5f9fd;
+      --card-inner: #ffffff;
+      --ink: #0f172a;
+      --muted: #334155;
+      --border: #bfd4ea;
+      --brand: #05539c;
+      --brand-hover: #04427d;
+      --brand-ink: #ffffff;
+      --brand-sub: #e2eef9;
+      --accent-orange: #f59222;
+      --stale-bg: #fef2f2;
+      --stale-border: #dc2626;
+      --stale-ink: #991b1b;
+      --ok-bg: #ecfdf5;
+      --ok-border: #059669;
+      --ok-ink: #065f46;
+      --warn-bg: #fffbeb;
+      --warn-border: #b45309;
+      --warn-ink: #78350f;
+      --focus: #05539c;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--brand);
+      color: var(--brand-ink);
+      padding: 0.5rem 0.9rem;
+      font-weight: 600;
+      z-index: 100;
+    }
+    .skip-link:focus { left: 0.5rem; top: 0.5rem; }
+
+    header {
+      background: var(--brand);
+      color: var(--brand-ink);
+      border-bottom: 4px solid var(--accent-orange);
+      padding: 1.1rem 1rem 1.15rem;
+    }
+    .wrap {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .eyebrow {
+      font-size: 0.95rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--brand-sub);
+      font-weight: 700;
+      margin: 0 0 0.25rem;
+    }
+    header h1 {
+      margin: 0 0 0.35rem;
+      font-size: clamp(1.5rem, 2.8vw, 1.95rem);
+      line-height: 1.2;
+    }
+    .problem-line {
+      margin: 0;
+      font-size: clamp(1rem, 1.8vw, 1.12rem);
+      color: var(--brand-sub);
+      max-width: 70ch;
+    }
+
+    main {
+      padding: 1rem 1rem 2.5rem;
+    }
+
+    .banner.simulated { background: #fee2e2; color: #7f1d1d; border: 2px solid #b91c1c; padding: 0.75rem 1rem; margin-bottom: 1rem; border-radius: 8px; }
+    .banner.simulated[hidden] { display: none; }
+    .notice {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      color: var(--warn-ink);
+      border-radius: 8px;
+      padding: 0.75rem 1rem;
+      margin-bottom: 1rem;
+      font-size: 1rem;
+      font-weight: 600;
+    }
+    .offline-note {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      border-radius: 8px;
+      padding: 0.7rem 1rem;
+      margin: 0 0 1rem;
+      font-size: 1rem;
+      font-weight: 600;
+    }
+    .offline-note[hidden] { display: none; }
+
+    .section-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.05rem 1.2rem;
+      margin-bottom: 1rem;
+    }
+    .section-card[hidden] { display: none; }
+
+    .section-title {
+      margin: 0;
+      font-size: 1.12rem;
+      color: var(--brand);
+    }
+
+    /* Live ask box */
+    .ask-form {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 230px) auto;
+      gap: 0.65rem;
+      align-items: end;
+      margin-top: 0.7rem;
+    }
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+      min-width: 0;
+    }
+    .field-group label {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .field-group input[type="text"],
+    .field-group input[type="date"] {
+      width: 100%;
+      min-width: 0;
+      padding: 0.55rem 0.7rem;
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      font-size: 1rem;
+      font-family: inherit;
+      background: var(--card-inner);
+      color: var(--ink);
+    }
+    @media (max-width: 720px) {
+      .ask-form {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .ask-status {
+      margin: 0.65rem 0 0;
+      padding: 0.55rem 0.75rem;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      background: #e1edf9;
+      color: #054480;
+      border: 1px solid var(--border);
+    }
+    .ask-status.error {
+      background: var(--stale-bg);
+      color: var(--stale-ink);
+      border-color: var(--stale-border);
+    }
+    .ask-status.warn {
+      background: var(--warn-bg);
+      color: var(--warn-ink);
+      border-color: var(--warn-border);
+    }
+    .ask-status[hidden] { display: none; }
+
+    .sample-block {
+      margin-top: 0.75rem;
+    }
+    .sample-label {
+      margin: 0 0 0.4rem;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    .sample-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+    .sample-chip {
+      padding: 0.4rem 0.7rem;
+      border-radius: 8px;
+      border: 1px solid #8bb4dc;
+      background: var(--card-inner);
+      color: #054480;
+      font-size: 0.95rem;
+      font-weight: 600;
+      font-family: inherit;
+      text-align: left;
+      cursor: pointer;
+      max-width: 100%;
+      overflow-wrap: anywhere;
+    }
+    .sample-chip:hover {
+      background: #dce9f6;
+    }
+
+    /* Example picker inside/above answer cards */
+    .picker-bar {
+      padding-top: 0.85rem;
+      margin-top: 0.85rem;
+      border-top: 1px solid var(--border);
+    }
+    .picker-row {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+    }
+    .picker-row label {
+      font-weight: 700;
+      font-size: 1rem;
+    }
+    .picker-row select {
+      flex: 1 1 220px;
+      min-width: 0;
+      max-width: 100%;
+      padding: 0.55rem 0.7rem;
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      font-size: 1rem;
+      background: var(--card-inner);
+      color: var(--ink);
+    }
+    .nav-btns {
+      display: flex;
+      gap: 0.4rem;
+    }
+    .btn {
+      padding: 0.55rem 0.9rem;
+      border-radius: 8px;
+      border: 1.5px solid var(--brand);
+      background: var(--card-inner);
+      color: var(--brand);
+      font-size: 1rem;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+    }
+    .btn:hover { background: #e1edf9; }
+    .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+    .btn-primary {
+      background: var(--brand);
+      color: var(--brand-ink);
+    }
+    .btn-primary:hover {
+      background: var(--brand-hover);
+    }
+
+    .question-bar {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+      margin-bottom: 0.85rem;
+    }
+    .question-head {
+      min-width: 0;
+      flex: 1 1 240px;
+    }
+    .question-text {
+      margin: 0;
+      font-size: clamp(1.08rem, 2vw, 1.25rem);
+      font-weight: 700;
+      color: var(--ink);
+      overflow-wrap: anywhere;
+    }
+    .understood-as {
+      margin: 0.25rem 0 0;
+      font-size: 1rem;
+      color: var(--muted);
+      overflow-wrap: anywhere;
+    }
+    .understood-as[hidden] { display: none; }
+    .expected-answer {
+      margin: 0.3rem 0 0;
+      font-size: 1rem;
+      color: var(--ink);
+      overflow-wrap: anywhere;
+    }
+    .expected-answer[hidden] { display: none; }
+
+    .abilities { margin-bottom: 1rem; }
+    .abilities h2 { margin: 0 0 0.6rem; }
+    .ability-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.7rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .ability-grid a {
+      display: block;
+      height: 100%;
+      padding: 0.75rem 0.9rem;
+      border: 1px solid #8bb4dc;
+      border-radius: 8px;
+      background: var(--card-inner);
+      color: var(--ink);
+      font-size: 1rem;
+      line-height: 1.45;
+      text-decoration: none;
+    }
+    .ability-grid strong {
+      display: block;
+      margin-bottom: 0.15rem;
+      color: var(--brand);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .ability-grid a:hover { background: #e1edf9; }
+    .head-result {
+      display: flex;
+      gap: 1.6rem;
+      margin: 0;
+      flex: 0 1 25rem;
+    }
+    .head-result div { flex: 0 1 11.5rem; min-width: 0; }
+    .head-result dt { font-size: 1rem; line-height: 1.35; color: var(--brand-sub); }
+    .head-result dd { margin: 0; font-size: 2.6rem; font-weight: 800; line-height: 1.1; }
+    .head-result div:first-child dd { color: #ffc27a; }
+    header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; }
+    header .head-main { flex: 1 1 28rem; min-width: 0; }
+    @media (max-width: 860px) { .ability-grid { grid-template-columns: 1fr; } }
+    .tag-row {
+      display: flex;
+      gap: 0.45rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .pill[hidden] { display: none; }
+    .pill {
+      display: inline-block;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      background: #dce9f6;
+      color: #0f172a;
+    }
+    .pill.stale { background: #fee2e2; color: var(--stale-ink); }
+    .pill.ok { background: #d1fae5; color: var(--ok-ink); }
+    .pill.warn { background: #fef3c7; color: var(--warn-ink); }
+    .pill.accent { background: #d9e8f7; color: #054480; }
+
+    .compare-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 0.9rem;
+    }
+    @media (max-width: 720px) {
+      .compare-grid { grid-template-columns: 1fr; }
+    }
+
+    .result-box {
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      padding: 0.95rem 1rem;
+      background: var(--card-inner);
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      min-width: 0;
+    }
+    .result-box.stale {
+      background: var(--stale-bg);
+      border-color: var(--stale-border);
+    }
+    .result-box.ok {
+      background: var(--ok-bg);
+      border-color: var(--ok-border);
+    }
+    .result-box.wrong {
+      background: var(--warn-bg);
+      border-color: var(--warn-border);
+    }
+
+    .box-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+    .box-head h2 {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .answer-val {
+      font-size: clamp(1.45rem, 3vw, 1.85rem);
+      font-weight: 800;
+      line-height: 1.2;
+      color: var(--ink);
+      overflow-wrap: anywhere;
+    }
+    .head-links { margin: 10px 0 0; display: flex; flex-wrap: wrap; gap: 6px 20px; }
+    .head-links a { color: #fff; font-size: 1rem; font-weight: 600; text-underline-offset: 3px; }
+    .answer-val.long { font-size: 1.05rem; font-weight: 600; line-height: 1.45; }
+    .result-box.stale .answer-val { color: var(--stale-ink); }
+    .result-box.ok .answer-val { color: var(--ok-ink); }
+    .result-box.wrong .answer-val { color: var(--warn-ink); }
+
+    .citation-line {
+      font-size: 1rem;
+      color: var(--muted);
+      font-weight: 600;
+      overflow-wrap: anywhere;
+    }
+    .source-sentence {
+      margin: 0.2rem 0 0;
+      padding: 0.6rem 0.75rem;
+      background: #ffffff;
+      border-left: 3px solid var(--border);
+      border-radius: 4px;
+      font-size: 1rem;
+      color: var(--ink);
+      overflow-wrap: anywhere;
+    }
+    .result-box.stale .source-sentence { border-left-color: #dc2626; }
+    .result-box.ok .source-sentence { border-left-color: #059669; }
+    .result-box.wrong .source-sentence { border-left-color: #b45309; }
+
+    .error-callout {
+      margin: 0.25rem 0 0;
+      padding: 0.55rem 0.7rem;
+      border-radius: 6px;
+      background: #fef3c7;
+      border: 1px solid #b45309;
+      color: #78350f;
+      font-size: 1rem;
+      font-weight: 600;
+      overflow-wrap: anywhere;
+    }
+
+    /* Cited page + readings side by side */
+    .page-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 1rem;
+      margin-top: 0.65rem;
+      align-items: start;
+    }
+    @media (max-width: 720px) {
+      .page-grid { grid-template-columns: 1fr; }
+    }
+
+    figure.page-fig {
+      margin: 0;
+      min-width: 0;
+    }
+    figure.page-fig figcaption {
+      font-size: 1rem;
+      color: var(--muted);
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+      overflow-wrap: anywhere;
+    }
+    figure.page-fig img {
+      max-width: 100%;
+      width: auto;
+      max-height: 640px;
+      height: auto;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      display: block;
+      background: #fff;
+    }
+
+    .readings-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      min-width: 0;
+    }
+    .read-card {
+      background: var(--card-inner);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.75rem 0.85rem;
+      min-width: 0;
+    }
+    .read-card h3 {
+      margin: 0 0 0.45rem;
+      font-size: 1rem;
+      color: var(--brand);
+    }
+    .read-box {
+      margin: 0;
+      padding: 0.65rem 0.75rem;
+      background: #f8fbfe;
+      border: 1px solid #d5e3f2;
+      border-radius: 6px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 15px;
+      line-height: 1.45;
+      color: var(--ink);
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      max-height: 280px;
+      overflow-y: auto;
+      max-width: 100%;
+    }
+
+    /* Timeline */
+    .timeline {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      list-style: none;
+      padding: 0;
+      margin: 0.65rem 0 0;
+    }
+    .timeline li {
+      flex: 1 1 180px;
+      border: 1.5px solid var(--border);
+      border-top-width: 4px;
+      border-radius: 8px;
+      padding: 0.65rem 0.8rem;
+      background: var(--card-inner);
+      font-size: 1rem;
+      min-width: 0;
+    }
+    .timeline li.status-current,
+    .timeline li.status-in_force {
+      border-top-color: #059669;
+      background: var(--ok-bg);
+    }
+    .timeline li.status-superseded,
+    .timeline li.status-replaced,
+    .timeline li.status-repealed {
+      border-top-color: #dc2626;
+      background: var(--stale-bg);
+    }
+    .timeline li.status-amended {
+      border-top-color: #b45309;
+      background: var(--warn-bg);
+    }
+    .timeline li.status-not_yet_effective {
+      border-top-color: #475569;
+      background: #e2e8f0;
+    }
+    .tl-cno { font-weight: 700; display: block; overflow-wrap: anywhere; }
+    .tl-date { font-size: 0.95rem; color: var(--muted); display: block; margin: 0.15rem 0 0.35rem; }
+
+    /* Metrics tables */
+    .metrics-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 0.65rem;
+    }
+    .metrics-head h2 {
+      margin: 0;
+      font-size: 1.12rem;
+      color: var(--brand);
+    }
+    .metrics-sub {
+      font-size: 1rem;
+      color: var(--muted);
+      margin: 0;
+    }
+    .bench-finding {
+      margin: 0.7rem 0 0;
+      font-size: 1rem;
+      color: var(--ink);
+    }
+    .table-scroll {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      max-width: 100%;
+    }
+    table.metrics {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 1rem;
+      min-width: 520px;
+      background: var(--card-inner);
+    }
+    table.metrics th,
+    table.metrics td {
+      text-align: left;
+      padding: 0.55rem 0.65rem;
+      border-bottom: 1px solid var(--border);
+    }
+    table.metrics th {
+      font-size: 0.92rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: #054480;
+      background: #e1edf9;
+    }
+    table.metrics tr.highlight td {
+      background: #dbeafa;
+      font-weight: 700;
+    }
+    #second-test, #third-test, #split-table { min-width: 0; }
+    @media (max-width: 480px) {
+      #split-table th, #split-table td { padding-left: 0.3rem; padding-right: 0.3rem; font-size: 0.85rem; letter-spacing: 0; }
+    }
+    .ci {
+      font-weight: 400;
+      color: var(--muted);
+      font-size: 0.92rem;
+      white-space: nowrap;
+    }
+
+    /* Pipeline strip */
+    .pipeline {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      list-style: none;
+      padding: 0;
+      margin: 0.55rem 0 0;
+    }
+    .pipeline li.step {
+      background: var(--card-inner);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.45rem 0.75rem;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .pipeline li.step.patram {
+      background: var(--brand);
+      border-color: var(--brand);
+      color: var(--brand-ink);
+    }
+    .pipeline li.arrow {
+      color: var(--muted);
+      font-weight: 700;
+      user-select: none;
+    }
+
+    /* Real RBI rules section */
+    .third-browser { margin: 1.1rem 0 1.4rem; }
+    .third-browser[hidden] { display: none; }
+    .third-browser .field-group { margin: 0.6rem 0; }
+    .third-browser label { display: block; font-weight: 600; margin-bottom: 0.25rem; }
+    .third-browser select { width: 100%; max-width: 46rem; min-height: 44px; padding: 0.5rem; font: inherit; border: 1px solid var(--border); border-radius: 8px; background: #fff; }
+    .third-question { font-size: 1.1rem; font-weight: 600; margin: 0.8rem 0 0.5rem; }
+    .third-img { display: block; width: 100%; max-width: 34rem; margin-top: 0.8rem; border: 1px solid var(--border); }
+    .rbi-score { display: flex; flex-wrap: wrap; gap: 0.65rem; margin: 0.6rem 0 0.9rem; }
+    .rbi-score[hidden] { display: none; }
+    .rbi-score div { flex: 1 1 16rem; padding: 0.7rem 0.9rem; border: 1px solid var(--border); border-radius: 8px; background: #fff; }
+    .rbi-score strong { display: block; font-size: 1.3rem; }
+    .rbi-lead {
+      margin: 0.35rem 0 0.85rem;
+      font-size: 1rem;
+      color: var(--muted);
+    }
+    .rbi-card-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.55rem;
+      margin-bottom: 0.85rem;
+    }
+    @media (max-width: 720px) {
+      .rbi-card-list { grid-template-columns: 1fr; }
+    }
+    .rbi-card-btn {
+      padding: 0.6rem 0.8rem;
+      border-radius: 8px;
+      border: 1.5px solid var(--border);
+      background: var(--card-inner);
+      color: var(--ink);
+      font-size: 0.96rem;
+      font-weight: 600;
+      font-family: inherit;
+      text-align: left;
+      cursor: pointer;
+      line-height: 1.35;
+      overflow-wrap: anywhere;
+    }
+    .rbi-card-btn:hover {
+      background: #e1edf9;
+      border-color: var(--brand);
+    }
+    .rbi-card-btn[aria-pressed="true"] {
+      background: var(--brand);
+      border-color: var(--brand);
+      color: var(--brand-ink);
+    }
+    .rbi-switch-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+      margin-bottom: 0.85rem;
+    }
+    .rbi-switch {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      background: #dce9f6;
+      padding: 0.25rem;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      max-width: 100%;
+    }
+    .rbi-switch-btn {
+      padding: 0.45rem 0.8rem;
+      border: 0;
+      border-radius: 7px;
+      background: transparent;
+      color: #054480;
+      font-size: 0.96rem;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+    }
+    .rbi-switch-btn[aria-pressed="true"] {
+      background: var(--brand);
+      color: var(--brand-ink);
+    }
+    .rbi-body {
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+      gap: 0.95rem;
+      align-items: start;
+    }
+    @media (max-width: 720px) {
+      .rbi-body { grid-template-columns: 1fr; }
+    }
+    .rbi-answer-card {
+      background: var(--card-inner);
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      padding: 0.9rem 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      min-width: 0;
+    }
+    .rbi-answer-card.state-ok {
+      background: var(--ok-bg);
+      border-color: var(--ok-border);
+    }
+    .rbi-answer-card.state-warn {
+      background: var(--warn-bg);
+      border-color: var(--warn-border);
+    }
+    .rbi-answer-card.state-stale {
+      background: var(--stale-bg);
+      border-color: var(--stale-border);
+    }
+    .rbi-answer-card.state-pending {
+      background: #f1f5f9;
+      border-color: #64748b;
+    }
+    .rbi-question {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--ink);
+      overflow-wrap: anywhere;
+    }
+    .rbi-text {
+      margin: 0;
+      padding: 0.65rem 0.75rem;
+      background: #ffffff;
+      border-left: 3px solid var(--brand);
+      border-radius: 4px;
+      font-size: 0.98rem;
+      line-height: 1.5;
+      color: var(--ink);
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      max-height: 360px;
+      overflow-y: auto;
+    }
+    .rbi-note {
+      margin: 0;
+      font-size: 0.95rem;
+      color: var(--muted);
+      font-weight: 600;
+      overflow-wrap: anywhere;
+    }
+    .rbi-note[hidden] { display: none; }
+    .rbi-page-box {
+      background: var(--card-inner);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.75rem;
+      min-width: 0;
+    }
+    .rbi-page-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 0.5rem;
+    }
+    .rbi-page-cap {
+      margin: 0;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--muted);
+      overflow-wrap: anywhere;
+    }
+    .rbi-zoom-btn {
+      display: block;
+      width: 100%;
+      padding: 0;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: #ffffff;
+      cursor: zoom-in;
+      overflow: hidden;
+    }
+    .rbi-zoom-btn img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 460px;
+      object-fit: contain;
+      background: #ffffff;
+    }
+    .rbi-zoom-hint {
+      margin: 0.4rem 0 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .rbi-foot {
+      margin: 0.85rem 0 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .rbi-modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.78);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      z-index: 1000;
+    }
+    .rbi-modal[hidden] { display: none; }
+    .rbi-modal-inner {
+      background: #ffffff;
+      border-radius: 10px;
+      max-width: min(960px, 100%);
+      max-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      padding: 0.85rem;
+      gap: 0.6rem;
+      overflow: hidden;
+    }
+    .rbi-modal-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .rbi-modal-title {
+      margin: 0;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--ink);
+      overflow-wrap: anywhere;
+    }
+    .rbi-modal-body {
+      overflow: auto;
+      max-height: calc(92vh - 4.5rem);
+    }
+    .rbi-modal-body img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    footer {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 1rem 2rem;
+      font-size: 1rem;
+      color: var(--muted);
+      overflow-wrap: anywhere;
+    }
+
+    @media (max-width: 480px) {
+      header { padding: 0.9rem 0.85rem; }
+      main { padding: 0.85rem 0.75rem 2rem; }
+      .section-card { padding: 0.85rem; }
+      .result-box { padding: 0.8rem; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header>
+    <div class="wrap">
+      <div class="head-main">
+      <p class="eyebrow">Patram Innovision Hackathon: Track 2, Read, then retrieve</p>
+      <h1>Which Circular Is In Force?</h1>
+      <p class="problem-line">
+        Ordinary search often quotes a rule that has been replaced. This one answers only from what is in force, and shows the page.
+      </p>
+      <p class="head-links">
+        <a href="https://github.com/4akhilch-cmd/which-circular-is-in-force">Code</a>
+        <a href="https://github.com/4akhilch-cmd/which-circular-is-in-force/blob/main/docs/WRITEUP.pdf">Two-page write-up</a>
+        <a href="https://github.com/4akhilch-cmd/which-circular-is-in-force/blob/main/notebooks/try_your_own.ipynb">Try your own documents</a>
+      </p>
+      </div>
+      <dl class="head-result">
+        <div><dd>84%</dd><dt>right, using only rules in force</dt></div>
+        <div><dd>43%</dd><dt>right with ordinary search</dt></div>
+      </dl>
+    </div>
+  </header>
+
+  <main id="main-content" class="wrap">
+    <div id="source-notice" class="notice" role="alert" hidden></div>
+    <div id="sim-banner" class="banner simulated" role="alert" hidden><strong>SIMULATED DATA</strong>: not real Patram reads.</div>
+    <p id="offline-note" class="offline-note" hidden>Showing recorded examples. The live question box works on the hosted demo.</p>
+
+    <!-- 1. LIVE ASK BOX -->
+    <section id="ask-panel" class="section-card" aria-labelledby="ask-heading">
+      <h2 id="ask-heading" class="section-title">Ask the circulars</h2>
+      <form id="ask-form" class="ask-form" novalidate>
+        <div class="field-group">
+          <label for="ask-input">Your question</label>
+          <input id="ask-input" type="text" maxlength="300" placeholder="Ask in English or Hindi, e.g. wallet limit or डिजिटल वॉलेट की सीमा क्या है?">
+        </div>
+        <div class="field-group">
+          <label for="ask-date">On this date (optional)</label>
+          <input id="ask-date" type="date">
+        </div>
+        <button id="ask-btn" class="btn btn-primary" type="submit">Ask</button>
+      </form>
+      <p id="ask-status" class="ask-status" role="status" aria-live="polite" hidden></p>
+      <div class="sample-block">
+        <p class="sample-label">Try a sample question:</p>
+        <div id="sample-questions" class="sample-row"></div>
+      </div>
+      <p class="metrics-sub" style="margin-top:0.65rem;">
+        Searches 40 fictional circulars that Patram 1.5 has read. To run without a GPU, this page picks the answer with a simple rule. With Patram writing the answers, 84% of 80 new questions were right (see results below).
+      </p>
+    </section>
+
+    <nav class="section-card abilities" aria-labelledby="abilities-heading">
+      <h2 id="abilities-heading">What it does, and what we measured</h2>
+      <ul class="ability-grid">
+        <li><a href="#third-test"><strong>Answers only from rules in force</strong>84% right on 80 new questions, against 43% for ordinary search.</a></li>
+        <li><a href="#rbi-demo-panel"><strong>Reads worn scans of real RBI rules</strong>72 of 78 changed paragraphs right, against 2 with Tesseract.</a></li>
+        <li><a href="#third-browser"><strong>Cites the page, or says "not found"</strong>All 12 questions with no answer got "not found". Read all 80 answers.</a></li>
+        <li><a href="#ask-panel"><strong>Takes questions in Hindi and Hinglish</strong>88% and 81% right over English circulars, on our first test.</a></li>
+        <li><a href="#best-way"><strong>Shows how best to use Patram’s output</strong>Markdown, whole pages: 64% of needed pages found, 56% to 59% with smaller pieces.</a></li>
+        <li><a href="https://github.com/4akhilch-cmd/which-circular-is-in-force/blob/main/notebooks/try_your_own.ipynb"><strong>Works on your own documents</strong>A Kaggle notebook reads your PDFs with Patram and answers with the page.</a></li>
+      </ul>
+    </nav>
+
+    <!-- 2. TWO ANSWER CARDS WITH EXAMPLE PICKER BELOW -->
+    <section class="section-card" aria-labelledby="worked-heading" aria-live="polite">
+      <div class="question-bar">
+        <div class="question-head">
+          <p id="worked-heading" class="question-text">Loading worked example...</p>
+          <p id="understood-as" class="understood-as" hidden></p>
+          <p id="expected-answer" class="expected-answer" hidden></p>
+        </div>
+        <div class="tag-row">
+          <span id="q-type-pill" class="pill accent"></span>
+          <span id="q-asof-pill" class="pill"></span>
+          <span id="q-verdict-pill" class="pill" hidden></span>
+        </div>
+      </div>
+
+      <div class="compare-grid">
+        <article id="plain-card" class="result-box stale">
+          <div class="box-head">
+            <h2>Plain search</h2>
+            <span id="plain-badge" class="pill stale"></span>
+          </div>
+          <div id="plain-answer" class="answer-val"></div>
+          <div id="plain-cit" class="citation-line"></div>
+          <p id="plain-ev" class="source-sentence"></p>
+        </article>
+
+        <article id="ours-card" class="result-box ok">
+          <div class="box-head">
+            <h2>In-force search</h2>
+            <span id="ours-badge" class="pill ok"></span>
+          </div>
+          <div id="ours-answer" class="answer-val"></div>
+          <div id="ours-cit" class="citation-line"></div>
+          <div id="ours-replaced" class="citation-line" hidden></div>
+          <p id="ours-ev" class="source-sentence"></p>
+          <p id="ours-error" class="error-callout" hidden></p>
+        </article>
+      </div>
+
+      <div class="picker-bar">
+        <div class="picker-row">
+          <label id="picker-heading" for="q-select">More recorded examples:</label>
+          <select id="q-select" aria-describedby="picker-hint"></select>
+          <div class="nav-btns">
+            <button id="btn-prev" class="btn" type="button" aria-label="Previous example">Prev</button>
+            <button id="btn-next" class="btn" type="button" aria-label="Next example">Next</button>
+          </div>
+        </div>
+        <p id="picker-hint" class="metrics-sub" style="margin-top:0.4rem;">
+          Includes current, historical as-of-date, what-changed, and one known failure example (labelled WRONG).
+        </p>
+      </div>
+    </section>
+
+    <!-- 2B. REAL RBI RULES -->
+    <section id="rbi-demo-panel" class="section-card" aria-labelledby="rbi-heading" hidden>
+      <h2 id="rbi-heading" class="section-title">Real RBI rules: published, but not yet in force</h2>
+      <p class="rbi-lead">
+        RBI issued these changes on 22 December 2026. They start on 1 April 2027, so today's answer is still the old wording.
+      </p>
+
+      <div id="rbi-score" class="rbi-score" hidden></div>
+      <div id="rbi-card-list" class="rbi-card-list" role="group" aria-label="Real RBI rule questions"></div>
+
+      <div class="rbi-switch-row">
+        <div class="rbi-switch" role="group" aria-label="Choose date">
+          <button id="rbi-date-today" class="rbi-switch-btn" type="button" aria-pressed="true">Today (28 Dec 2026)</button>
+          <button id="rbi-date-april" class="rbi-switch-btn" type="button" aria-pressed="false">From 1 April 2027</button>
+        </div>
+        <span id="rbi-pair-pill" class="pill accent"></span>
+      </div>
+
+      <div class="rbi-body" aria-live="polite">
+        <article id="rbi-answer-card" class="rbi-answer-card">
+          <div class="box-head">
+            <h3 id="rbi-question" class="rbi-question"></h3>
+            <span id="rbi-status-badge" class="pill"></span>
+          </div>
+          <div id="rbi-citation" class="citation-line"></div>
+          <p id="rbi-answer-text" class="rbi-text"></p>
+          <p id="rbi-note" class="rbi-note" hidden></p>
+        </article>
+
+        <div class="rbi-page-box">
+          <div class="rbi-page-head">
+            <p id="rbi-page-cap" class="rbi-page-cap"></p>
+            <button id="rbi-alt-page-btn" class="btn" type="button" hidden></button>
+          </div>
+          <div id="rbi-page-wrap"></div>
+          <p id="rbi-zoom-hint" class="rbi-zoom-hint" hidden>Click image to enlarge.</p>
+        </div>
+      </div>
+
+      <p class="rbi-foot">
+        Another 8 paragraphs are changes our tool cannot apply yet, so the full count is 72 of 86. It needs exact paragraph numbers and dates, so a few misread characters cost a lot. Words from rbi.org.in, unaltered. We printed them onto pages and added scanner wear, then Patram 1.5 read the images. Not legal advice.
+      </p>
+    </section>
+
+    <div id="rbi-modal" class="rbi-modal" role="dialog" aria-modal="true" aria-labelledby="rbi-modal-title" hidden>
+      <div class="rbi-modal-inner">
+        <div class="rbi-modal-bar">
+          <p id="rbi-modal-title" class="rbi-modal-title"></p>
+          <button id="rbi-modal-close" class="btn" type="button">Close</button>
+        </div>
+        <div class="rbi-modal-body">
+          <img id="rbi-modal-img" alt="">
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. CITED PAGE + READINGS -->
+    <section class="section-card" aria-labelledby="page-heading">
+      <h2 id="page-heading" class="section-title">Cited page</h2>
+      <div class="page-grid">
+        <figure class="page-fig">
+          <figcaption id="page-caption"></figcaption>
+          <div id="page-wrap"></div>
+        </figure>
+        <div class="readings-stack">
+          <div class="read-card">
+            <h3>What Patram 1.5 read</h3>
+            <pre id="patram-read" class="read-box"></pre>
+          </div>
+          <div class="read-card">
+            <h3>What Tesseract read</h3>
+            <pre id="tesseract-read" class="read-box"></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TIMELINE -->
+    <section class="section-card" aria-labelledby="chain-heading">
+      <h2 id="chain-heading" class="section-title">Which circular replaced which</h2>
+      <p class="metrics-sub" style="margin-top:0.2rem;">
+        Found from the wording Patram read, oldest to newest.
+      </p>
+      <ol id="chain-list" class="timeline"></ol>
+    </section>
+
+    <!-- 5. RESULTS ON OUR TEST -->
+    <section id="headline-metrics-panel" class="section-card" aria-labelledby="metrics-heading">
+      <div class="metrics-head">
+        <h2 id="metrics-heading">84% right on 80 new questions, against 43% without the in-force filter</h2>
+        <p class="metrics-sub">Our third and newest test, on 24 new circulars. Patram read the pages and wrote every answer. Brackets show the 95% range.</p>
+      </div>
+      <div class="table-scroll">
+        <table class="metrics" id="third-test" aria-labelledby="metrics-heading">
+          <thead>
+            <tr><th scope="col">Search</th><th scope="col">Correct answers</th><th scope="col">Outdated answers</th></tr>
+          </thead>
+          <tbody>
+            <tr class="highlight"><td>In-force filter</td><td>83.8% <span class="ci">[74.2, 90.3]</span></td><td>4.4% <span class="ci">[1.5, 12.2]</span></td></tr>
+            <tr><td>Plain search</td><td>42.5% <span class="ci">[32.3, 53.4]</span></td><td>55.9% <span class="ci">[44.1, 67.1]</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>We rebuilt how Patram answers after studying mistakes on the first two tests, froze it, then scored these questions once.</p>
+      <div id="third-browser" class="third-browser" hidden>
+        <h3 id="third-browser-heading">Read all 80 answers yourself</h3>
+        <div class="field-group">
+          <label for="third-show">Show</label>
+          <select id="third-show">
+            <option value="all">All questions</option>
+            <option value="fixed">Plain search wrong, ours right</option>
+            <option value="wrong">Ours wrong</option>
+          </select>
+        </div>
+        <div class="field-group">
+          <label for="third-pick">Question</label>
+          <select id="third-pick"></select>
+        </div>
+        <p id="third-question" class="third-question" aria-live="polite"></p>
+        <div class="table-scroll">
+          <table class="metrics" aria-labelledby="third-browser-heading">
+            <thead><tr><th scope="col">Search</th><th scope="col">What Patram answered</th><th scope="col">Result</th><th scope="col">Page cited</th></tr></thead>
+            <tbody id="third-answers"></tbody>
+          </table>
+        </div>
+        <a id="third-page" target="_blank" rel="noopener"><img id="third-img" class="third-img" alt="" loading="lazy"></a>
+      </div>
+      <h3 id="first-test-heading">First test: 120 questions</h3>
+      <p class="metrics-sub">Real Patram 1.5 and Tesseract readings. A simple rule-based step writes the answers, as in the demo above.</p>
+      <div class="table-scroll">
+        <table class="metrics" aria-labelledby="first-test-heading">
+          <thead>
+            <tr>
+              <th scope="col">Reader and search</th>
+              <th scope="col">Correct answers</th>
+              <th scope="col">Outdated answers</th>
+              <th scope="col">Correct citation</th>
+              <th scope="col">Wrong answers</th>
+            </tr>
+          </thead>
+          <tbody id="metrics-body"></tbody>
+        </table>
+      </div>
+      <p>Outdated answers are counted over the 102 questions that have an answer. A simpler rule, taking the newest matching circular, reaches 75.0% with Patram here, and 71.2% against our 83.8% on the 80 new questions. It matches ours on which rule applies on a date, but cannot say what a rule replaced.</p>
+      <h3 id="second-test-heading">Second test: 100 new questions</h3>
+      <p>We fixed problems after seeing failures on the first test (72.5% before those fixes). So we froze the code and tried 30 new circulars, once. Patram wrote these answers with our earlier method.</p>
+      <div class="table-scroll">
+        <table class="metrics" id="second-test" aria-labelledby="second-test-heading">
+          <thead>
+            <tr><th scope="col">Search</th><th scope="col">Correct answers</th><th scope="col">Outdated answers</th></tr>
+          </thead>
+          <tbody>
+            <tr class="highlight"><td>In-force filter</td><td>66.0% <span class="ci">[56.3, 74.5]</span></td><td>2.4% <span class="ci">[0.6, 8.2]</span></td></tr>
+            <tr><td>Plain search</td><td>43.0% <span class="ci">[33.7, 52.8]</span></td><td>37.6% <span class="ci">[28.1, 48.3]</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The simple answer step used in this demo got only 39.0% on these new questions.</p>
+    </section>
+
+    <!-- 6. BEST WAY TO USE PATRAM'S OUTPUT -->
+    <section id="best-way" class="section-card" aria-labelledby="best-way-heading">
+      <div class="metrics-head">
+        <h2 id="best-way-heading">The best way we found to use Patram's output</h2>
+        <p class="metrics-sub">Markdown, each page kept whole, replaced documents dropped, and Patram writing the answer.</p>
+      </div>
+      <div class="table-scroll">
+        <table class="metrics" id="split-table">
+          <thead>
+            <tr><th scope="col">Split by</th><th scope="col">Patram 1.5</th><th scope="col">Tesseract</th><th scope="col">Docling</th></tr>
+          </thead>
+          <tbody>
+            <tr class="highlight"><td>Whole page</td><td>63.6%</td><td>58.9%</td><td>52.4%</td></tr>
+            <tr><td>Fixed 600 characters</td><td>58.9%</td><td>54.7%</td><td>51.9%</td></tr>
+            <tr><td>Tables kept whole, headers repeated</td><td>56.5%</td><td>49.8%</td><td>47.7%</td></tr>
+            <tr><td>Paragraphs</td><td>56.0%</td><td>50.1%</td><td>47.9%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="bench-finding">Share of needed pages found in the best five results, searching all 27 documents of MMLongBench-Doc together. Docling did slightly better on questions about tables.</p>
+    </section>
+
+    <!-- 7. PUBLIC BENCHMARK -->
+    <section id="public-benchmark-panel" class="section-card" aria-labelledby="bench-heading" hidden>
+      <div class="metrics-head">
+        <h2 id="bench-heading">On a public benchmark, one document at a time</h2>
+        <p id="bench-sub" class="metrics-sub"></p>
+      </div>
+      <div class="table-scroll">
+        <table class="metrics">
+          <thead>
+            <tr>
+              <th scope="col">Reader</th>
+              <th scope="col">Needed pages found in top 5</th>
+              <th scope="col">Correct citation</th>
+              <th scope="col">Answer score (ANLS)</th>
+            </tr>
+          </thead>
+          <tbody id="bench-body"></tbody>
+        </table>
+      </div>
+      <p id="bench-finding" class="bench-finding"></p>
+      <p class="bench-finding">This run split pages around their tables. With whole pages the lead is 2.7 points, which could be chance.</p>
+    </section>
+
+    <!-- 8. WHAT PATRAM DOES -->
+    <section class="section-card" aria-labelledby="pipeline-heading">
+      <h2 id="pipeline-heading" class="section-title">What Patram does here</h2>
+      <ol class="pipeline" aria-label="Pipeline steps">
+        <li class="step">Page image</li>
+        <li class="arrow" aria-hidden="true">&rarr;</li>
+        <li class="step patram">Patram 1.5 read (Markdown)</li>
+        <li class="arrow" aria-hidden="true">&rarr;</li>
+        <li class="step">Link replacements</li>
+        <li class="arrow" aria-hidden="true">&rarr;</li>
+        <li class="step">Date filter</li>
+        <li class="arrow" aria-hidden="true">&rarr;</li>
+        <li class="step">Cited answer</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    Data source: saved GPU readings in <code>cache/recorded_cache.json</code> on fictional MFCA circulars (reproducible via <code>python eval.py --cache cache/recorded_cache.json</code>). Works offline by opening <code>demo/index.html</code>.
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="rbi.js"></script>
+  <script src="third.js"></script>
+  <script src="third_view.js"></script>
+  <script>
+    (function () {
+      const data = window.INFORCE_DEMO_DATA;
+      const notice = document.getElementById("source-notice");
+      const askPanel = document.getElementById("ask-panel");
+      const offlineNote = document.getElementById("offline-note");
+
+      function hideLiveAskAndShowOffline() {
+        askPanel.hidden = true;
+        offlineNote.hidden = false;
+      }
+
+      if (window.location.protocol === "file:") {
+        hideLiveAskAndShowOffline();
+      }
+
+      if (!data || !Array.isArray(data.examples) || !data.examples.length) {
+        notice.hidden = false;
+        notice.textContent = "No demo data found. Run `python eval.py --cache cache/recorded_cache.json` to build demo/data.js.";
+        return;
+      }
+
+      const isSim = Boolean(data.meta && data.meta.simulated_cache);
+      if (isSim) {
+        document.getElementById("sim-banner").hidden = false;
+        notice.hidden = false;
+        notice.textContent = "Warning: demo/data.js contains simulated data. Run `python eval.py --cache cache/recorded_cache.json` to regenerate from real recorded Patram reads.";
+      }
+
+      function clearChildren(el) {
+        while (el.firstChild) {
+          el.removeChild(el.firstChild);
+        }
+      }
+
+      function makeMetricCell(m) {
+        const td = document.createElement("td");
+        if (!m) {
+          td.textContent = "-";
+          return td;
+        }
+        td.appendChild(document.createTextNode(m.rate.toFixed(1) + "% "));
+        const span = document.createElement("span");
+        span.className = "ci";
+        span.textContent = "[" + m.ci_low.toFixed(1) + ", " + m.ci_high.toFixed(1) + "]";
+        td.appendChild(span);
+        return td;
+      }
+
+      function cleanConfigLabel(label) {
+        return String(label || "")
+          .replace(/\u2014/g, "-")
+          .replace(/In-force filter ON/g, "In-force search")
+          .replace(/Plain search \(filter OFF\)/g, "Plain search")
+          .replace(/\(filter ON\)/g, "")
+          .replace(/\(filter OFF\)/g, "")
+          .trim();
+      }
+
+      // Render headline metrics table
+      const metricsBody = document.getElementById("metrics-body");
+      const rows = Array.isArray(data.headline_metrics) ? data.headline_metrics : [];
+      rows.forEach(function (r) {
+        const tr = document.createElement("tr");
+        if (r.reader === "patram_markdown" && r.status_filter) {
+          tr.className = "highlight";
+        }
+        const labelTd = document.createElement("td");
+        labelTd.textContent = cleanConfigLabel(r.label);
+        tr.appendChild(labelTd);
+        tr.appendChild(makeMetricCell(r.answer_acc));
+        tr.appendChild(makeMetricCell(r.stale_rate));
+        tr.appendChild(makeMetricCell(r.citation_acc));
+        tr.appendChild(makeMetricCell(r.wrong_rate));
+        metricsBody.appendChild(tr);
+      });
+
+      // Render public benchmark panel
+      const benchPanel = document.getElementById("public-benchmark-panel");
+      const bench = data.public_benchmark;
+      if (bench && Array.isArray(bench.rows) && bench.rows.length > 0) {
+        benchPanel.hidden = false;
+        document.getElementById("bench-sub").textContent =
+          bench.n_questions + " questions, " + bench.n_docs +
+          " documents. Same search and same answer writer for all three.";
+        const benchBody = document.getElementById("bench-body");
+        bench.rows.forEach(function (r) {
+          const tr = document.createElement("tr");
+          if (r.reader === "patram_markdown") {
+            tr.className = "highlight";
+          }
+          const cells = [
+            String(r.label || ""),
+            Number(r.recall_at_5).toFixed(1) + "%",
+            Number(r.citation_correctness).toFixed(1) + "%",
+            Number(r.anls).toFixed(1) + "%"
+          ];
+          cells.forEach(function (val) {
+            const td = document.createElement("td");
+            td.textContent = val;
+            tr.appendChild(td);
+          });
+          benchBody.appendChild(tr);
+        });
+        document.getElementById("bench-finding").textContent = bench.finding || "";
+      } else {
+        benchPanel.hidden = true;
+      }
+
+      function humanQtype(qt) {
+        if (qt === "as_of_date") return "as-of date";
+        if (qt === "what_changed") return "what changed";
+        if (qt === "not_found") return "not found";
+        return qt || "current";
+      }
+
+      function humanStatus(st) {
+        const s = String(st || "").toLowerCase();
+        if (s === "current" || s === "in force" || s === "in_force") return "In force";
+        if (s === "superseded" || s === "replaced" || s === "repealed") return "Replaced";
+        if (s === "amended") return "Amended";
+        if (s === "not_yet_effective" || s === "not yet effective") return "Not yet effective";
+        if (s === "not_found" || s === "not found") return "Not found";
+        return st || "Unknown";
+      }
+
+      function statusClass(st) {
+        const s = String(st || "").toLowerCase();
+        if (s === "current" || s === "in force" || s === "in_force") return "status-current";
+        if (s === "superseded" || s === "replaced" || s === "repealed") return "status-replaced";
+        if (s === "amended") return "status-amended";
+        if (s === "not_yet_effective" || s === "not yet effective") return "status-not_yet_effective";
+        return "";
+      }
+
+      function statusPillClass(st) {
+        const s = String(st || "").toLowerCase();
+        if (s === "current" || s === "in force" || s === "in_force") return "pill ok";
+        if (s === "superseded" || s === "replaced" || s === "repealed") return "pill stale";
+        return "pill warn";
+      }
+
+      function humanScanTier(tier) {
+        if (tier === "hard") return "poor-quality scan";
+        if (tier === "medium") return "medium-quality scan";
+        if (tier === "clean") return "clean scan";
+        return tier || "";
+      }
+
+      function renderPagePanel(captionText, imageSrc, patramText, tesseractText) {
+        const caption = document.getElementById("page-caption");
+        const pageWrap = document.getElementById("page-wrap");
+        clearChildren(pageWrap);
+        caption.textContent = captionText || "No page cited";
+
+        if (imageSrc) {
+          const img = document.createElement("img");
+          img.src = imageSrc;
+          img.alt = "Cited fictional circular page " + (captionText || "");
+          img.onerror = function () {
+            clearChildren(pageWrap);
+            const p = document.createElement("p");
+            p.className = "metrics-sub";
+            p.textContent = "Page image (" + imageSrc + ") is not available locally.";
+            pageWrap.appendChild(p);
+          };
+          pageWrap.appendChild(img);
+        } else {
+          const p = document.createElement("p");
+          p.className = "metrics-sub";
+          p.textContent = "No page image cited for this question.";
+          pageWrap.appendChild(p);
+        }
+
+        document.getElementById("patram-read").textContent =
+          patramText || "No saved Patram 1.5 reading for this page.";
+        document.getElementById("tesseract-read").textContent =
+          tesseractText || "No saved Tesseract reading for this page.";
+      }
+
+      function renderTimeline(nodes) {
+        const chainEl = document.getElementById("chain-list");
+        clearChildren(chainEl);
+        if (!nodes || !nodes.length) {
+          const li = document.createElement("li");
+          li.textContent = "No replacement chain matched for this question.";
+          chainEl.appendChild(li);
+          return;
+        }
+        nodes.forEach(function (node) {
+          const docName = node.document || node.circular_no || "";
+          const effDate = node.effective_date || node.issue_date || "";
+          const rawStatus = node.status || "";
+
+          const li = document.createElement("li");
+          li.className = statusClass(rawStatus);
+          const cno = document.createElement("span");
+          cno.className = "tl-cno";
+          cno.textContent = docName;
+          const dt = document.createElement("span");
+          dt.className = "tl-date";
+          dt.textContent = effDate ? "Effective " + effDate : "Date not parsed";
+          const st = document.createElement("span");
+          st.className = statusPillClass(rawStatus);
+          st.textContent = humanStatus(rawStatus);
+          li.appendChild(cno);
+          li.appendChild(dt);
+          li.appendChild(st);
+          chainEl.appendChild(li);
+        });
+      }
+
+      const select = document.getElementById("q-select");
+      const btnPrev = document.getElementById("btn-prev");
+      const btnNext = document.getElementById("btn-next");
+
+      data.examples.forEach(function (ex, idx) {
+        const opt = document.createElement("option");
+        opt.value = String(idx);
+        const flag = ex.inforce_system && ex.inforce_system.is_wrong ? " [WRONG - KNOWN FAILURE]" : "";
+        opt.textContent = (idx + 1) + ". [" + humanQtype(ex.qtype) + "] " + ex.question + flag;
+        select.appendChild(opt);
+      });
+
+      function splitPrimaryCitation(fullCit, replacedCit) {
+        const raw = String(fullCit || "").trim();
+        if (!raw) return "";
+        const rep = String(replacedCit || "").trim();
+        if (rep && raw.indexOf(rep) !== -1) {
+          const cleaned = raw.replace(rep, "").replace(/\s+/g, " ").trim();
+          if (cleaned) return cleaned;
+        }
+        return raw;
+      }
+
+      function setExpectedAnswer(val) {
+        const el = document.getElementById("expected-answer");
+        clearChildren(el);
+        if (val) {
+          el.hidden = false;
+          const strong = document.createElement("strong");
+          strong.textContent = "Expected answer: ";
+          el.appendChild(strong);
+          el.appendChild(document.createTextNode(String(val)));
+        } else {
+          el.hidden = true;
+        }
+      }
+
+      let currentIdx = 0;
+
+      function renderRecorded(idx) {
+        currentIdx = Math.max(0, Math.min(data.examples.length - 1, idx));
+        select.value = String(currentIdx);
+        btnPrev.disabled = currentIdx === 0;
+        btnNext.disabled = currentIdx === data.examples.length - 1;
+
+        const ex = data.examples[currentIdx];
+        const headingEl = document.getElementById("worked-heading");
+        headingEl.textContent = ex.question;
+        headingEl.removeAttribute("lang");
+        const understoodEl = document.getElementById("understood-as");
+        understoodEl.hidden = true;
+        understoodEl.textContent = "";
+        setExpectedAnswer(ex.gold_answer);
+        document.getElementById("q-type-pill").textContent = humanQtype(ex.qtype);
+        document.getElementById("q-asof-pill").textContent = ex.as_of ? "As of " + ex.as_of : "As of latest";
+
+        const verdictPill = document.getElementById("q-verdict-pill");
+        const isWrong = Boolean(ex.inforce_system && ex.inforce_system.is_wrong);
+        if (isWrong) {
+          verdictPill.hidden = false;
+          verdictPill.className = "pill warn";
+          verdictPill.textContent = "Known failure (wrong)";
+        } else {
+          verdictPill.hidden = true;
+        }
+
+        // Plain search card
+        const plain = ex.plain_search;
+        const plainCard = document.getElementById("plain-card");
+        const plainBadge = document.getElementById("plain-badge");
+        if (plain.is_stale || !plain.is_correct) {
+          plainCard.className = "result-box stale";
+          plainBadge.className = "pill stale";
+          plainBadge.textContent = plain.is_stale ? "WRONG · OUTDATED" : "WRONG";
+        } else {
+          plainCard.className = "result-box ok";
+          plainBadge.className = "pill ok";
+          plainBadge.textContent = "RIGHT";
+        }
+        document.getElementById("plain-answer").textContent = plain.answer || "not found";
+        document.getElementById("plain-answer").classList.remove("long");
+        document.getElementById("ours-answer").classList.remove("long");
+        document.getElementById("plain-cit").textContent =
+          "Source: " + (plain.citation || "none") + " · Status: " + humanStatus(plain.status);
+        document.getElementById("plain-ev").textContent =
+          plain.evidence || "No supporting sentence extracted.";
+
+        // In-force search card
+        const ours = ex.inforce_system;
+        const oursCard = document.getElementById("ours-card");
+        const oursBadge = document.getElementById("ours-badge");
+        const oursErr = document.getElementById("ours-error");
+        if (isWrong) {
+          oursCard.className = "result-box wrong";
+          oursBadge.className = "pill warn";
+          oursBadge.textContent = "WRONG · KNOWN FAILURE";
+          oursErr.hidden = false;
+          const cleanErr = ours.error_note
+            ? String(ours.error_note).replace(/\bgold answer\b/gi, "correct answer").replace(/\bgold\b/gi, "correct answer")
+            : ("Correct answer: " + ex.gold_answer);
+          oursErr.textContent = cleanErr;
+        } else {
+          oursCard.className = "result-box ok";
+          oursBadge.className = "pill ok";
+          oursBadge.textContent = "RIGHT · IN FORCE";
+          oursErr.hidden = true;
+          oursErr.textContent = "";
+        }
+        document.getElementById("ours-answer").textContent = ours.answer || "not found";
+        const primaryCit = splitPrimaryCitation(ours.citation, ours.replaced_citation);
+        document.getElementById("ours-cit").textContent = primaryCit
+          ? ("In-force source: " + primaryCit)
+          : "Source: none";
+
+        const repEl = document.getElementById("ours-replaced");
+        if (ours.replaced_value) {
+          repEl.hidden = false;
+          repEl.textContent =
+            "Older rule it replaced: " + ours.replaced_value +
+            (ours.replaced_citation ? " in " + ours.replaced_citation : "");
+        } else {
+          repEl.hidden = true;
+          repEl.textContent = "";
+        }
+        document.getElementById("ours-ev").textContent =
+          ours.evidence || "No supporting sentence extracted.";
+
+        const tierLabel = humanScanTier(ex.degradation_tier);
+        const cap = primaryCit
+          ? "Citation: " + primaryCit + (tierLabel ? " (" + tierLabel + ")" : "")
+          : "No page cited";
+        const reads = ex.page_reads || {};
+        renderPagePanel(cap, ours.image || "", reads.patram || "", reads.tesseract || "");
+        renderTimeline(ex.chain || []);
+      }
+
+      function formatLiveCitation(block) {
+        if (!block || !block.document) return "none";
+        return "[" + block.document + (block.page ? ", p. " + block.page : "") + "]";
+      }
+
+      function showLiveAnswer(id, block) {
+        const el = document.getElementById(id);
+        el.textContent = block.not_found ? "Not found" : (block.answer || "Not found");
+        el.classList.toggle("long", el.textContent.length > 60);
+      }
+
+      function renderLiveResult(res) {
+        const headingEl = document.getElementById("worked-heading");
+        headingEl.textContent = res.question || "";
+        if (res.language === "hi") {
+          headingEl.setAttribute("lang", "hi");
+        } else {
+          headingEl.removeAttribute("lang");
+        }
+        const understoodEl = document.getElementById("understood-as");
+        if ((res.language === "hi" || res.language === "hinglish") && res.understood_as) {
+          understoodEl.hidden = false;
+          understoodEl.textContent = "Understood as: " + res.understood_as;
+        } else {
+          understoodEl.hidden = true;
+          understoodEl.textContent = "";
+        }
+        setExpectedAnswer("");
+        document.getElementById("q-type-pill").textContent = "Live answer";
+        document.getElementById("q-asof-pill").textContent = res.as_of ? "As of " + res.as_of : "As of latest";
+        const verdictPill = document.getElementById("q-verdict-pill");
+        verdictPill.hidden = true;
+
+        const plain = res.plain || {};
+        const plainCard = document.getElementById("plain-card");
+        const plainBadge = document.getElementById("plain-badge");
+        if (plain.not_found) {
+          plainCard.className = "result-box";
+          plainBadge.className = "pill";
+          plainBadge.textContent = "NOT FOUND";
+        } else if (plain.uncertain) {
+          plainCard.className = "result-box wrong";
+          plainBadge.className = "pill warn";
+          plainBadge.textContent = "CHECK THE ORIGINAL";
+        } else if (plain.status !== "in force") {
+          plainCard.className = "result-box stale";
+          plainBadge.className = "pill stale";
+          plainBadge.textContent = plain.status === "replaced" ? "OUTDATED" : "NOT IN FORCE ON THIS DATE";
+        } else {
+          plainCard.className = "result-box ok";
+          plainBadge.className = "pill ok";
+          plainBadge.textContent = humanStatus(plain.status).toUpperCase();
+        }
+        showLiveAnswer("plain-answer", plain);
+        document.getElementById("plain-cit").textContent = plain.document
+          ? ("Source: " + formatLiveCitation(plain) + " · Status: " + humanStatus(plain.status))
+          : "Source: none";
+        document.getElementById("plain-ev").textContent =
+          plain.evidence || "No supporting sentence found.";
+
+        const ours = res.inforce || {};
+        const oursCard = document.getElementById("ours-card");
+        const oursBadge = document.getElementById("ours-badge");
+        const oursErr = document.getElementById("ours-error");
+        oursErr.hidden = true;
+        oursErr.textContent = "";
+
+        if (ours.not_found) {
+          oursCard.className = "result-box";
+          oursBadge.className = "pill";
+          oursBadge.textContent = "NOT FOUND";
+        } else if (ours.uncertain) {
+          oursCard.className = "result-box wrong";
+          oursBadge.className = "pill warn";
+          oursBadge.textContent = "CHECK THE ORIGINAL";
+          oursErr.hidden = false;
+          oursErr.textContent = "Patram's reading of a circular number did not match any other page, so we cannot be sure which version is in force. Please check the original.";
+        } else {
+          oursCard.className = "result-box ok";
+          oursBadge.className = "pill ok";
+          oursBadge.textContent = humanStatus(ours.status).toUpperCase();
+        }
+        showLiveAnswer("ours-answer", ours);
+        document.getElementById("ours-cit").textContent = ours.document
+          ? ("Source: " + formatLiveCitation(ours) + " · Status: " + humanStatus(ours.status))
+          : "Source: none";
+
+        const repEl = document.getElementById("ours-replaced");
+        if (ours.replaced_value) {
+          repEl.hidden = false;
+          repEl.textContent = "Older rule it replaced: " + ours.replaced_value;
+        } else {
+          repEl.hidden = true;
+          repEl.textContent = "";
+        }
+        document.getElementById("ours-ev").textContent =
+          ours.evidence || "No supporting sentence found.";
+
+        const primaryCit = ours.document ? formatLiveCitation(ours) : (plain.document ? formatLiveCitation(plain) : "");
+        const cap = primaryCit ? ("Citation: " + primaryCit) : "No page cited";
+        renderPagePanel(cap, res.page_image || "", res.patram_text || "", res.tesseract_text || "");
+        renderTimeline(res.chain || []);
+      }
+
+      // Live ask form wiring
+      const askForm = document.getElementById("ask-form");
+      const askInput = document.getElementById("ask-input");
+      const askDate = document.getElementById("ask-date");
+      const askBtn = document.getElementById("ask-btn");
+      const askStatus = document.getElementById("ask-status");
+      const sampleContainer = document.getElementById("sample-questions");
+
+      function setAskStatus(text, kind, hindiText) {
+        clearChildren(askStatus);
+        if (!text && !hindiText) {
+          askStatus.hidden = true;
+          askStatus.className = "ask-status";
+          return;
+        }
+        askStatus.hidden = false;
+        if (hindiText) {
+          const hiSpan = document.createElement("span");
+          hiSpan.lang = "hi";
+          hiSpan.textContent = hindiText;
+          askStatus.appendChild(hiSpan);
+          if (text) {
+            askStatus.appendChild(document.createTextNode(" " + text));
+          }
+        } else {
+          askStatus.textContent = text;
+        }
+        askStatus.className = "ask-status" + (kind ? " " + kind : "");
+      }
+
+      async function submitLiveQuestion(questionText, dateText) {
+        const trimmed = String(questionText || "").trim();
+        if (trimmed.length < 3) {
+          setAskStatus("Please enter a question (at least 3 characters).", "warn");
+          return;
+        }
+        if (trimmed.length > 300) {
+          setAskStatus("Please keep your question under 300 characters.", "warn");
+          return;
+        }
+
+        askBtn.disabled = true;
+        askBtn.textContent = "Searching...";
+        setAskStatus("Searching 40 circulars...", "");
+
+        let response;
+        try {
+          response = await fetch("api/ask", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              question: trimmed,
+              as_of: dateText ? String(dateText).trim() : null
+            })
+          });
+        } catch (_networkErr) {
+          askBtn.disabled = false;
+          askBtn.textContent = "Ask";
+          setAskStatus("", "");
+          hideLiveAskAndShowOffline();
+          return;
+        }
+
+        askBtn.disabled = false;
+        askBtn.textContent = "Ask";
+
+        if (response.status === 404 || response.status === 405 || response.status === 501) {
+          setAskStatus("", "");
+          hideLiveAskAndShowOffline();
+          return;
+        }
+
+        let payload = null;
+        try {
+          payload = await response.json();
+        } catch (_parseErr) {
+          setAskStatus("Something went wrong. Please try again.", "error");
+          return;
+        }
+
+        if (!response.ok) {
+          const errMsg = (payload && payload.error) ? String(payload.error) : "Something went wrong. Please try again.";
+          setAskStatus(errMsg, "error");
+          return;
+        }
+
+        renderLiveResult(payload);
+        if (payload.inforce && payload.inforce.not_found) {
+          if (payload.language === "hi" || payload.language === "hinglish") {
+            setAskStatus(
+              "No matching circular was found for that question.",
+              "warn",
+              "इस प्रश्न के लिए कोई मिलान परिपत्र नहीं मिला।"
+            );
+          } else {
+            setAskStatus("No matching circular was found for that question.", "warn");
+          }
+        } else {
+          setAskStatus("", "");
+        }
+      }
+
+      // 4 clickable English sample questions + 2 Hindi sample chips (plain and with date)
+      data.examples.slice(0, 4).forEach(function (ex) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "sample-chip";
+        btn.textContent = ex.question;
+        btn.addEventListener("click", function () {
+          askInput.value = ex.question;
+          askDate.value = ex.as_of || "";
+          submitLiveQuestion(askInput.value, askDate.value);
+        });
+        sampleContainer.appendChild(btn);
+      });
+
+      const hindiSamples = [
+        "डिजिटल वॉलेट प्रति लेन-देन सीमा क्या है?",
+        "27 अप्रैल 2022 को डिजिटल वॉलेट की सीमा क्या थी?"
+      ];
+      hindiSamples.forEach(function (qText) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "sample-chip";
+        btn.lang = "hi";
+        btn.textContent = qText;
+        btn.addEventListener("click", function () {
+          askInput.value = qText;
+          askDate.value = "";
+          submitLiveQuestion(askInput.value, askDate.value);
+        });
+        sampleContainer.appendChild(btn);
+      });
+
+      askForm.addEventListener("submit", function (ev) {
+        ev.preventDefault();
+        submitLiveQuestion(askInput.value, askDate.value);
+      });
+
+      select.addEventListener("change", function () {
+        setAskStatus("", "");
+        renderRecorded(Number(select.value));
+      });
+      btnPrev.addEventListener("click", function () {
+        setAskStatus("", "");
+        renderRecorded(currentIdx - 1);
+      });
+      btnNext.addEventListener("click", function () {
+        setAskStatus("", "");
+        renderRecorded(currentIdx + 1);
+      });
+
+      renderRecorded(0);
+    })();
+  </script>
+  <script>
+    (function () {
+      const rbi = window.RBI_DEMO;
+      const panel = document.getElementById("rbi-demo-panel");
+      if (!panel || !rbi || !Array.isArray(rbi.cards) || rbi.cards.length === 0) {
+        return;
+      }
+
+      const scoreEl = document.getElementById("rbi-score");
+      (rbi.scores || []).forEach(function (row) {
+        const box = document.createElement("div");
+        const big = document.createElement("strong");
+        big.textContent = row.correct + " of " + row.paragraphs + " changed paragraphs right";
+        const small = document.createElement("span");
+        small.textContent = "Pages read by " + row.reader + ", " + row.words_pct + "% of words read correctly";
+        box.append(big, small);
+        scoreEl.append(box);
+        scoreEl.hidden = false;
+      });
+
+      const DATE_TODAY = "2026-12-28";
+      const DATE_APRIL = "2027-04-01";
+
+      const STATUS_META = {
+        in_force: { label: "IN FORCE", pill: "pill ok", card: "rbi-answer-card state-ok" },
+        changed: { label: "CHANGED", pill: "pill warn", card: "rbi-answer-card state-warn" },
+        removed: { label: "REMOVED", pill: "pill stale", card: "rbi-answer-card state-stale" },
+        not_yet_in_force: { label: "NOT YET IN FORCE", pill: "pill", card: "rbi-answer-card state-pending" },
+        new: { label: "NEW", pill: "pill ok", card: "rbi-answer-card state-ok" },
+        check_original: { label: "CHECK THE ORIGINAL", pill: "pill warn", card: "rbi-answer-card state-warn" }
+      };
+
+      const cardListEl = document.getElementById("rbi-card-list");
+      const btnToday = document.getElementById("rbi-date-today");
+      const btnApril = document.getElementById("rbi-date-april");
+      const pairPill = document.getElementById("rbi-pair-pill");
+      const answerCard = document.getElementById("rbi-answer-card");
+      const questionEl = document.getElementById("rbi-question");
+      const badgeEl = document.getElementById("rbi-status-badge");
+      const citationEl = document.getElementById("rbi-citation");
+      const answerTextEl = document.getElementById("rbi-answer-text");
+      const noteEl = document.getElementById("rbi-note");
+      const pageCapEl = document.getElementById("rbi-page-cap");
+      const pageWrapEl = document.getElementById("rbi-page-wrap");
+      const altPageBtn = document.getElementById("rbi-alt-page-btn");
+      const zoomHintEl = document.getElementById("rbi-zoom-hint");
+
+      const modal = document.getElementById("rbi-modal");
+      const modalTitle = document.getElementById("rbi-modal-title");
+      const modalImg = document.getElementById("rbi-modal-img");
+      const modalClose = document.getElementById("rbi-modal-close");
+
+      let activeCardIdx = 0;
+      let activeDate = DATE_TODAY;
+      let showAltPage = false;
+      let lastTrigger = null;
+
+      function clearEl(el) {
+        while (el.firstChild) {
+          el.removeChild(el.firstChild);
+        }
+      }
+
+      function openModal(src, caption, triggerEl) {
+        lastTrigger = triggerEl || null;
+        modalTitle.textContent = caption || "Scanned RBI page";
+        modalImg.src = src;
+        modalImg.alt = caption || "Enlarged scanned RBI page";
+        modal.hidden = false;
+        modalClose.focus();
+      }
+
+      function closeModal() {
+        if (modal.hidden) return;
+        modal.hidden = true;
+        modalImg.removeAttribute("src");
+        if (lastTrigger && typeof lastTrigger.focus === "function") {
+          lastTrigger.focus();
+        }
+      }
+
+      modalClose.addEventListener("click", closeModal);
+      modal.addEventListener("click", function (ev) {
+        if (ev.target === modal) {
+          closeModal();
+        }
+      });
+      document.addEventListener("keydown", function (ev) {
+        if (ev.key === "Escape" && !modal.hidden) {
+          closeModal();
+        }
+      });
+
+      const cardButtons = [];
+      rbi.cards.forEach(function (card, idx) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "rbi-card-btn";
+        btn.textContent = card.question;
+        btn.setAttribute("aria-pressed", idx === 0 ? "true" : "false");
+        btn.addEventListener("click", function () {
+          activeCardIdx = idx;
+          showAltPage = false;
+          renderRbi();
+        });
+        cardListEl.appendChild(btn);
+        cardButtons.push(btn);
+      });
+
+      btnToday.addEventListener("click", function () {
+        activeDate = DATE_TODAY;
+        showAltPage = false;
+        renderRbi();
+      });
+      btnApril.addEventListener("click", function () {
+        activeDate = DATE_APRIL;
+        showAltPage = false;
+        renderRbi();
+      });
+      altPageBtn.addEventListener("click", function () {
+        showAltPage = !showAltPage;
+        renderRbi();
+      });
+
+      function renderRbi() {
+        const card = rbi.cards[activeCardIdx];
+        const entry = (card.dates && card.dates[activeDate]) || {};
+        const meta = STATUS_META[entry.status] || STATUS_META.check_original;
+
+        cardButtons.forEach(function (btn, idx) {
+          btn.setAttribute("aria-pressed", idx === activeCardIdx ? "true" : "false");
+        });
+        btnToday.setAttribute("aria-pressed", activeDate === DATE_TODAY ? "true" : "false");
+        btnApril.setAttribute("aria-pressed", activeDate === DATE_APRIL ? "true" : "false");
+
+        pairPill.textContent = card.pair_label || card.pair || "";
+        answerCard.className = meta.card;
+        questionEl.textContent = card.question;
+        badgeEl.className = meta.pill;
+        badgeEl.textContent = meta.label;
+
+        const docText = entry.source_doc || card.base_doc || "RBI document";
+        const pageText = entry.source_page ? (", page " + entry.source_page) : "";
+        citationEl.textContent = "Source: " + docText + pageText;
+        answerTextEl.textContent = entry.text || "No wording available.";
+
+        if (entry.note) {
+          noteEl.hidden = false;
+          noteEl.textContent = entry.note;
+        } else {
+          noteEl.hidden = true;
+          noteEl.textContent = "";
+        }
+
+        const primaryImg = entry.image || card.base_image || card.amendment_image || "";
+        const baseImg = entry.base_image || card.base_image || "";
+        const amendImg = entry.amendment_image || card.amendment_image || "";
+        const primaryIsBase = Boolean(primaryImg && primaryImg === baseImg);
+        const altImg = primaryIsBase ? amendImg : baseImg;
+        const hasAlt = Boolean(altImg && altImg !== primaryImg);
+
+        const shownImg = (showAltPage && hasAlt) ? altImg : primaryImg;
+        const shownIsBase = Boolean(shownImg && shownImg === baseImg);
+        const shownDoc = shownIsBase ? (card.base_doc || docText) : (card.amendment_doc || docText);
+        const shownPage = shownIsBase ? (entry.base_page || card.base_page) : (entry.amendment_page || card.amendment_page);
+        const shownCap = shownDoc + (shownPage ? (", page " + shownPage) : "");
+
+        pageCapEl.textContent = shownImg ? ("Scanned page: " + shownCap) : "Scanned page not available";
+        if (hasAlt) {
+          altPageBtn.hidden = false;
+          altPageBtn.textContent = showAltPage
+            ? "Show cited page"
+            : (primaryIsBase ? "See the page that changes it" : "See the rule being changed");
+        } else {
+          altPageBtn.hidden = true;
+          altPageBtn.textContent = "";
+        }
+
+        clearEl(pageWrapEl);
+        if (shownImg) {
+          const zoomBtn = document.createElement("button");
+          zoomBtn.type = "button";
+          zoomBtn.className = "rbi-zoom-btn";
+          zoomBtn.setAttribute("aria-label", "Enlarge scanned page " + shownCap);
+          const img = document.createElement("img");
+          img.src = shownImg;
+          img.alt = "Scanned RBI page: " + shownCap;
+          img.onerror = function () {
+            clearEl(pageWrapEl);
+            zoomHintEl.hidden = true;
+            const p = document.createElement("p");
+            p.className = "metrics-sub";
+            p.textContent = "Scanned page image (" + shownImg + ") is not available locally.";
+            pageWrapEl.appendChild(p);
+          };
+          zoomBtn.appendChild(img);
+          zoomBtn.addEventListener("click", function () {
+            openModal(shownImg, shownCap, zoomBtn);
+          });
+          pageWrapEl.appendChild(zoomBtn);
+          zoomHintEl.hidden = false;
+        } else {
+          zoomHintEl.hidden = true;
+          const p = document.createElement("p");
+          p.className = "metrics-sub";
+          p.textContent = "No scanned page image linked for this entry.";
+          pageWrapEl.appendChild(p);
+        }
+      }
+
+      panel.hidden = false;
+      renderRbi();
+    })();
+  </script>
+</body>
+</html>

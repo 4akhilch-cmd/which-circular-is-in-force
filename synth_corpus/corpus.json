@@ -1,0 +1,1271 @@
+{
+  "meta": {
+    "synthetic": true,
+    "regulator": "Meridian Financial & Credit Authority (MFCA - Fictional)",
+    "seed": 42,
+    "num_chains": 12,
+    "num_circulars": 40,
+    "num_pages": 68,
+    "num_questions": 120
+  },
+  "circulars": [
+    {
+      "circular_no": "MFCA/2021/CIR/001",
+      "chain_id": "chain_01_micro_lending",
+      "subject": "Priority Sector Micro-Enterprise Lending Framework",
+      "issue_date": "2021-04-10",
+      "relation": "initial",
+      "target_circular": null,
+      "degradation_tier": "hard",
+      "page_ids": [
+        "MFCA_2021_CIR_001_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2023/CIR/002",
+      "chain_id": "chain_01_micro_lending",
+      "subject": "Priority Sector Micro-Enterprise Lending Framework",
+      "issue_date": "2023-05-15",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2021/CIR/001",
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2023_CIR_002_p1",
+        "MFCA_2023_CIR_002_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2025/CIR/003",
+      "chain_id": "chain_01_micro_lending",
+      "subject": "Priority Sector Micro-Enterprise Lending Framework",
+      "issue_date": "2025-02-01",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2023/CIR/002",
+      "degradation_tier": "hard",
+      "page_ids": [
+        "MFCA_2025_CIR_003_p1",
+        "MFCA_2025_CIR_003_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2021/CIR/004",
+      "chain_id": "chain_02_digital_wallet",
+      "subject": "Digital Wallet Transaction and KYC Limit Norms",
+      "issue_date": "2021-06-01",
+      "relation": "initial",
+      "target_circular": null,
+      "degradation_tier": "clean",
+      "page_ids": [
+        "MFCA_2021_CIR_004_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2022/CIR/005",
+      "chain_id": "chain_02_digital_wallet",
+      "subject": "Digital Wallet Transaction and KYC Limit Norms",
+      "issue_date": "2022-09-12",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2021/CIR/004",
+      "degradation_tier": "clean",
+      "page_ids": [
+        "MFCA_2022_CIR_005_p1",
+        "MFCA_2022_CIR_005_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2024/CIR/006",
+      "chain_id": "chain_02_digital_wallet",
+      "subject": "Digital Wallet Transaction and KYC Limit Norms",
+      "issue_date": "2024-03-20",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2022/CIR/005",
+      "degradation_tier": "clean",
+      "page_ids": [
+        "MFCA_2024_CIR_006_p1",
+        "MFCA_2024_CIR_006_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2025/CIR/007",
+      "chain_id": "chain_02_digital_wallet",
+      "subject": "Digital Wallet Transaction and KYC Limit Norms",
+      "issue_date": "2025-06-10",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2024/CIR/006",
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2025_CIR_007_p1",
+        "MFCA_2025_CIR_007_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2021/CIR/008",
+      "chain_id": "chain_03_liquidity_lcr",
+      "subject": "Short-Term Liquidity Coverage Ratio Directives",
+      "issue_date": "2021-07-01",
+      "relation": "initial",
+      "target_circular": null,
+      "degradation_tier": "hard",
+      "page_ids": [
+        "MFCA_2021_CIR_008_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2023/CIR/009",
+      "chain_id": "chain_03_liquidity_lcr",
+      "subject": "Short-Term Liquidity Coverage Ratio Directives",
+      "issue_date": "2023-01-15",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2021/CIR/008",
+      "degradation_tier": "hard",
+      "page_ids": [
+        "MFCA_2023_CIR_009_p1",
+        "MFCA_2023_CIR_009_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2025/CIR/010",
+      "chain_id": "chain_03_liquidity_lcr",
+      "subject": "Short-Term Liquidity Coverage Ratio Directives",
+      "issue_date": "2025-01-10",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2023/CIR/009",
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2025_CIR_010_p1",
+        "MFCA_2025_CIR_010_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2021/CIR/011",
+      "chain_id": "chain_04_filing_penalty",
+      "subject": "Late Regulatory Filing Penalty Schedule",
+      "issue_date": "2021-08-05",
+      "relation": "initial",
+      "target_circular": null,
+      "degradation_tier": "hard",
+      "page_ids": [
+        "MFCA_2021_CIR_011_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2023/CIR/012",
+      "chain_id": "chain_04_filing_penalty",
+      "subject": "Late Regulatory Filing Penalty Schedule",
+      "issue_date": "2023-04-01",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2021/CIR/011",
+      "degradation_tier": "clean",
+      "page_ids": [
+        "MFCA_2023_CIR_012_p1",
+        "MFCA_2023_CIR_012_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2024/CIR/013",
+      "chain_id": "chain_04_filing_penalty",
+      "subject": "Late Regulatory Filing Penalty Schedule",
+      "issue_date": "2024-11-18",
+      "relation": "amends",
+      "target_circular": "MFCA/2023/CIR/012",
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2024_CIR_013_p1",
+        "MFCA_2024_CIR_013_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2021/CIR/014",
+      "chain_id": "chain_05_rural_cash",
+      "subject": "Rural Branch Cash Retention and Vault Insurance",
+      "issue_date": "2021-09-10",
+      "relation": "initial",
+      "target_circular": null,
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2021_CIR_014_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2022/CIR/015",
+      "chain_id": "chain_05_rural_cash",
+      "subject": "Rural Branch Cash Retention and Vault Insurance",
+      "issue_date": "2022-11-20",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2021/CIR/014",
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2022_CIR_015_p1",
+        "MFCA_2022_CIR_015_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2024/CIR/016",
+      "chain_id": "chain_05_rural_cash",
+      "subject": "Rural Branch Cash Retention and Vault Insurance",
+      "issue_date": "2024-05-05",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2022/CIR/015",
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2024_CIR_016_p1",
+        "MFCA_2024_CIR_016_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2025/CIR/017",
+      "chain_id": "chain_05_rural_cash",
+      "subject": "Rural Branch Cash Retention and Vault Insurance",
+      "issue_date": "2025-07-01",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2024/CIR/016",
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2025_CIR_017_p1",
+        "MFCA_2025_CIR_017_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2021/CIR/018",
+      "chain_id": "chain_06_consumer_risk",
+      "subject": "Unsecured Consumer Credit Risk Weight Norms",
+      "issue_date": "2021-10-15",
+      "relation": "initial",
+      "target_circular": null,
+      "degradation_tier": "hard",
+      "page_ids": [
+        "MFCA_2021_CIR_018_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2023/CIR/019",
+      "chain_id": "chain_06_consumer_risk",
+      "subject": "Unsecured Consumer Credit Risk Weight Norms",
+      "issue_date": "2023-07-22",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2021/CIR/018",
+      "degradation_tier": "clean",
+      "page_ids": [
+        "MFCA_2023_CIR_019_p1",
+        "MFCA_2023_CIR_019_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2025/CIR/020",
+      "chain_id": "chain_06_consumer_risk",
+      "subject": "Unsecured Consumer Credit Risk Weight Norms",
+      "issue_date": "2025-03-14",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2023/CIR/019",
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2025_CIR_020_p1",
+        "MFCA_2025_CIR_020_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2021/CIR/021",
+      "chain_id": "chain_07_grievance_sla",
+      "subject": "Customer Grievance Redressal Turnaround SLA",
+      "issue_date": "2021-11-01",
+      "relation": "initial",
+      "target_circular": null,
+      "degradation_tier": "clean",
+      "page_ids": [
+        "MFCA_2021_CIR_021_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2023/CIR/022",
+      "chain_id": "chain_07_grievance_sla",
+      "subject": "Customer Grievance Redressal Turnaround SLA",
+      "issue_date": "2023-06-10",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2021/CIR/021",
+      "degradation_tier": "clean",
+      "page_ids": [
+        "MFCA_2023_CIR_022_p1",
+        "MFCA_2023_CIR_022_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2024/CIR/023",
+      "chain_id": "chain_07_grievance_sla",
+      "subject": "Customer Grievance Redressal Turnaround SLA",
+      "issue_date": "2024-12-01",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2023/CIR/022",
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2024_CIR_023_p1",
+        "MFCA_2024_CIR_023_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2021/CIR/024",
+      "chain_id": "chain_08_merchant_qr",
+      "subject": "Merchant QR Settlement Window and Interchange Cap",
+      "issue_date": "2021-12-05",
+      "relation": "initial",
+      "target_circular": null,
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2021_CIR_024_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2022/CIR/025",
+      "chain_id": "chain_08_merchant_qr",
+      "subject": "Merchant QR Settlement Window and Interchange Cap",
+      "issue_date": "2022-10-18",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2021/CIR/024",
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2022_CIR_025_p1",
+        "MFCA_2022_CIR_025_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2024/CIR/026",
+      "chain_id": "chain_08_merchant_qr",
+      "subject": "Merchant QR Settlement Window and Interchange Cap",
+      "issue_date": "2024-02-14",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2022/CIR/025",
+      "degradation_tier": "clean",
+      "page_ids": [
+        "MFCA_2024_CIR_026_p1",
+        "MFCA_2024_CIR_026_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2025/CIR/027",
+      "chain_id": "chain_08_merchant_qr",
+      "subject": "Merchant QR Settlement Window and Interchange Cap",
+      "issue_date": "2025-05-20",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2024/CIR/026",
+      "degradation_tier": "clean",
+      "page_ids": [
+        "MFCA_2025_CIR_027_p1",
+        "MFCA_2025_CIR_027_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2022/CIR/028",
+      "chain_id": "chain_09_green_bond",
+      "subject": "Green Bond Minimum Allocation and Disclosure Rules",
+      "issue_date": "2022-01-12",
+      "relation": "initial",
+      "target_circular": null,
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2022_CIR_028_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2023/CIR/029",
+      "chain_id": "chain_09_green_bond",
+      "subject": "Green Bond Minimum Allocation and Disclosure Rules",
+      "issue_date": "2023-08-30",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2022/CIR/028",
+      "degradation_tier": "hard",
+      "page_ids": [
+        "MFCA_2023_CIR_029_p1",
+        "MFCA_2023_CIR_029_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2025/CIR/030",
+      "chain_id": "chain_09_green_bond",
+      "subject": "Green Bond Minimum Allocation and Disclosure Rules",
+      "issue_date": "2025-04-05",
+      "relation": "amends",
+      "target_circular": "MFCA/2023/CIR/029",
+      "degradation_tier": "clean",
+      "page_ids": [
+        "MFCA_2025_CIR_030_p1",
+        "MFCA_2025_CIR_030_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2021/CIR/031",
+      "chain_id": "chain_10_remittance",
+      "subject": "Cross-Border Personal Remittance Annual Ceiling",
+      "issue_date": "2021-05-20",
+      "relation": "initial",
+      "target_circular": null,
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2021_CIR_031_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2023/CIR/032",
+      "chain_id": "chain_10_remittance",
+      "subject": "Cross-Border Personal Remittance Annual Ceiling",
+      "issue_date": "2023-03-11",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2021/CIR/031",
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2023_CIR_032_p1",
+        "MFCA_2023_CIR_032_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2025/CIR/033",
+      "chain_id": "chain_10_remittance",
+      "subject": "Cross-Border Personal Remittance Annual Ceiling",
+      "issue_date": "2025-01-25",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2023/CIR/032",
+      "degradation_tier": "clean",
+      "page_ids": [
+        "MFCA_2025_CIR_033_p1",
+        "MFCA_2025_CIR_033_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2021/CIR/034",
+      "chain_id": "chain_11_colending",
+      "subject": "Co-Lending Partner Minimum Retention and Audit Norms",
+      "issue_date": "2021-07-19",
+      "relation": "initial",
+      "target_circular": null,
+      "degradation_tier": "clean",
+      "page_ids": [
+        "MFCA_2021_CIR_034_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2022/CIR/035",
+      "chain_id": "chain_11_colending",
+      "subject": "Co-Lending Partner Minimum Retention and Audit Norms",
+      "issue_date": "2022-08-25",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2021/CIR/034",
+      "degradation_tier": "clean",
+      "page_ids": [
+        "MFCA_2022_CIR_035_p1",
+        "MFCA_2022_CIR_035_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2024/CIR/036",
+      "chain_id": "chain_11_colending",
+      "subject": "Co-Lending Partner Minimum Retention and Audit Norms",
+      "issue_date": "2024-06-15",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2022/CIR/035",
+      "degradation_tier": "clean",
+      "page_ids": [
+        "MFCA_2024_CIR_036_p1",
+        "MFCA_2024_CIR_036_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2025/CIR/037",
+      "chain_id": "chain_11_colending",
+      "subject": "Co-Lending Partner Minimum Retention and Audit Norms",
+      "issue_date": "2025-08-01",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2024/CIR/036",
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2025_CIR_037_p1",
+        "MFCA_2025_CIR_037_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2022/CIR/038",
+      "chain_id": "chain_12_cyber_incident",
+      "subject": "Cyber Incident Reporting Window and Board Escalation",
+      "issue_date": "2022-02-14",
+      "relation": "initial",
+      "target_circular": null,
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2022_CIR_038_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2023/CIR/039",
+      "chain_id": "chain_12_cyber_incident",
+      "subject": "Cyber Incident Reporting Window and Board Escalation",
+      "issue_date": "2023-10-01",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2022/CIR/038",
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2023_CIR_039_p1",
+        "MFCA_2023_CIR_039_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2025/CIR/040",
+      "chain_id": "chain_12_cyber_incident",
+      "subject": "Cyber Incident Reporting Window and Board Escalation",
+      "issue_date": "2025-03-01",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2023/CIR/039",
+      "degradation_tier": "hard",
+      "page_ids": [
+        "MFCA_2025_CIR_040_p1",
+        "MFCA_2025_CIR_040_p2"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "MFCA_2021_CIR_001_p1",
+      "circular_no": "MFCA/2021/CIR/001",
+      "chain_id": "chain_01_micro_lending",
+      "page_num": 1,
+      "total_pages": 1,
+      "issue_date": "2021-04-10",
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2021_CIR_001_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2021/CIR/001\nEffective Date: 2021-04-10\nSubject: Priority Sector Micro-Enterprise Lending Framework\nStatus: Master circular issued under MFCA Regulatory Framework.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Priority Sector Micro-Enterprise Lending Cap: INR 15 lakh.\nAdditionally, entities must maintain the Micro-Enterprise Sub-Target Allocation: 7.5%.\n\n## Micro-Enterprise Collateral Margin Schedule\n| Tier | Loan Exposure | Collateral Margin |\n| --- | --- | --- |\n| Tier 1 | Up to INR 5 lakh | 5% |\n| Tier 2 | INR 5 lakh to INR 20 lakh | 10% |\n| Tier 3 | Above INR 20 lakh | 15% |\n\nCompliance officers must log internal adherence within 30 calendar days."
+    },
+    {
+      "page_id": "MFCA_2023_CIR_002_p1",
+      "circular_no": "MFCA/2023/CIR/002",
+      "chain_id": "chain_01_micro_lending",
+      "page_num": 1,
+      "total_pages": 2,
+      "issue_date": "2023-05-15",
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2023_CIR_002_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2023/CIR/002\nEffective Date: 2023-05-15\nSubject: Priority Sector Micro-Enterprise Lending Framework\nSupersession / Modification: Issued in supersession of MFCA/2021/CIR/001 dated 2021-04-10.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Priority Sector Micro-Enterprise Lending Cap: INR 25 lakh.\nAdditionally, entities must maintain the Micro-Enterprise Sub-Target Allocation: 8.5%.\n\n## 2. Transition and Supervisory Review\nThis directive updates prior supervisory benchmarks for priority sector micro-enterprise lending framework. Regulated entities must reconcile internal policy manuals, board risk dashboards, and quarterly statutory attestation packs prior to the next supervisory inspection cycle.\nAuditors shall verify documentary evidence of compliance across branches, digital channels, and third-party service partners as detailed on Page 2."
+    },
+    {
+      "page_id": "MFCA_2023_CIR_002_p2",
+      "circular_no": "MFCA/2023/CIR/002",
+      "chain_id": "chain_01_micro_lending",
+      "page_num": 2,
+      "total_pages": 2,
+      "issue_date": "2023-05-15",
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2023_CIR_002_p2.png",
+      "markdown": "# Priority Sector Micro-Enterprise Lending Framework (Continued — SYNTHETIC)\nCircular No.: MFCA/2023/CIR/002\nEffective Date: 2023-05-15\n\n## Micro-Enterprise Collateral Margin Schedule\n| Tier | Loan Exposure | Collateral Margin |\n| --- | --- | --- |\n| Tier 1 | Up to INR 5 lakh | 6% |\n| Tier 2 | INR 5 lakh to INR 20 lakh | 12% |\n| Tier 3 | Above INR 20 lakh | 18% |\n\n## 3. Reporting and Governance Annex\nQuarterly returns referencing the schedule above shall be signed by the Chief Compliance Officer and archived for five years for synthetic benchmark verification."
+    },
+    {
+      "page_id": "MFCA_2025_CIR_003_p1",
+      "circular_no": "MFCA/2025/CIR/003",
+      "chain_id": "chain_01_micro_lending",
+      "page_num": 1,
+      "total_pages": 2,
+      "issue_date": "2025-02-01",
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2025_CIR_003_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2025/CIR/003\nEffective Date: 2025-02-01\nSubject: Priority Sector Micro-Enterprise Lending Framework\nSupersession / Modification: Issued in supersession of MFCA/2023/CIR/002 dated 2023-05-15.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Priority Sector Micro-Enterprise Lending Cap: INR 40 lakh.\nAdditionally, entities must maintain the Micro-Enterprise Sub-Target Allocation: 10.0%.\n\n## 2. Transition and Supervisory Review\nThis directive updates prior supervisory benchmarks for priority sector micro-enterprise lending framework. Regulated entities must reconcile internal policy manuals, board risk dashboards, and quarterly statutory attestation packs prior to the next supervisory inspection cycle.\nAuditors shall verify documentary evidence of compliance across branches, digital channels, and third-party service partners as detailed on Page 2."
+    },
+    {
+      "page_id": "MFCA_2025_CIR_003_p2",
+      "circular_no": "MFCA/2025/CIR/003",
+      "chain_id": "chain_01_micro_lending",
+      "page_num": 2,
+      "total_pages": 2,
+      "issue_date": "2025-02-01",
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2025_CIR_003_p2.png",
+      "markdown": "# Priority Sector Micro-Enterprise Lending Framework (Continued — SYNTHETIC)\nCircular No.: MFCA/2025/CIR/003\nEffective Date: 2025-02-01\n\n## Micro-Enterprise Collateral Margin Schedule\n| Tier | Loan Exposure | Collateral Margin |\n| --- | --- | --- |\n| Tier 1 | Up to INR 5 lakh | 8% |\n| Tier 2 | INR 5 lakh to INR 20 lakh | 15% |\n| Tier 3 | Above INR 20 lakh | 22% |\n\n## 3. Reporting and Governance Annex\nQuarterly returns referencing the schedule above shall be signed by the Chief Compliance Officer and archived for five years for synthetic benchmark verification."
+    },
+    {
+      "page_id": "MFCA_2021_CIR_004_p1",
+      "circular_no": "MFCA/2021/CIR/004",
+      "chain_id": "chain_02_digital_wallet",
+      "page_num": 1,
+      "total_pages": 1,
+      "issue_date": "2021-06-01",
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2021_CIR_004_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2021/CIR/004\nEffective Date: 2021-06-01\nSubject: Digital Wallet Transaction and KYC Limit Norms\nStatus: Master circular issued under MFCA Regulatory Framework.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Digital Wallet Per-Transaction Limit: INR 20,000.\nAdditionally, entities must maintain the Digital Wallet Monthly Aggregate Limit: INR 1,00,000.\n\n## Digital Wallet Balance Ceiling Schedule\n| Tier | KYC Category | Maximum Balance |\n| --- | --- | --- |\n| Tier 1 | Minimum KYC | INR 10,000 |\n| Tier 2 | Video KYC | INR 50,000 |\n| Tier 3 | Full Biometric KYC | INR 1,50,000 |\n\nCompliance officers must log internal adherence within 30 calendar days."
+    },
+    {
+      "page_id": "MFCA_2022_CIR_005_p1",
+      "circular_no": "MFCA/2022/CIR/005",
+      "chain_id": "chain_02_digital_wallet",
+      "page_num": 1,
+      "total_pages": 2,
+      "issue_date": "2022-09-12",
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2022_CIR_005_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2022/CIR/005\nEffective Date: 2022-09-12\nSubject: Digital Wallet Transaction and KYC Limit Norms\nSupersession / Modification: Issued in supersession of MFCA/2021/CIR/004 dated 2021-06-01.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Digital Wallet Per-Transaction Limit: INR 35,000.\nAdditionally, entities must maintain the Digital Wallet Monthly Aggregate Limit: INR 1,50,000.\n\n## 2. Transition and Supervisory Review\nThis directive updates prior supervisory benchmarks for digital wallet transaction and kyc limit norms. Regulated entities must reconcile internal policy manuals, board risk dashboards, and quarterly statutory attestation packs prior to the next supervisory inspection cycle.\nAuditors shall verify documentary evidence of compliance across branches, digital channels, and third-party service partners as detailed on Page 2."
+    },
+    {
+      "page_id": "MFCA_2022_CIR_005_p2",
+      "circular_no": "MFCA/2022/CIR/005",
+      "chain_id": "chain_02_digital_wallet",
+      "page_num": 2,
+      "total_pages": 2,
+      "issue_date": "2022-09-12",
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2022_CIR_005_p2.png",
+      "markdown": "# Digital Wallet Transaction and KYC Limit Norms (Continued — SYNTHETIC)\nCircular No.: MFCA/2022/CIR/005\nEffective Date: 2022-09-12\n\n## Digital Wallet Balance Ceiling Schedule\n| Tier | KYC Category | Maximum Balance |\n| --- | --- | --- |\n| Tier 1 | Minimum KYC | INR 15,000 |\n| Tier 2 | Video KYC | INR 75,000 |\n| Tier 3 | Full Biometric KYC | INR 2,00,000 |\n\n## 3. Reporting and Governance Annex\nQuarterly returns referencing the schedule above shall be signed by the Chief Compliance Officer and archived for five years for synthetic benchmark verification."
+    },
+    {
+      "page_id": "MFCA_2024_CIR_006_p1",
+      "circular_no": "MFCA/2024/CIR/006",
+      "chain_id": "chain_02_digital_wallet",
+      "page_num": 1,
+      "total_pages": 2,
+      "issue_date": "2024-03-20",
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2024_CIR_006_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2024/CIR/006\nEffective Date: 2024-03-20\nSubject: Digital Wallet Transaction and KYC Limit Norms\nSupersession / Modification: Issued in supersession of MFCA/2022/CIR/005 dated 2022-09-12.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Digital Wallet Per-Transaction Limit: INR 50,000.\nAdditionally, entities must maintain the Digital Wallet Monthly Aggregate Limit: INR 2,50,000.\n\n## 2. Transition and Supervisory Review\nThis directive updates prior supervisory benchmarks for digital wallet transaction and kyc limit norms. Regulated entities must reconcile internal policy manuals, board risk dashboards, and quarterly statutory attestation packs prior to the next supervisory inspection cycle.\nAuditors shall verify documentary evidence of compliance across branches, digital channels, and third-party service partners as detailed on Page 2."
+    },
+    {
+      "page_id": "MFCA_2024_CIR_006_p2",
+      "circular_no": "MFCA/2024/CIR/006",
+      "chain_id": "chain_02_digital_wallet",
+      "page_num": 2,
+      "total_pages": 2,
+      "issue_date": "2024-03-20",
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2024_CIR_006_p2.png",
+      "markdown": "# Digital Wallet Transaction and KYC Limit Norms (Continued — SYNTHETIC)\nCircular No.: MFCA/2024/CIR/006\nEffective Date: 2024-03-20\n\n## Digital Wallet Balance Ceiling Schedule\n| Tier | KYC Category | Maximum Balance |\n| --- | --- | --- |\n| Tier 1 | Minimum KYC | INR 20,000 |\n| Tier 2 | Video KYC | INR 1,25,000 |\n| Tier 3 | Full Biometric KYC | INR 3,00,000 |\n\n## 3. Reporting and Governance Annex\nQuarterly returns referencing the schedule above shall be signed by the Chief Compliance Officer and archived for five years for synthetic benchmark verification."
+    },
+    {
+      "page_id": "MFCA_2025_CIR_007_p1",
+      "circular_no": "MFCA/2025/CIR/007",
+      "chain_id": "chain_02_digital_wallet",
+      "page_num": 1,
+      "total_pages": 2,
+      "issue_date": "2025-06-10",
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2025_CIR_007_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2025/CIR/007\nEffective Date: 2025-06-10\nSubject: Digital Wallet Transaction and KYC Limit Norms\nSupersession / Modification: Issued in supersession of MFCA/2024/CIR/006 dated 2024-03-20.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Digital Wallet Per-Transaction Limit: INR 75,000.\nAdditionally, entities must maintain the Digital Wallet Monthly Aggregate Limit: INR 4,00,000.\n\n## 2. Transition and Supervisory Review\nThis directive updates prior supervisory benchmarks for digital wallet transaction and kyc limit norms. Regulated entities must reconcile internal policy manuals, board risk dashboards, and quarterly statutory attestation packs prior to the next supervisory inspection cycle.\nAuditors shall verify documentary evidence of compliance across branches, digital channels, and third-party service partners as detailed on Page 2."
+    },
+    {
+      "page_id": "MFCA_2025_CIR_007_p2",
+      "circular_no": "MFCA/2025/CIR/007",
+      "chain_id": "chain_02_digital_wallet",
+      "page_num": 2,
+      "total_pages": 2,
+      "issue_date": "2025-06-10",
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2025_CIR_007_p2.png",
+      "markdown": "# Digital Wallet Transaction and KYC Limit Norms (Continued — SYNTHETIC)\nCircular No.: MFCA/2025/CIR/007\nEffective Date: 2025-06-10\n\n## Digital Wallet Balance Ceiling Schedule\n| Tier | KYC Category | Maximum Balance |\n| --- | --- | --- |\n| Tier 1 | Minimum KYC | INR 25,000 |\n| Tier 2 | Video KYC | INR 2,00,000 |\n| Tier 3 | Full Biometric KYC | INR 5,00,000 |\n\n## 3. Reporting and Governance Annex\nQuarterly returns referencing the schedule above shall be signed by the Chief Compliance Officer and archived for five years for synthetic benchmark verification."
+    },
+    {
+      "page_id": "MFCA_2021_CIR_008_p1",
+      "circular_no": "MFCA/2021/CIR/008",
+      "chain_id": "chain_03_liquidity_lcr",
+      "page_num": 1,
+      "total_pages": 1,
+      "issue_date": "2021-07-01",
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2021_CIR_008_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2021/CIR/008\nEffective Date: 2021-07-01\nSubject: Short-Term Liquidity Coverage Ratio Directives\nStatus: Master circular issued under MFCA Regulatory Framework.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Minimum Liquidity Coverage Ratio (LCR): 90%.\nAdditionally, entities must maintain the High-Quality Liquid Asset Buffer Floor: 15%.\n\n## Liquidity Run-Off Factor Schedule\n| Slab | Deposit Category | Run-Off Factor |\n| --- | --- | --- |\n| Slab A | Insured Retail Deposits | 5% |\n| Slab B | Uninsured Digital Deposits | 12% |\n| Slab C | Wholesale Non-Operational | 30% |\n\nCompliance officers must log internal adherence within 30 calendar days."
+    },
+    {
+      "page_id": "MFCA_2023_CIR_009_p1",
+      "circular_no": "MFCA/2023/CIR/009",
+      "chain_id": "chain_03_liquidity_lcr",
+      "page_num": 1,
+      "total_pages": 2,
+      "issue_date": "2023-01-15",
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2023_CIR_009_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2023/CIR/009\nEffective Date: 2023-01-15\nSubject: Short-Term Liquidity Coverage Ratio Directives\nSupersession / Modification: Issued in supersession of MFCA/2021/CIR/008 dated 2021-07-01.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Minimum Liquidity Coverage Ratio (LCR): 100%.\nAdditionally, entities must maintain the High-Quality Liquid Asset Buffer Floor: 18%.\n\n## 2. Transition and Supervisory Review\nThis directive updates prior supervisory benchmarks for short-term liquidity coverage ratio directives. Regulated entities must reconcile internal policy manuals, board risk dashboards, and quarterly statutory attestation packs prior to the next supervisory inspection cycle.\nAuditors shall verify documentary evidence of compliance across branches, digital channels, and third-party service partners as detailed on Page 2."
+    },
+    {
+      "page_id": "MFCA_2023_CIR_009_p2",
+      "circular_no": "MFCA/2023/CIR/009",
+      "chain_id": "chain_03_liquidity_lcr",
+      "page_num": 2,
+      "total_pages": 2,
+      "issue_date": "2023-01-15",
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2023_CIR_009_p2.png",
+      "markdown": "# Short-Term Liquidity Coverage Ratio Directives (Continued — SYNTHETIC)\nCircular No.: MFCA/2023/CIR/009\nEffective Date: 2023-01-15\n\n## Liquidity Run-Off Factor Schedule\n| Slab | Deposit Category | Run-Off Factor |\n| --- | --- | --- |\n| Slab A | Insured Retail Deposits | 6% |\n| Slab B | Uninsured Digital Deposits | 15% |\n| Slab C | Wholesale Non-Operational | 35% |\n\n## 3. Reporting and Governance Annex\nQuarterly returns referencing the schedule above shall be signed by the Chief Compliance Officer and archived for five years for synthetic benchmark verification."
+    },
+    {
+      "page_id": "MFCA_2025_CIR_010_p1",
+      "circular_no": "MFCA/2025/CIR/010",
+      "chain_id": "chain_03_liquidity_lcr",
+      "page_num": 1,
+      "total_pages": 2,
+      "issue_date": "2025-01-10",
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2025_CIR_010_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2025/CIR/010\nEffective Date: 2025-01-10\nSubject: Short-Term Liquidity Coverage Ratio Directives\nSupersession / Modification: Issued in supersession of MFCA/2023/CIR/009 dated 2023-01-15.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Minimum Liquidity Coverage Ratio (LCR): 110%.\nAdditionally, entities must maintain the High-Quality Liquid Asset Buffer Floor: 22%.\n\n## 2. Transition and Supervisory Review\nThis directive updates prior supervisory benchmarks for short-term liquidity coverage ratio directives. Regulated entities must reconcile internal policy manuals, board risk dashboards, and quarterly statutory attestation packs prior to the next supervisory inspection cycle.\nAuditors shall verify documentary evidence of compliance across branches, digital channels, and third-party service partners as detailed on Page 2."
+    },
+    {
+      "page_id": "MFCA_2025_CIR_010_p2",
+      "circular_no": "MFCA/2025/CIR/010",
+      "chain_id": "chain_03_liquidity_lcr",
+      "page_num": 2,
+      "total_pages": 2,
+      "issue_date": "2025-01-10",
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2025_CIR_010_p2.png",
+      "markdown": "# Short-Term Liquidity Coverage Ratio Directives (Continued — SYNTHETIC)\nCircular No.: MFCA/2025/CIR/010\nEffective Date: 2025-01-10\n\n## Liquidity Run-Off Factor Schedule\n| Slab | Deposit Category | Run-Off Factor |\n| --- | --- | --- |\n| Slab A | Insured Retail Deposits | 7.5% |\n| Slab B | Uninsured Digital Deposits | 20% |\n| Slab C | Wholesale Non-Operational | 40% |\n\n## 3. Reporting and Governance Annex\nQuarterly returns referencing the schedule above shall be signed by the Chief Compliance Officer and archived for five years for synthetic benchmark verification."
+    },
+    {
+      "page_id": "MFCA_2021_CIR_011_p1",
+      "circular_no": "MFCA/2021/CIR/011",
+      "chain_id": "chain_04_filing_penalty",
+      "page_num": 1,
+      "total_pages": 1,
+      "issue_date": "2021-08-05",
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2021_CIR_011_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2021/CIR/011\nEffective Date: 2021-08-05\nSubject: Late Regulatory Filing Penalty Schedule\nStatus: Master circular issued under MFCA Regulatory Framework.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Standard Late Regulatory Filing Grace Window: 5 days.\nAdditionally, entities must maintain the Repeat Late Filing Escalation Surcharge: 10%.\n\n## Late Filing Daily Penalty Schedule\n| Slab | Overdue Duration | Daily Penalty |\n| --- | --- | --- |\n| Slab A | 1 to 15 days overdue | INR 1,000 |\n| Slab B | 16 to 45 days overdue | INR 2,500 |\n| Slab C | Above 45 days overdue | INR 5,000 |\n\nCompliance officers must log internal adherence within 30 calendar days."
+    },
+    {
+      "page_id": "MFCA_2023_CIR_012_p1",
+      "circular_no": "MFCA/2023/CIR/012",
+      "chain_id": "chain_04_filing_penalty",
+      "page_num": 1,
+      "total_pages": 2,
+      "issue_date": "2023-04-01",
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2023_CIR_012_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2023/CIR/012\nEffective Date: 2023-04-01\nSubject: Late Regulatory Filing Penalty Schedule\nSupersession / Modification: Issued in supersession of MFCA/2021/CIR/011 dated 2021-08-05.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Standard Late Regulatory Filing Grace Window: 3 days.\nAdditionally, entities must maintain the Repeat Late Filing Escalation Surcharge: 15%.\n\n## 2. Transition and Supervisory Review\nThis directive updates prior supervisory benchmarks for late regulatory filing penalty schedule. Regulated entities must reconcile internal policy manuals, board risk dashboards, and quarterly statutory attestation packs prior to the next supervisory inspection cycle.\nAuditors shall verify documentary evidence of compliance across branches, digital channels, and third-party service partners as detailed on Page 2."
+    },
+    {
+      "page_id": "MFCA_2023_CIR_012_p2",
+      "circular_no": "MFCA/2023/CIR/012",
+      "chain_id": "chain_04_filing_penalty",
+      "page_num": 2,
+      "total_pages": 2,
+      "issue_date": "2023-04-01",
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2023_CIR_012_p2.png",
+      "markdown": "# Late Regulatory Filing Penalty Schedule (Continued — SYNTHETIC)\nCircular No.: MFCA/2023/CIR/012\nEffective Date: 2023-04-01\n\n## Late Filing Daily Penalty Schedule\n| Slab | Overdue Duration | Daily Penalty |\n| --- | --- | --- |\n| Slab A | 1 to 15 days overdue | INR 2,000 |\n| Slab B | 16 to 45 days overdue | INR 4,500 |\n| Slab C | Above 45 days overdue | INR 9,000 |\n\n## 3. Reporting and Governance Annex\nQuarterly returns referencing the schedule above shall be signed by the Chief Compliance Officer and archived for five years for synthetic benchmark verification."
+    },
+    {
+      "page_id": "MFCA_2024_CIR_013_p1",
+      "circular_no": "MFCA/2024/CIR/013",
+      "chain_id": "chain_04_filing_penalty",
+      "page_num": 1,
+      "total_pages": 2,
+      "issue_date": "2024-11-18",
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2024_CIR_013_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2024/CIR/013\nEffective Date: 2024-11-18\nSubject: Late Regulatory Filing Penalty Schedule\nSupersession / Modification: Amends MFCA/2023/CIR/012 dated 2023-04-01 with updated thresholds below.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Standard Late Regulatory Filing Grace Window: 2 days.\nAdditionally, entities must maintain the Repeat Late Filing Escalation Surcharge: 20%.\n\n## 2. Transition and Supervisory Review\nThis directive updates prior supervisory benchmarks for late regulatory filing penalty schedule. Regulated entities must reconcile internal policy manuals, board risk dashboards, and quarterly statutory attestation packs prior to the next supervisory inspection cycle.\nAuditors shall verify documentary evidence of compliance across branches, digital channels, and third-party service partners as detailed on Page 2."
+    },
+    {
+      "page_id": "MFCA_2024_CIR_013_p2",
+      "circular_no": "MFCA/2024/CIR/013",
+      "chain_id": "chain_04_filing_penalty",
+      "page_num": 2,
+      "total_pages": 2,
+      "issue_date": "2024-11-18",
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2024_CIR_013_p2.png",
+      "markdown": "# Late Regulatory Filing Penalty Schedule (Continued — SYNTHETIC)\nCircular No.: MFCA/2024/CIR/013\nEffective Date: 2024-11-18\n\n## Late Filing Daily Penalty Schedule\n| Slab | Overdue Duration | Daily Penalty |\n| --- | --- | --- |\n| Slab A | 1 to 15 days overdue | INR 3,000 |\n| Slab B | 16 to 45 days overdue | INR 7,500 |\n| Slab C | Above 45 days overdue | INR 15,000 |\n\n## 3. Reporting and Governance Annex\nQuarterly returns referencing the schedule above shall be signed by the Chief Compliance Officer and archived for five years for synthetic benchmark verification."
+    },
+    {
+      "page_id": "MFCA_2021_CIR_014_p1",
+      "circular_no": "MFCA/2021/CIR/014",
+      "chain_id": "chain_05_rural_cash",
+      "page_num": 1,
+      "total_pages": 1,
+      "issue_date": "2021-09-10",
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2021_CIR_014_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2021/CIR/014\nEffective Date: 2021-09-10\nSubject: Rural Branch Cash Retention and Vault Insurance\nStatus: Master circular issued under MFCA Regulatory Framework.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Rural Branch Overnight Cash Retention Limit: INR 8 lakh.\nAdditionally, entities must maintain the Rural Branch Vault Insurance Minimum Coverage: INR 12 lakh.\n\n## Rural Branch Cash Transit Ceiling Table\n| Tier | Branch Category | Transit Ceiling |\n| --- | --- | --- |\n| Tier 1 | Small Rural Outpost | INR 4 lakh |\n| Tier 2 | Standard Rural Branch | INR 10 lakh |\n| Tier 3 | Regional Rural Hub | INR 25 lakh |\n\nCompliance officers must log internal adherence within 30 calendar days."
+    },
+    {
+      "page_id": "MFCA_2022_CIR_015_p1",
+      "circular_no": "MFCA/2022/CIR/015",
+      "chain_id": "chain_05_rural_cash",
+      "page_num": 1,
+      "total_pages": 2,
+      "issue_date": "2022-11-20",
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2022_CIR_015_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2022/CIR/015\nEffective Date: 2022-11-20\nSubject: Rural Branch Cash Retention and Vault Insurance\nSupersession / Modification: Issued in supersession of MFCA/2021/CIR/014 dated 2021-09-10.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Rural Branch Overnight Cash Retention Limit: INR 12 lakh.\nAdditionally, entities must maintain the Rural Branch Vault Insurance Minimum Coverage: INR 18 lakh.\n\n## 2. Transition and Supervisory Review\nThis directive updates prior supervisory benchmarks for rural branch cash retention and vault insurance. Regulated entities must reconcile internal policy manuals, board risk dashboards, and quarterly statutory attestation packs prior to the next supervisory inspection cycle.\nAuditors shall verify documentary evidence of compliance across branches, digital channels, and third-party service partners as detailed on Page 2."
+    },
+    {
+      "page_id": "MFCA_2022_CIR_015_p2",
+      "circular_no": "MFCA/2022/CIR/015",
+      "chain_id": "chain_05_rural_cash",
+      "page_num": 2,
+      "total_pages": 2,
+      "issue_date": "2022-11-20",
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2022_CIR_015_p2.png",
+      "markdown": "# Rural Branch Cash Retention and Vault Insurance (Continued — SYNTHETIC)\nCircular No.: MFCA/2022/CIR/015\nEffective Date: 2022-11-20\n\n## Rural Branch Cash Transit Ceiling Table\n| Tier | Branch Category | Transit Ceiling |\n| --- | --- | --- |\n| Tier 1 | Small Rural Outpost | INR 6 lakh |\n| Tier 2 | Standard Rural Branch | INR 15 lakh |\n| Tier 3 | Regional Rural Hub | INR 35 lakh |\n\n## 3. Reporting and Governance Annex\nQuarterly returns referencing the schedule above shall be signed by the Chief Compliance Officer and archived for five years for synthetic benchmark verification."
+    },
+    {
+      "page_id": "MFCA_2024_CIR_016_p1",
+      "circular_no": "MFCA/2024/CIR/016",
+      "chain_id": "chain_05_rural_cash",
+      "page_num": 1,
+      "total_pages": 2,
+      "issue_date": "2024-05-05",
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2024_CIR_016_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2024/CIR/016\nEffective Date: 2024-05-05\nSubject: Rural Branch Cash Retention and Vault Insurance\nSupersession / Modification: Issued in supersession of MFCA/2022/CIR/015 dated 2022-11-20.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Rural Branch Overnight Cash Retention Limit: INR 18 lakh.\nAdditionally, entities must maintain the Rural Branch Vault Insurance Minimum Coverage: INR 25 lakh.\n\n## 2. Transition and Supervisory Review\nThis directive updates prior supervisory benchmarks for rural branch cash retention and vault insurance. Regulated entities must reconcile internal policy manuals, board risk dashboards, and quarterly statutory attestation packs prior to the next supervisory inspection cycle.\nAuditors shall verify documentary evidence of compliance across branches, digital channels, and third-party service partners as detailed on Page 2."
+    },
+    {
+      "page_id": "MFCA_2024_CIR_016_p2",
+      "circular_no": "MFCA/2024/CIR/016",
+      "chain_id": "chain_05_rural_cash",
+      "page_num": 2,
+      "total_pages": 2,
+      "issue_date": "2024-05-05",
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2024_CIR_016_p2.png",
+      "markdown": "# Rural Branch Cash Retention and Vault Insurance (Continued — SYNTHETIC)\nCircular No.: MFCA/2024/CIR/016\nEffective Date: 2024-05-05\n\n## Rural Branch Cash Transit Ceiling Table\n| Tier | Branch Category | Transit Ceiling |\n| --- | --- | --- |\n| Tier 1 | Small Rural Outpost | INR 8 lakh |\n| Tier 2 | Standard Rural Branch | INR 22 lakh |\n| Tier 3 | Regional Rural Hub | INR 50 lakh |\n\n## 3. Reporting and Governance Annex\nQuarterly returns referencing the schedule above shall be signed by the Chief Compliance Officer and archived for five years for synthetic benchmark verification."
+    },
+    {
+      "page_id": "MFCA_2025_CIR_017_p1",
+      "circular_no": "MFCA/2025/CIR/017",
+      "chain_id": "chain_05_rural_cash",
+      "page_num": 1,
+      "total_pages": 2,
+      "issue_date": "2025-07-01",
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2025_CIR_017_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2025/CIR/017\nEffective Date: 2025-07-01\nSubject: Rural Branch Cash Retention and Vault Insurance\nSupersession / Modification: Issued in supersession of MFCA/2024/CIR/016 dated 2024-05-05.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Rural Branch Overnight Cash Retention Limit: INR 24 lakh.\nAdditionally, entities must maintain the Rural Branch Vault Insurance Minimum Coverage: INR 35 lakh.\n\n## 2. Transition and Supervisory Review\nThis directive updates prior supervisory benchmarks for rural branch cash retention and vault insurance. Regulated entities must reconcile internal policy manuals, board risk dashboards, and quarterly statutory attestation packs prior to the next supervisory inspection cycle.\nAuditors shall verify documentary evidence of compliance across branches, digital channels, and third-party service partners as detailed on Page 2."
+    },
+    {
+      "page_id": "MFCA_2025_CIR_017_p2",
+      "circular_no": "MFCA/2025/CIR/017",
+      "chain_id": "chain_05_rural_cash",
+      "page_num": 2,
+      "total_pages": 2,
+      "issue_date": "2025-07-01",
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2025_CIR_017_p2.png",
+      "markdown": "# Rural Branch Cash Retention and Vault Insurance (Continued — SYNTHETIC)\nCircular No.: MFCA/2025/CIR/017\nEffective Date: 2025-07-01\n\n## Rural Branch Cash Transit Ceiling Table\n| Tier | Branch Category | Transit Ceiling |\n| --- | --- | --- |\n| Tier 1 | Small Rural Outpost | INR 10 lakh |\n| Tier 2 | Standard Rural Branch | INR 30 lakh |\n| Tier 3 | Regional Rural Hub | INR 65 lakh |\n\n## 3. Reporting and Governance Annex\nQuarterly returns referencing the schedule above shall be signed by the Chief Compliance Officer and archived for five years for synthetic benchmark verification."
+    },
+    {
+      "page_id": "MFCA_2021_CIR_018_p1",
+      "circular_no": "MFCA/2021/CIR/018",
+      "chain_id": "chain_06_consumer_risk",
+      "page_num": 1,
+      "total_pages": 1,
+      "issue_date": "2021-10-15",
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2021_CIR_018_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2021/CIR/018\nEffective Date: 2021-10-15\nSubject: Unsecured Consumer Credit Risk Weight Norms\nStatus: Master circular issued under MFCA Regulatory Framework.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Baseline Unsecured Consumer Credit Risk Weight: 100%.\nAdditionally, entities must maintain the Personal Credit Card Receivable Risk Weight: 115%.\n\n## Unsecured Consumer Credit Risk Weight Bands\n| Band | Borrower Debt-to-Income | Risk Weight |\n| --- | --- | --- |\n| Band 1 | Up to 35% DTI | 95% |\n| Band 2 | 36% to 50% DTI | 110% |\n| Band 3 | Above 50% DTI | 130% |\n\nCompliance officers must log internal adherence within 30 calendar days."
+    },
+    {
+      "page_id": "MFCA_2023_CIR_019_p1",
+      "circular_no": "MFCA/2023/CIR/019",
+      "chain_id": "chain_06_consumer_risk",
+      "page_num": 1,
+      "total_pages": 2,
+      "issue_date": "2023-07-22",
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2023_CIR_019_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2023/CIR/019\nEffective Date: 2023-07-22\nSubject: Unsecured Consumer Credit Risk Weight Norms\nSupersession / Modification: Issued in supersession of MFCA/2021/CIR/018 dated 2021-10-15.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Baseline Unsecured Consumer Credit Risk Weight: 120%.\nAdditionally, entities must maintain the Personal Credit Card Receivable Risk Weight: 135%.\n\n## 2. Transition and Supervisory Review\nThis directive updates prior supervisory benchmarks for unsecured consumer credit risk weight norms. Regulated entities must reconcile internal policy manuals, board risk dashboards, and quarterly statutory attestation packs prior to the next supervisory inspection cycle.\nAuditors shall verify documentary evidence of compliance across branches, digital channels, and third-party service partners as detailed on Page 2."
+    },
+    {
+      "page_id": "MFCA_2023_CIR_019_p2",
+      "circular_no": "MFCA/2023/CIR/019",
+      "chain_id": "chain_06_consumer_risk",
+      "page_num": 2,
+      "total_pages": 2,
+      "issue_date": "2023-07-22",
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2023_CIR_019_p2.png",
+      "markdown": "# Unsecured Consumer Credit Risk Weight Norms (Continued — SYNTHETIC)\nCircular No.: MFCA/2023/CIR/019\nEffective Date: 2023-07-22\n\n## Unsecured Consumer Credit Risk Weight Bands\n| Band | Borrower Debt-to-Income | Risk Weight |\n| --- | --- | --- |\n| Band 1 | Up to 35% DTI | 115% |\n| Band 2 | 36% to 50% DTI | 130% |\n| Band 3 | Above 50% DTI | 155% |\n\n## 3. Reporting and Governance Annex\nQuarterly returns referencing the schedule above shall be signed by the Chief Compliance Officer and archived for five years for synthetic benchmark verification."
+    },
+    {
+      "page_id": "MFCA_2025_CIR_020_p1",
+      "circular_no": "MFCA/2025/CIR/020",
+      "chain_id": "chain_06_consumer_risk",
+      "page_num": 1,
+      "total_pages": 2,
+      "issue_date": "2025-03-14",
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2025_CIR_020_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2025/CIR/020\nEffective Date: 2025-03-14\nSubject: Unsecured Consumer Credit Risk Weight Norms\nSupersession / Modification: Issued in supersession of MFCA/2023/CIR/019 dated 2023-07-22.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Baseline Unsecured Consumer Credit Risk Weight: 135%.\nAdditionally, entities must maintain the Personal Credit Card Receivable Risk Weight: 150%.\n\n## 2. Transition and Supervisory Review\nThis directive updates prior supervisory benchmarks for unsecured consumer credit risk weight norms. Regulated entities must reconcile internal policy manuals, board risk dashboards, and quarterly statutory attestation packs prior to the next supervisory inspection cycle.\nAuditors shall verify documentary evidence of compliance across branches, digital channels, and third-party service partners as detailed on Page 2."
+    },
+    {
+      "page_id": "MFCA_2025_CIR_020_p2",
+      "circular_no": "MFCA/2025/CIR/020",
+      "chain_id": "chain_06_consumer_risk",
+      "page_num": 2,
+      "total_pages": 2,
+      "issue_date": "2025-03-14",
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2025_CIR_020_p2.png",
+      "markdown": "# Unsecured Consumer Credit Risk Weight Norms (Continued — SYNTHETIC)\nCircular No.: MFCA/2025/CIR/020\nEffective Date: 2025-03-14\n\n## Unsecured Consumer Credit Risk Weight Bands\n| Band | Borrower Debt-to-Income | Risk Weight |\n| --- | --- | --- |\n| Band 1 | Up to 35% DTI | 125% |\n| Band 2 | 36% to 50% DTI | 145% |\n| Band 3 | Above 50% DTI | 175% |\n\n## 3. Reporting and Governance Annex\nQuarterly returns referencing the schedule above shall be signed by the Chief Compliance Officer and archived for five years for synthetic benchmark verification."
+    },
+    {
+      "page_id": "MFCA_2021_CIR_021_p1",
+      "circular_no": "MFCA/2021/CIR/021",
+      "chain_id": "chain_07_grievance_sla",
+      "page_num": 1,
+      "total_pages": 1,
+      "issue_date": "2021-11-01",
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2021_CIR_021_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2021/CIR/021\nEffective Date: 2021-11-01\nSubject: Customer Grievance Redressal Turnaround SLA\nStatus: Master circular issued under MFCA Regulatory Framework.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Customer Grievance Redressal Turnaround Window: 15 days.\nAdditionally, entities must maintain the Delayed Grievance Compensation Per Day: INR 100.\n\n## Grievance Escalation SLA Table\n| Tier | Complaint Severity | Resolution Window |\n| --- | --- | --- |\n| Tier 1 | Unauthorized Debit | 5 days |\n| Tier 2 | Failed Settlement Dispute | 10 days |\n| Tier 3 | General Service Complaint | 20 days |\n\nCompliance officers must log internal adherence within 30 calendar days."
+    },
+    {
+      "page_id": "MFCA_2023_CIR_022_p1",
+      "circular_no": "MFCA/2023/CIR/022",
+      "chain_id": "chain_07_grievance_sla",
+      "page_num": 1,
+      "total_pages": 2,
+      "issue_date": "2023-06-10",
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2023_CIR_022_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2023/CIR/022\nEffective Date: 2023-06-10\nSubject: Customer Grievance Redressal Turnaround SLA\nSupersession / Modification: Issued in supersession of MFCA/2021/CIR/021 dated 2021-11-01.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Customer Grievance Redressal Turnaround Window: 10 days.\nAdditionally, entities must maintain the Delayed Grievance Compensation Per Day: INR 150.\n\n## 2. Transition and Supervisory Review\nThis directive updates prior supervisory benchmarks for customer grievance redressal turnaround sla. Regulated entities must reconcile internal policy manuals, board risk dashboards, and quarterly statutory attestation packs prior to the next supervisory inspection cycle.\nAuditors shall verify documentary evidence of compliance across branches, digital channels, and third-party service partners as detailed on Page 2."
+    },
+    {
+      "page_id": "MFCA_2023_CIR_022_p2",
+      "circular_no": "MFCA/2023/CIR/022",
+      "chain_id": "chain_07_grievance_sla",
+      "page_num": 2,
+      "total_pages": 2,
+      "issue_date": "2023-06-10",
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2023_CIR_022_p2.png",
+      "markdown": "# Customer Grievance Redressal Turnaround SLA (Continued — SYNTHETIC)\nCircular No.: MFCA/2023/CIR/022\nEffective Date: 2023-06-10\n\n## Grievance Escalation SLA Table\n| Tier | Complaint Severity | Resolution Window |\n| --- | --- | --- |\n| Tier 1 | Unauthorized Debit | 3 days |\n| Tier 2 | Failed Settlement Dispute | 7 days |\n| Tier 3 | General Service Complaint | 14 days |\n\n## 3. Reporting and Governance Annex\nQuarterly returns referencing the schedule above shall be signed by the Chief Compliance Officer and archived for five years for synthetic benchmark verification."
+    },
+    {
+      "page_id": "MFCA_2024_CIR_023_p1",
+      "circular_no": "MFCA/2024/CIR/023",
+      "chain_id": "chain_07_grievance_sla",
+      "page_num": 1,
+      "total_pages": 2,
+      "issue_date": "2024-12-01",
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2024_CIR_023_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2024/CIR/023\nEffective Date: 2024-12-01\nSubject: Customer Grievance Redressal Turnaround SLA\nSupersession / Modification: Issued in supersession of MFCA/2023/CIR/022 dated 2023-06-10.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Customer Grievance Redressal Turnaround Window: 7 days.\nAdditionally, entities must maintain the Delayed Grievance Compensation Per Day: INR 250.\n\n## 2. Transition and Supervisory Review\nThis directive updates prior supervisory benchmarks for customer grievance redressal turnaround sla. Regulated entities must reconcile internal policy manuals, board risk dashboards, and quarterly statutory attestation packs prior to the next supervisory inspection cycle.\nAuditors shall verify documentary evidence of compliance across branches, digital channels, and third-party service partners as detailed on Page 2."
+    },
+    {
+      "page_id": "MFCA_2024_CIR_023_p2",
+      "circular_no": "MFCA/2024/CIR/023",
+      "chain_id": "chain_07_grievance_sla",
+      "page_num": 2,
+      "total_pages": 2,
+      "issue_date": "2024-12-01",
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2024_CIR_023_p2.png",
+      "markdown": "# Customer Grievance Redressal Turnaround SLA (Continued — SYNTHETIC)\nCircular No.: MFCA/2024/CIR/023\nEffective Date: 2024-12-01\n\n## Grievance Escalation SLA Table\n| Tier | Complaint Severity | Resolution Window |\n| --- | --- | --- |\n| Tier 1 | Unauthorized Debit | 2 days |\n| Tier 2 | Failed Settlement Dispute | 5 days |\n| Tier 3 | General Service Complaint | 10 days |\n\n## 3. Reporting and Governance Annex\nQuarterly returns referencing the schedule above shall be signed by the Chief Compliance Officer and archived for five years for synthetic benchmark verification."
+    },
+    {
+      "page_id": "MFCA_2021_CIR_024_p1",
+      "circular_no": "MFCA/2021/CIR/024",
+      "chain_id": "chain_08_merchant_qr",
+      "page_num": 1,
+      "total_pages": 1,
+      "issue_date": "2021-12-05",
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2021_CIR_024_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2021/CIR/024\nEffective Date: 2021-12-05\nSubject: Merchant QR Settlement Window and Interchange Cap\nStatus: Master circular issued under MFCA Regulatory Framework.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Merchant QR Settlement Window: T+3 days.\nAdditionally, entities must maintain the Merchant QR Interchange Fee Cap: 0.90%.\n\n## Merchant QR Interchange Slab Schedule\n| Slab | Transaction Ticket Size | Interchange Fee |\n| --- | --- | --- |\n| Slab A | Up to INR 2,000 | 0.20% |\n| Slab B | INR 2,001 to INR 10,000 | 0.55% |\n| Slab C | Above INR 10,000 | 0.90% |\n\nCompliance officers must log internal adherence within 30 calendar days."
+    },
+    {
+      "page_id": "MFCA_2022_CIR_025_p1",
+      "circular_no": "MFCA/2022/CIR/025",
+      "chain_id": "chain_08_merchant_qr",
+      "page_num": 1,
+      "total_pages": 2,
+      "issue_date": "2022-10-18",
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2022_CIR_025_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2022/CIR/025\nEffective Date: 2022-10-18\nSubject: Merchant QR Settlement Window and Interchange Cap\nSupersession / Modification: Issued in supersession of MFCA/2021/CIR/024 dated 2021-12-05.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Merchant QR Settlement Window: T+2 days.\nAdditionally, entities must maintain the Merchant QR Interchange Fee Cap: 0.70%.\n\n## 2. Transition and Supervisory Review\nThis directive updates prior supervisory benchmarks for merchant qr settlement window and interchange cap. Regulated entities must reconcile internal policy manuals, board risk dashboards, and quarterly statutory attestation packs prior to the next supervisory inspection cycle.\nAuditors shall verify documentary evidence of compliance across branches, digital channels, and third-party service partners as detailed on Page 2."
+    },
+    {
+      "page_id": "MFCA_2022_CIR_025_p2",
+      "circular_no": "MFCA/2022/CIR/025",
+      "chain_id": "chain_08_merchant_qr",
+      "page_num": 2,
+      "total_pages": 2,
+      "issue_date": "2022-10-18",
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2022_CIR_025_p2.png",
+      "markdown": "# Merchant QR Settlement Window and Interchange Cap (Continued — SYNTHETIC)\nCircular No.: MFCA/2022/CIR/025\nEffective Date: 2022-10-18\n\n## Merchant QR Interchange Slab Schedule\n| Slab | Transaction Ticket Size | Interchange Fee |\n| --- | --- | --- |\n| Slab A | Up to INR 2,000 | 0.10% |\n| Slab B | INR 2,001 to INR 10,000 | 0.45% |\n| Slab C | Above INR 10,000 | 0.70% |\n\n## 3. Reporting and Governance Annex\nQuarterly returns referencing the schedule above shall be signed by the Chief Compliance Officer and archived for five years for synthetic benchmark verification."
+    },
+    {
+      "page_id": "MFCA_2024_CIR_026_p1",
+      "circular_no": "MFCA/2024/CIR/026",
+      "chain_id": "chain_08_merchant_qr",
+      "page_num": 1,
+      "total_pages": 2,
+      "issue_date": "2024-02-14",
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2024_CIR_026_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2024/CIR/026\nEffective Date: 2024-02-14\nSubject: Merchant QR Settlement Window and Interchange Cap\nSupersession / Modification: Issued in supersession of MFCA/2022/CIR/025 dated 2022-10-18.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Merchant QR Settlement Window: T+1 days.\nAdditionally, entities must maintain the Merchant QR Interchange Fee Cap: 0.50%.\n\n## 2. Transition and Supervisory Review\nThis directive updates prior supervisory benchmarks for merchant qr settlement window and interchange cap. Regulated entities must reconcile internal policy manuals, board risk dashboards, and quarterly statutory attestation packs prior to the next supervisory inspection cycle.\nAuditors shall verify documentary evidence of compliance across branches, digital channels, and third-party service partners as detailed on Page 2."
+    },
+    {
+      "page_id": "MFCA_2024_CIR_026_p2",
+      "circular_no": "MFCA/2024/CIR/026",
+      "chain_id": "chain_08_merchant_qr",
+      "page_num": 2,
+      "total_pages": 2,
+      "issue_date": "2024-02-14",
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2024_CIR_026_p2.png",
+      "markdown": "# Merchant QR Settlement Window and Interchange Cap (Continued — SYNTHETIC)\nCircular No.: MFCA/2024/CIR/026\nEffective Date: 2024-02-14\n\n## Merchant QR Interchange Slab Schedule\n| Slab | Transaction Ticket Size | Interchange Fee |\n| --- | --- | --- |\n| Slab A | Up to INR 2,000 | 0.00% |\n| Slab B | INR 2,001 to INR 10,000 | 0.35% |\n| Slab C | Above INR 10,000 | 0.50% |\n\n## 3. Reporting and Governance Annex\nQuarterly returns referencing the schedule above shall be signed by the Chief Compliance Officer and archived for five years for synthetic benchmark verification."
+    },
+    {
+      "page_id": "MFCA_2025_CIR_027_p1",
+      "circular_no": "MFCA/2025/CIR/027",
+      "chain_id": "chain_08_merchant_qr",
+      "page_num": 1,
+      "total_pages": 2,
+      "issue_date": "2025-05-20",
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2025_CIR_027_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2025/CIR/027\nEffective Date: 2025-05-20\nSubject: Merchant QR Settlement Window and Interchange Cap\nSupersession / Modification: Issued in supersession of MFCA/2024/CIR/026 dated 2024-02-14.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Merchant QR Settlement Window: T+0 days.\nAdditionally, entities must maintain the Merchant QR Interchange Fee Cap: 0.35%.\n\n## 2. Transition and Supervisory Review\nThis directive updates prior supervisory benchmarks for merchant qr settlement window and interchange cap. Regulated entities must reconcile internal policy manuals, board risk dashboards, and quarterly statutory attestation packs prior to the next supervisory inspection cycle.\nAuditors shall verify documentary evidence of compliance across branches, digital channels, and third-party service partners as detailed on Page 2."
+    },
+    {
+      "page_id": "MFCA_2025_CIR_027_p2",
+      "circular_no": "MFCA/2025/CIR/027",
+      "chain_id": "chain_08_merchant_qr",
+      "page_num": 2,
+      "total_pages": 2,
+      "issue_date": "2025-05-20",
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2025_CIR_027_p2.png",
+      "markdown": "# Merchant QR Settlement Window and Interchange Cap (Continued — SYNTHETIC)\nCircular No.: MFCA/2025/CIR/027\nEffective Date: 2025-05-20\n\n## Merchant QR Interchange Slab Schedule\n| Slab | Transaction Ticket Size | Interchange Fee |\n| --- | --- | --- |\n| Slab A | Up to INR 2,000 | 0.00% |\n| Slab B | INR 2,001 to INR 10,000 | 0.25% |\n| Slab C | Above INR 10,000 | 0.35% |\n\n## 3. Reporting and Governance Annex\nQuarterly returns referencing the schedule above shall be signed by the Chief Compliance Officer and archived for five years for synthetic benchmark verification."
+    },
+    {
+      "page_id": "MFCA_2022_CIR_028_p1",
+      "circular_no": "MFCA/2022/CIR/028",
+      "chain_id": "chain_09_green_bond",
+      "page_num": 1,
+      "total_pages": 1,
+      "issue_date": "2022-01-12",
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2022_CIR_028_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2022/CIR/028\nEffective Date: 2022-01-12\nSubject: Green Bond Minimum Allocation and Disclosure Rules\nStatus: Master circular issued under MFCA Regulatory Framework.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Green Bond Minimum Verified Project Allocation: 70%.\nAdditionally, entities must maintain the Green Bond Impact Audit Frequency: 12 months.\n\n## Green Bond Sectoral Minimum Allocation Table\n| Band | Issuer Size | Minimum Green Share |\n| --- | --- | --- |\n| Band 1 | Mid-Market Issuers | 65% |\n| Band 2 | Large Corporate Issuers | 72% |\n| Band 3 | Sovereign-Backed Agencies | 80% |\n\nCompliance officers must log internal adherence within 30 calendar days."
+    },
+    {
+      "page_id": "MFCA_2023_CIR_029_p1",
+      "circular_no": "MFCA/2023/CIR/029",
+      "chain_id": "chain_09_green_bond",
+      "page_num": 1,
+      "total_pages": 2,
+      "issue_date": "2023-08-30",
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2023_CIR_029_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2023/CIR/029\nEffective Date: 2023-08-30\nSubject: Green Bond Minimum Allocation and Disclosure Rules\nSupersession / Modification: Issued in supersession of MFCA/2022/CIR/028 dated 2022-01-12.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Green Bond Minimum Verified Project Allocation: 80%.\nAdditionally, entities must maintain the Green Bond Impact Audit Frequency: 9 months.\n\n## 2. Transition and Supervisory Review\nThis directive updates prior supervisory benchmarks for green bond minimum allocation and disclosure rules. Regulated entities must reconcile internal policy manuals, board risk dashboards, and quarterly statutory attestation packs prior to the next supervisory inspection cycle.\nAuditors shall verify documentary evidence of compliance across branches, digital channels, and third-party service partners as detailed on Page 2."
+    },
+    {
+      "page_id": "MFCA_2023_CIR_029_p2",
+      "circular_no": "MFCA/2023/CIR/029",
+      "chain_id": "chain_09_green_bond",
+      "page_num": 2,
+      "total_pages": 2,
+      "issue_date": "2023-08-30",
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2023_CIR_029_p2.png",
+      "markdown": "# Green Bond Minimum Allocation and Disclosure Rules (Continued — SYNTHETIC)\nCircular No.: MFCA/2023/CIR/029\nEffective Date: 2023-08-30\n\n## Green Bond Sectoral Minimum Allocation Table\n| Band | Issuer Size | Minimum Green Share |\n| --- | --- | --- |\n| Band 1 | Mid-Market Issuers | 75% |\n| Band 2 | Large Corporate Issuers | 82% |\n| Band 3 | Sovereign-Backed Agencies | 88% |\n\n## 3. Reporting and Governance Annex\nQuarterly returns referencing the schedule above shall be signed by the Chief Compliance Officer and archived for five years for synthetic benchmark verification."
+    },
+    {
+      "page_id": "MFCA_2025_CIR_030_p1",
+      "circular_no": "MFCA/2025/CIR/030",
+      "chain_id": "chain_09_green_bond",
+      "page_num": 1,
+      "total_pages": 2,
+      "issue_date": "2025-04-05",
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2025_CIR_030_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2025/CIR/030\nEffective Date: 2025-04-05\nSubject: Green Bond Minimum Allocation and Disclosure Rules\nSupersession / Modification: Amends MFCA/2023/CIR/029 dated 2023-08-30 with updated thresholds below.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Green Bond Minimum Verified Project Allocation: 88%.\nAdditionally, entities must maintain the Green Bond Impact Audit Frequency: 6 months.\n\n## 2. Transition and Supervisory Review\nThis directive updates prior supervisory benchmarks for green bond minimum allocation and disclosure rules. Regulated entities must reconcile internal policy manuals, board risk dashboards, and quarterly statutory attestation packs prior to the next supervisory inspection cycle.\nAuditors shall verify documentary evidence of compliance across branches, digital channels, and third-party service partners as detailed on Page 2."
+    },
+    {
+      "page_id": "MFCA_2025_CIR_030_p2",
+      "circular_no": "MFCA/2025/CIR/030",
+      "chain_id": "chain_09_green_bond",
+      "page_num": 2,
+      "total_pages": 2,
+      "issue_date": "2025-04-05",
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2025_CIR_030_p2.png",
+      "markdown": "# Green Bond Minimum Allocation and Disclosure Rules (Continued — SYNTHETIC)\nCircular No.: MFCA/2025/CIR/030\nEffective Date: 2025-04-05\n\n## Green Bond Sectoral Minimum Allocation Table\n| Band | Issuer Size | Minimum Green Share |\n| --- | --- | --- |\n| Band 1 | Mid-Market Issuers | 82% |\n| Band 2 | Large Corporate Issuers | 90% |\n| Band 3 | Sovereign-Backed Agencies | 95% |\n\n## 3. Reporting and Governance Annex\nQuarterly returns referencing the schedule above shall be signed by the Chief Compliance Officer and archived for five years for synthetic benchmark verification."
+    },
+    {
+      "page_id": "MFCA_2021_CIR_031_p1",
+      "circular_no": "MFCA/2021/CIR/031",
+      "chain_id": "chain_10_remittance",
+      "page_num": 1,
+      "total_pages": 1,
+      "issue_date": "2021-05-20",
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2021_CIR_031_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2021/CIR/031\nEffective Date: 2021-05-20\nSubject: Cross-Border Personal Remittance Annual Ceiling\nStatus: Master circular issued under MFCA Regulatory Framework.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Cross-Border Personal Remittance Annual Ceiling: USD 120,000.\nAdditionally, entities must maintain the Cross-Border Remittance Per-Transfer Cap: USD 20,000.\n\n## Cross-Border Remittance Reporting Thresholds\n| Tier | Purpose Code Group | Single-Transfer Cap |\n| --- | --- | --- |\n| Tier 1 | Family Maintenance | USD 15,000 |\n| Tier 2 | Overseas Education Tuition | USD 40,000 |\n| Tier 3 | Medical Treatment Abroad | USD 60,000 |\n\nCompliance officers must log internal adherence within 30 calendar days."
+    },
+    {
+      "page_id": "MFCA_2023_CIR_032_p1",
+      "circular_no": "MFCA/2023/CIR/032",
+      "chain_id": "chain_10_remittance",
+      "page_num": 1,
+      "total_pages": 2,
+      "issue_date": "2023-03-11",
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2023_CIR_032_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2023/CIR/032\nEffective Date: 2023-03-11\nSubject: Cross-Border Personal Remittance Annual Ceiling\nSupersession / Modification: Issued in supersession of MFCA/2021/CIR/031 dated 2021-05-20.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Cross-Border Personal Remittance Annual Ceiling: USD 175,000.\nAdditionally, entities must maintain the Cross-Border Remittance Per-Transfer Cap: USD 30,000.\n\n## 2. Transition and Supervisory Review\nThis directive updates prior supervisory benchmarks for cross-border personal remittance annual ceiling. Regulated entities must reconcile internal policy manuals, board risk dashboards, and quarterly statutory attestation packs prior to the next supervisory inspection cycle.\nAuditors shall verify documentary evidence of compliance across branches, digital channels, and third-party service partners as detailed on Page 2."
+    },
+    {
+      "page_id": "MFCA_2023_CIR_032_p2",
+      "circular_no": "MFCA/2023/CIR/032",
+      "chain_id": "chain_10_remittance",
+      "page_num": 2,
+      "total_pages": 2,
+      "issue_date": "2023-03-11",
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2023_CIR_032_p2.png",
+      "markdown": "# Cross-Border Personal Remittance Annual Ceiling (Continued — SYNTHETIC)\nCircular No.: MFCA/2023/CIR/032\nEffective Date: 2023-03-11\n\n## Cross-Border Remittance Reporting Thresholds\n| Tier | Purpose Code Group | Single-Transfer Cap |\n| --- | --- | --- |\n| Tier 1 | Family Maintenance | USD 22,000 |\n| Tier 2 | Overseas Education Tuition | USD 55,000 |\n| Tier 3 | Medical Treatment Abroad | USD 85,000 |\n\n## 3. Reporting and Governance Annex\nQuarterly returns referencing the schedule above shall be signed by the Chief Compliance Officer and archived for five years for synthetic benchmark verification."
+    },
+    {
+      "page_id": "MFCA_2025_CIR_033_p1",
+      "circular_no": "MFCA/2025/CIR/033",
+      "chain_id": "chain_10_remittance",
+      "page_num": 1,
+      "total_pages": 2,
+      "issue_date": "2025-01-25",
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2025_CIR_033_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2025/CIR/033\nEffective Date: 2025-01-25\nSubject: Cross-Border Personal Remittance Annual Ceiling\nSupersession / Modification: Issued in supersession of MFCA/2023/CIR/032 dated 2023-03-11.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Cross-Border Personal Remittance Annual Ceiling: USD 225,000.\nAdditionally, entities must maintain the Cross-Border Remittance Per-Transfer Cap: USD 45,000.\n\n## 2. Transition and Supervisory Review\nThis directive updates prior supervisory benchmarks for cross-border personal remittance annual ceiling. Regulated entities must reconcile internal policy manuals, board risk dashboards, and quarterly statutory attestation packs prior to the next supervisory inspection cycle.\nAuditors shall verify documentary evidence of compliance across branches, digital channels, and third-party service partners as detailed on Page 2."
+    },
+    {
+      "page_id": "MFCA_2025_CIR_033_p2",
+      "circular_no": "MFCA/2025/CIR/033",
+      "chain_id": "chain_10_remittance",
+      "page_num": 2,
+      "total_pages": 2,
+      "issue_date": "2025-01-25",
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2025_CIR_033_p2.png",
+      "markdown": "# Cross-Border Personal Remittance Annual Ceiling (Continued — SYNTHETIC)\nCircular No.: MFCA/2025/CIR/033\nEffective Date: 2025-01-25\n\n## Cross-Border Remittance Reporting Thresholds\n| Tier | Purpose Code Group | Single-Transfer Cap |\n| --- | --- | --- |\n| Tier 1 | Family Maintenance | USD 30,000 |\n| Tier 2 | Overseas Education Tuition | USD 75,000 |\n| Tier 3 | Medical Treatment Abroad | USD 110,000 |\n\n## 3. Reporting and Governance Annex\nQuarterly returns referencing the schedule above shall be signed by the Chief Compliance Officer and archived for five years for synthetic benchmark verification."
+    },
+    {
+      "page_id": "MFCA_2021_CIR_034_p1",
+      "circular_no": "MFCA/2021/CIR/034",
+      "chain_id": "chain_11_colending",
+      "page_num": 1,
+      "total_pages": 1,
+      "issue_date": "2021-07-19",
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2021_CIR_034_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2021/CIR/034\nEffective Date: 2021-07-19\nSubject: Co-Lending Partner Minimum Retention and Audit Norms\nStatus: Master circular issued under MFCA Regulatory Framework.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Co-Lending Originator Minimum Risk Retention Ratio: 15%.\nAdditionally, entities must maintain the Co-Lending Escrow Reconciliation Window: 5 days.\n\n## Co-Lending Partner Retention Schedule\n| Slab | Loan Asset Class | Minimum Retention |\n| --- | --- | --- |\n| Slab A | Secured Equipment Loans | 12% |\n| Slab B | Working Capital Lines | 18% |\n| Slab C | Unsecured Merchant Credit | 25% |\n\nCompliance officers must log internal adherence within 30 calendar days."
+    },
+    {
+      "page_id": "MFCA_2022_CIR_035_p1",
+      "circular_no": "MFCA/2022/CIR/035",
+      "chain_id": "chain_11_colending",
+      "page_num": 1,
+      "total_pages": 2,
+      "issue_date": "2022-08-25",
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2022_CIR_035_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2022/CIR/035\nEffective Date: 2022-08-25\nSubject: Co-Lending Partner Minimum Retention and Audit Norms\nSupersession / Modification: Issued in supersession of MFCA/2021/CIR/034 dated 2021-07-19.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Co-Lending Originator Minimum Risk Retention Ratio: 20%.\nAdditionally, entities must maintain the Co-Lending Escrow Reconciliation Window: 3 days.\n\n## 2. Transition and Supervisory Review\nThis directive updates prior supervisory benchmarks for co-lending partner minimum retention and audit norms. Regulated entities must reconcile internal policy manuals, board risk dashboards, and quarterly statutory attestation packs prior to the next supervisory inspection cycle.\nAuditors shall verify documentary evidence of compliance across branches, digital channels, and third-party service partners as detailed on Page 2."
+    },
+    {
+      "page_id": "MFCA_2022_CIR_035_p2",
+      "circular_no": "MFCA/2022/CIR/035",
+      "chain_id": "chain_11_colending",
+      "page_num": 2,
+      "total_pages": 2,
+      "issue_date": "2022-08-25",
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2022_CIR_035_p2.png",
+      "markdown": "# Co-Lending Partner Minimum Retention and Audit Norms (Continued — SYNTHETIC)\nCircular No.: MFCA/2022/CIR/035\nEffective Date: 2022-08-25\n\n## Co-Lending Partner Retention Schedule\n| Slab | Loan Asset Class | Minimum Retention |\n| --- | --- | --- |\n| Slab A | Secured Equipment Loans | 15% |\n| Slab B | Working Capital Lines | 22% |\n| Slab C | Unsecured Merchant Credit | 30% |\n\n## 3. Reporting and Governance Annex\nQuarterly returns referencing the schedule above shall be signed by the Chief Compliance Officer and archived for five years for synthetic benchmark verification."
+    },
+    {
+      "page_id": "MFCA_2024_CIR_036_p1",
+      "circular_no": "MFCA/2024/CIR/036",
+      "chain_id": "chain_11_colending",
+      "page_num": 1,
+      "total_pages": 2,
+      "issue_date": "2024-06-15",
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2024_CIR_036_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2024/CIR/036\nEffective Date: 2024-06-15\nSubject: Co-Lending Partner Minimum Retention and Audit Norms\nSupersession / Modification: Issued in supersession of MFCA/2022/CIR/035 dated 2022-08-25.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Co-Lending Originator Minimum Risk Retention Ratio: 25%.\nAdditionally, entities must maintain the Co-Lending Escrow Reconciliation Window: 2 days.\n\n## 2. Transition and Supervisory Review\nThis directive updates prior supervisory benchmarks for co-lending partner minimum retention and audit norms. Regulated entities must reconcile internal policy manuals, board risk dashboards, and quarterly statutory attestation packs prior to the next supervisory inspection cycle.\nAuditors shall verify documentary evidence of compliance across branches, digital channels, and third-party service partners as detailed on Page 2."
+    },
+    {
+      "page_id": "MFCA_2024_CIR_036_p2",
+      "circular_no": "MFCA/2024/CIR/036",
+      "chain_id": "chain_11_colending",
+      "page_num": 2,
+      "total_pages": 2,
+      "issue_date": "2024-06-15",
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2024_CIR_036_p2.png",
+      "markdown": "# Co-Lending Partner Minimum Retention and Audit Norms (Continued — SYNTHETIC)\nCircular No.: MFCA/2024/CIR/036\nEffective Date: 2024-06-15\n\n## Co-Lending Partner Retention Schedule\n| Slab | Loan Asset Class | Minimum Retention |\n| --- | --- | --- |\n| Slab A | Secured Equipment Loans | 18% |\n| Slab B | Working Capital Lines | 28% |\n| Slab C | Unsecured Merchant Credit | 35% |\n\n## 3. Reporting and Governance Annex\nQuarterly returns referencing the schedule above shall be signed by the Chief Compliance Officer and archived for five years for synthetic benchmark verification."
+    },
+    {
+      "page_id": "MFCA_2025_CIR_037_p1",
+      "circular_no": "MFCA/2025/CIR/037",
+      "chain_id": "chain_11_colending",
+      "page_num": 1,
+      "total_pages": 2,
+      "issue_date": "2025-08-01",
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2025_CIR_037_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2025/CIR/037\nEffective Date: 2025-08-01\nSubject: Co-Lending Partner Minimum Retention and Audit Norms\nSupersession / Modification: Issued in supersession of MFCA/2024/CIR/036 dated 2024-06-15.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Co-Lending Originator Minimum Risk Retention Ratio: 30%.\nAdditionally, entities must maintain the Co-Lending Escrow Reconciliation Window: 1 days.\n\n## 2. Transition and Supervisory Review\nThis directive updates prior supervisory benchmarks for co-lending partner minimum retention and audit norms. Regulated entities must reconcile internal policy manuals, board risk dashboards, and quarterly statutory attestation packs prior to the next supervisory inspection cycle.\nAuditors shall verify documentary evidence of compliance across branches, digital channels, and third-party service partners as detailed on Page 2."
+    },
+    {
+      "page_id": "MFCA_2025_CIR_037_p2",
+      "circular_no": "MFCA/2025/CIR/037",
+      "chain_id": "chain_11_colending",
+      "page_num": 2,
+      "total_pages": 2,
+      "issue_date": "2025-08-01",
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2025_CIR_037_p2.png",
+      "markdown": "# Co-Lending Partner Minimum Retention and Audit Norms (Continued — SYNTHETIC)\nCircular No.: MFCA/2025/CIR/037\nEffective Date: 2025-08-01\n\n## Co-Lending Partner Retention Schedule\n| Slab | Loan Asset Class | Minimum Retention |\n| --- | --- | --- |\n| Slab A | Secured Equipment Loans | 22% |\n| Slab B | Working Capital Lines | 32% |\n| Slab C | Unsecured Merchant Credit | 40% |\n\n## 3. Reporting and Governance Annex\nQuarterly returns referencing the schedule above shall be signed by the Chief Compliance Officer and archived for five years for synthetic benchmark verification."
+    },
+    {
+      "page_id": "MFCA_2022_CIR_038_p1",
+      "circular_no": "MFCA/2022/CIR/038",
+      "chain_id": "chain_12_cyber_incident",
+      "page_num": 1,
+      "total_pages": 1,
+      "issue_date": "2022-02-14",
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2022_CIR_038_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2022/CIR/038\nEffective Date: 2022-02-14\nSubject: Cyber Incident Reporting Window and Board Escalation\nStatus: Master circular issued under MFCA Regulatory Framework.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Mandatory Cyber Incident Reporting Window: 12 hours.\nAdditionally, entities must maintain the Cyber Incident Forensic Root-Cause Filing Deadline: 14 days.\n\n## Cyber Incident Board Notification Schedule\n| Tier | Incident Impact Level | Board Notification Window |\n| --- | --- | --- |\n| Tier 1 | Minor Service Degradation | 48 hours |\n| Tier 2 | Core Payment Outage | 24 hours |\n| Tier 3 | Confirmed Data Exfiltration | 6 hours |\n\nCompliance officers must log internal adherence within 30 calendar days."
+    },
+    {
+      "page_id": "MFCA_2023_CIR_039_p1",
+      "circular_no": "MFCA/2023/CIR/039",
+      "chain_id": "chain_12_cyber_incident",
+      "page_num": 1,
+      "total_pages": 2,
+      "issue_date": "2023-10-01",
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2023_CIR_039_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2023/CIR/039\nEffective Date: 2023-10-01\nSubject: Cyber Incident Reporting Window and Board Escalation\nSupersession / Modification: Issued in supersession of MFCA/2022/CIR/038 dated 2022-02-14.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Mandatory Cyber Incident Reporting Window: 6 hours.\nAdditionally, entities must maintain the Cyber Incident Forensic Root-Cause Filing Deadline: 10 days.\n\n## 2. Transition and Supervisory Review\nThis directive updates prior supervisory benchmarks for cyber incident reporting window and board escalation. Regulated entities must reconcile internal policy manuals, board risk dashboards, and quarterly statutory attestation packs prior to the next supervisory inspection cycle.\nAuditors shall verify documentary evidence of compliance across branches, digital channels, and third-party service partners as detailed on Page 2."
+    },
+    {
+      "page_id": "MFCA_2023_CIR_039_p2",
+      "circular_no": "MFCA/2023/CIR/039",
+      "chain_id": "chain_12_cyber_incident",
+      "page_num": 2,
+      "total_pages": 2,
+      "issue_date": "2023-10-01",
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2023_CIR_039_p2.png",
+      "markdown": "# Cyber Incident Reporting Window and Board Escalation (Continued — SYNTHETIC)\nCircular No.: MFCA/2023/CIR/039\nEffective Date: 2023-10-01\n\n## Cyber Incident Board Notification Schedule\n| Tier | Incident Impact Level | Board Notification Window |\n| --- | --- | --- |\n| Tier 1 | Minor Service Degradation | 24 hours |\n| Tier 2 | Core Payment Outage | 12 hours |\n| Tier 3 | Confirmed Data Exfiltration | 4 hours |\n\n## 3. Reporting and Governance Annex\nQuarterly returns referencing the schedule above shall be signed by the Chief Compliance Officer and archived for five years for synthetic benchmark verification."
+    },
+    {
+      "page_id": "MFCA_2025_CIR_040_p1",
+      "circular_no": "MFCA/2025/CIR/040",
+      "chain_id": "chain_12_cyber_incident",
+      "page_num": 1,
+      "total_pages": 2,
+      "issue_date": "2025-03-01",
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2025_CIR_040_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2025/CIR/040\nEffective Date: 2025-03-01\nSubject: Cyber Incident Reporting Window and Board Escalation\nSupersession / Modification: Issued in supersession of MFCA/2023/CIR/039 dated 2023-10-01.\n\n## 1. Core Regulatory Mandate\nAll regulated entities shall comply with the Mandatory Cyber Incident Reporting Window: 3 hours.\nAdditionally, entities must maintain the Cyber Incident Forensic Root-Cause Filing Deadline: 5 days.\n\n## 2. Transition and Supervisory Review\nThis directive updates prior supervisory benchmarks for cyber incident reporting window and board escalation. Regulated entities must reconcile internal policy manuals, board risk dashboards, and quarterly statutory attestation packs prior to the next supervisory inspection cycle.\nAuditors shall verify documentary evidence of compliance across branches, digital channels, and third-party service partners as detailed on Page 2."
+    },
+    {
+      "page_id": "MFCA_2025_CIR_040_p2",
+      "circular_no": "MFCA/2025/CIR/040",
+      "chain_id": "chain_12_cyber_incident",
+      "page_num": 2,
+      "total_pages": 2,
+      "issue_date": "2025-03-01",
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2025_CIR_040_p2.png",
+      "markdown": "# Cyber Incident Reporting Window and Board Escalation (Continued — SYNTHETIC)\nCircular No.: MFCA/2025/CIR/040\nEffective Date: 2025-03-01\n\n## Cyber Incident Board Notification Schedule\n| Tier | Incident Impact Level | Board Notification Window |\n| --- | --- | --- |\n| Tier 1 | Minor Service Degradation | 12 hours |\n| Tier 2 | Core Payment Outage | 6 hours |\n| Tier 3 | Confirmed Data Exfiltration | 2 hours |\n\n## 3. Reporting and Governance Annex\nQuarterly returns referencing the schedule above shall be signed by the Chief Compliance Officer and archived for five years for synthetic benchmark verification."
+    }
+  ]
+}

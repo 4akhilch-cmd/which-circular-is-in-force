@@ -1,0 +1,568 @@
+{
+ "Patram 1.5": {
+  "Plain search": {
+   "correct_pct": 23.0,
+   "outdated_pct": 38.8,
+   "correct_range": [
+    15.8,
+    32.2
+   ],
+   "outdated_range": [
+    29.2,
+    49.5
+   ],
+   "right_page_pct": 29.0,
+   "by_type": {
+    "current": [
+     7,
+     30
+    ],
+    "as_of_date": [
+     4,
+     20
+    ],
+    "what_changed": [
+     4,
+     20
+    ],
+    "hindi": [
+     0,
+     15
+    ],
+    "not_found": [
+     8,
+     15
+    ]
+   }
+  },
+  "Newest match, within 50% of the best score": {
+   "correct_pct": 33.0,
+   "outdated_pct": 1.2,
+   "correct_range": [
+    24.6,
+    42.7
+   ],
+   "outdated_range": [
+    0.2,
+    6.4
+   ],
+   "right_page_pct": 53.0,
+   "by_type": {
+    "current": [
+     10,
+     30
+    ],
+    "as_of_date": [
+     10,
+     20
+    ],
+    "what_changed": [
+     0,
+     20
+    ],
+    "hindi": [
+     1,
+     15
+    ],
+    "not_found": [
+     12,
+     15
+    ]
+   }
+  },
+  "Newest match, within 40% of the best score": {
+   "correct_pct": 35.0,
+   "outdated_pct": 2.4,
+   "correct_range": [
+    26.4,
+    44.7
+   ],
+   "outdated_range": [
+    0.6,
+    8.2
+   ],
+   "right_page_pct": 56.0,
+   "by_type": {
+    "current": [
+     11,
+     30
+    ],
+    "as_of_date": [
+     11,
+     20
+    ],
+    "what_changed": [
+     0,
+     20
+    ],
+    "hindi": [
+     1,
+     15
+    ],
+    "not_found": [
+     12,
+     15
+    ]
+   }
+  },
+  "Newest match, within 30% of the best score": {
+   "correct_pct": 35.0,
+   "outdated_pct": 3.5,
+   "correct_range": [
+    26.4,
+    44.7
+   ],
+   "outdated_range": [
+    1.2,
+    9.9
+   ],
+   "right_page_pct": 54.0,
+   "by_type": {
+    "current": [
+     11,
+     30
+    ],
+    "as_of_date": [
+     12,
+     20
+    ],
+    "what_changed": [
+     0,
+     20
+    ],
+    "hindi": [
+     1,
+     15
+    ],
+    "not_found": [
+     11,
+     15
+    ]
+   }
+  },
+  "Newest match, within 20% of the best score": {
+   "correct_pct": 30.0,
+   "outdated_pct": 12.9,
+   "correct_range": [
+    21.9,
+    39.6
+   ],
+   "outdated_range": [
+    7.4,
+    21.7
+   ],
+   "right_page_pct": 47.0,
+   "by_type": {
+    "current": [
+     10,
+     30
+    ],
+    "as_of_date": [
+     10,
+     20
+    ],
+    "what_changed": [
+     0,
+     20
+    ],
+    "hindi": [
+     0,
+     15
+    ],
+    "not_found": [
+     10,
+     15
+    ]
+   }
+  },
+  "Newest match, within 10% of the best score": {
+   "correct_pct": 28.0,
+   "outdated_pct": 22.4,
+   "correct_range": [
+    20.1,
+    37.5
+   ],
+   "outdated_range": [
+    14.8,
+    32.3
+   ],
+   "right_page_pct": 40.0,
+   "by_type": {
+    "current": [
+     9,
+     30
+    ],
+    "as_of_date": [
+     9,
+     20
+    ],
+    "what_changed": [
+     0,
+     20
+    ],
+    "hindi": [
+     0,
+     15
+    ],
+    "not_found": [
+     10,
+     15
+    ]
+   }
+  },
+  "In-force filter (ours)": {
+   "correct_pct": 39.0,
+   "outdated_pct": 4.7,
+   "correct_range": [
+    30.0,
+    48.8
+   ],
+   "outdated_range": [
+    1.8,
+    11.5
+   ],
+   "right_page_pct": 52.0,
+   "by_type": {
+    "current": [
+     9,
+     30
+    ],
+    "as_of_date": [
+     13,
+     20
+    ],
+    "what_changed": [
+     6,
+     20
+    ],
+    "hindi": [
+     1,
+     15
+    ],
+    "not_found": [
+     10,
+     15
+    ]
+   }
+  }
+ },
+ "Tesseract": {
+  "Plain search": {
+   "correct_pct": 23.0,
+   "outdated_pct": 32.9,
+   "correct_range": [
+    15.8,
+    32.2
+   ],
+   "outdated_range": [
+    23.9,
+    43.5
+   ],
+   "right_page_pct": 33.0,
+   "by_type": {
+    "current": [
+     10,
+     30
+    ],
+    "as_of_date": [
+     3,
+     20
+    ],
+    "what_changed": [
+     1,
+     20
+    ],
+    "hindi": [
+     1,
+     15
+    ],
+    "not_found": [
+     8,
+     15
+    ]
+   }
+  },
+  "Newest match, within 50% of the best score": {
+   "correct_pct": 35.0,
+   "outdated_pct": 15.3,
+   "correct_range": [
+    26.4,
+    44.7
+   ],
+   "outdated_range": [
+    9.2,
+    24.4
+   ],
+   "right_page_pct": 48.0,
+   "by_type": {
+    "current": [
+     11,
+     30
+    ],
+    "as_of_date": [
+     10,
+     20
+    ],
+    "what_changed": [
+     0,
+     20
+    ],
+    "hindi": [
+     3,
+     15
+    ],
+    "not_found": [
+     11,
+     15
+    ]
+   }
+  },
+  "Newest match, within 40% of the best score": {
+   "correct_pct": 34.0,
+   "outdated_pct": 16.5,
+   "correct_range": [
+    25.5,
+    43.7
+   ],
+   "outdated_range": [
+    10.1,
+    25.8
+   ],
+   "right_page_pct": 47.0,
+   "by_type": {
+    "current": [
+     11,
+     30
+    ],
+    "as_of_date": [
+     9,
+     20
+    ],
+    "what_changed": [
+     0,
+     20
+    ],
+    "hindi": [
+     3,
+     15
+    ],
+    "not_found": [
+     11,
+     15
+    ]
+   }
+  },
+  "Newest match, within 30% of the best score": {
+   "correct_pct": 33.0,
+   "outdated_pct": 20.0,
+   "correct_range": [
+    24.6,
+    42.7
+   ],
+   "outdated_range": [
+    12.9,
+    29.7
+   ],
+   "right_page_pct": 46.0,
+   "by_type": {
+    "current": [
+     11,
+     30
+    ],
+    "as_of_date": [
+     9,
+     20
+    ],
+    "what_changed": [
+     0,
+     20
+    ],
+    "hindi": [
+     2,
+     15
+    ],
+    "not_found": [
+     11,
+     15
+    ]
+   }
+  },
+  "Newest match, within 20% of the best score": {
+   "correct_pct": 31.0,
+   "outdated_pct": 21.2,
+   "correct_range": [
+    22.8,
+    40.6
+   ],
+   "outdated_range": [
+    13.8,
+    31.0
+   ],
+   "right_page_pct": 45.0,
+   "by_type": {
+    "current": [
+     11,
+     30
+    ],
+    "as_of_date": [
+     8,
+     20
+    ],
+    "what_changed": [
+     0,
+     20
+    ],
+    "hindi": [
+     2,
+     15
+    ],
+    "not_found": [
+     10,
+     15
+    ]
+   }
+  },
+  "Newest match, within 10% of the best score": {
+   "correct_pct": 27.0,
+   "outdated_pct": 23.5,
+   "correct_range": [
+    19.3,
+    36.4
+   ],
+   "outdated_range": [
+    15.8,
+    33.6
+   ],
+   "right_page_pct": 40.0,
+   "by_type": {
+    "current": [
+     10,
+     30
+    ],
+    "as_of_date": [
+     8,
+     20
+    ],
+    "what_changed": [
+     0,
+     20
+    ],
+    "hindi": [
+     1,
+     15
+    ],
+    "not_found": [
+     8,
+     15
+    ]
+   }
+  },
+  "In-force filter (ours)": {
+   "correct_pct": 35.0,
+   "outdated_pct": 15.3,
+   "correct_range": [
+    26.4,
+    44.7
+   ],
+   "outdated_range": [
+    9.2,
+    24.4
+   ],
+   "right_page_pct": 46.0,
+   "by_type": {
+    "current": [
+     12,
+     30
+    ],
+    "as_of_date": [
+     10,
+     20
+    ],
+    "what_changed": [
+     1,
+     20
+    ],
+    "hindi": [
+     2,
+     15
+    ],
+    "not_found": [
+     10,
+     15
+    ]
+   }
+  }
+ },
+ "Patram 1.5, Patram writes the answer": {
+  "Plain search": {
+   "correct_pct": 43.0,
+   "correct_range": [
+    33.7,
+    52.8
+   ],
+   "outdated_pct": 37.6,
+   "outdated_range": [
+    28.1,
+    48.3
+   ],
+   "right_page_pct": 43.0,
+   "by_type": {
+    "current": [
+     18,
+     30
+    ],
+    "as_of_date": [
+     5,
+     20
+    ],
+    "what_changed": [
+     4,
+     20
+    ],
+    "hindi": [
+     1,
+     15
+    ],
+    "not_found": [
+     15,
+     15
+    ]
+   }
+  },
+  "In-force filter (ours)": {
+   "correct_pct": 66.0,
+   "correct_range": [
+    56.3,
+    74.5
+   ],
+   "outdated_pct": 2.4,
+   "outdated_range": [
+    0.6,
+    8.2
+   ],
+   "right_page_pct": 66.0,
+   "by_type": {
+    "current": [
+     24,
+     30
+    ],
+    "as_of_date": [
+     13,
+     20
+    ],
+    "what_changed": [
+     6,
+     20
+    ],
+    "hindi": [
+     8,
+     15
+    ],
+    "not_found": [
+     15,
+     15
+    ]
+   }
+  }
+ }
+}

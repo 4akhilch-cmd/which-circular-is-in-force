@@ -1,0 +1,883 @@
+{
+  "meta": {
+    "synthetic": true,
+    "seed": 2812,
+    "num_circulars": 30,
+    "num_pages": 45,
+    "num_questions": 100
+  },
+  "circulars": [
+    {
+      "circular_no": "MFCA/2019/DIR/104",
+      "chain_id": "T01",
+      "issue_date": "2019-05-15",
+      "subject": "Gold Loan Valuation and LTV Norms",
+      "relation": "initial",
+      "target_circular": null,
+      "degradation_tier": "hard",
+      "page_ids": [
+        "MFCA_2019_DIR_104_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2021/DIR/218",
+      "chain_id": "T01",
+      "issue_date": "2021-08-10",
+      "subject": "Gold Loan Valuation and LTV Norms",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2019/DIR/104",
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2021_DIR_218_p1",
+        "MFCA_2021_DIR_218_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2025/DIR/311",
+      "chain_id": "T01",
+      "issue_date": "2025-02-01",
+      "subject": "Gold Loan Valuation and LTV Norms",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2021/DIR/218",
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2025_DIR_311_p1",
+        "MFCA_2025_DIR_311_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2019/DIR/119",
+      "chain_id": "T02",
+      "issue_date": "2019-09-02",
+      "subject": "Education Loan Margin and Moratorium Norms",
+      "relation": "initial",
+      "target_circular": null,
+      "degradation_tier": "clean",
+      "page_ids": [
+        "MFCA_2019_DIR_119_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2022/DIR/224",
+      "chain_id": "T02",
+      "issue_date": "2022-04-18",
+      "subject": "Education Loan Margin and Moratorium Norms",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2019/DIR/119",
+      "degradation_tier": "hard",
+      "page_ids": [
+        "MFCA_2022_DIR_224_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2025/DIR/329",
+      "chain_id": "T02",
+      "issue_date": "2025-07-01",
+      "subject": "Education Loan Margin and Moratorium Norms",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2022/DIR/224",
+      "degradation_tier": "clean",
+      "page_ids": [
+        "MFCA_2025_DIR_329_p1",
+        "MFCA_2025_DIR_329_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2019/DIR/132",
+      "chain_id": "T03",
+      "issue_date": "2019-11-01",
+      "subject": "Priority Sector Agriculture Lending Sub-Targets",
+      "relation": "initial",
+      "target_circular": null,
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2019_DIR_132_p1",
+        "MFCA_2019_DIR_132_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2022/DIR/241",
+      "chain_id": "T03",
+      "issue_date": "2022-07-01",
+      "subject": "Priority Sector Agriculture Lending Sub-Targets",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2019/DIR/132",
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2022_DIR_241_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2025/DIR/345",
+      "chain_id": "T03",
+      "issue_date": "2025-10-01",
+      "subject": "Priority Sector Agriculture Lending Sub-Targets",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2022/DIR/241",
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2025_DIR_345_p1",
+        "MFCA_2025_DIR_345_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2020/DIR/147",
+      "chain_id": "T04",
+      "issue_date": "2020-01-15",
+      "subject": "Fixed Deposit Premature Withdrawal and Bulk Norms",
+      "relation": "initial",
+      "target_circular": null,
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2020_DIR_147_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2023/DIR/253",
+      "chain_id": "T04",
+      "issue_date": "2023-03-01",
+      "subject": "Fixed Deposit Premature Withdrawal and Bulk Norms",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2020/DIR/147",
+      "degradation_tier": "hard",
+      "page_ids": [
+        "MFCA_2023_DIR_253_p1",
+        "MFCA_2023_DIR_253_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2026/DIR/362",
+      "chain_id": "T04",
+      "issue_date": "2026-01-20",
+      "subject": "Fixed Deposit Premature Withdrawal and Bulk Norms",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2023/DIR/253",
+      "degradation_tier": "hard",
+      "page_ids": [
+        "MFCA_2026_DIR_362_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2019/DIR/158",
+      "chain_id": "T05",
+      "issue_date": "2019-07-22",
+      "subject": "Housing Finance Exposure and Teaser Rate Norms",
+      "relation": "initial",
+      "target_circular": null,
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2019_DIR_158_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2022/DIR/266",
+      "chain_id": "T05",
+      "issue_date": "2022-09-12",
+      "subject": "Housing Finance Exposure and Teaser Rate Norms",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2019/DIR/158",
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2022_DIR_266_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2025/DIR/374",
+      "chain_id": "T05",
+      "issue_date": "2025-05-15",
+      "subject": "Housing Finance Exposure and Teaser Rate Norms",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2022/DIR/266",
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2025_DIR_374_p1",
+        "MFCA_2025_DIR_374_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2020/DIR/163",
+      "chain_id": "T06",
+      "issue_date": "2020-04-01",
+      "subject": "Credit Card Billing, Grace Period and Closure Rules",
+      "relation": "initial",
+      "target_circular": null,
+      "degradation_tier": "hard",
+      "page_ids": [
+        "MFCA_2020_DIR_163_p1",
+        "MFCA_2020_DIR_163_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2022/DIR/279",
+      "chain_id": "T06",
+      "issue_date": "2022-11-01",
+      "subject": "Credit Card Billing, Grace Period and Closure Rules",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2020/DIR/163",
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2022_DIR_279_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2025/DIR/388",
+      "chain_id": "T06",
+      "issue_date": "2025-09-01",
+      "subject": "Credit Card Billing, Grace Period and Closure Rules",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2022/DIR/279",
+      "degradation_tier": "hard",
+      "page_ids": [
+        "MFCA_2025_DIR_388_p1",
+        "MFCA_2025_DIR_388_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2019/DIR/175",
+      "chain_id": "T07",
+      "issue_date": "2019-12-10",
+      "subject": "Safe Deposit Locker Rent, Security Deposit and Liability",
+      "relation": "initial",
+      "target_circular": null,
+      "degradation_tier": "hard",
+      "page_ids": [
+        "MFCA_2019_DIR_175_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2022/DIR/284",
+      "chain_id": "T07",
+      "issue_date": "2022-01-15",
+      "subject": "Safe Deposit Locker Rent, Security Deposit and Liability",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2019/DIR/175",
+      "degradation_tier": "hard",
+      "page_ids": [
+        "MFCA_2022_DIR_284_p1",
+        "MFCA_2022_DIR_284_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2026/DIR/395",
+      "chain_id": "T07",
+      "issue_date": "2026-03-01",
+      "subject": "Safe Deposit Locker Rent, Security Deposit and Liability",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2022/DIR/284",
+      "degradation_tier": "clean",
+      "page_ids": [
+        "MFCA_2026_DIR_395_p1",
+        "MFCA_2026_DIR_395_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2020/DIR/181",
+      "chain_id": "T08",
+      "issue_date": "2020-06-15",
+      "subject": "Periodic KYC Re-verification and Video-KYC Norms",
+      "relation": "initial",
+      "target_circular": null,
+      "degradation_tier": "clean",
+      "page_ids": [
+        "MFCA_2020_DIR_181_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2023/DIR/292",
+      "chain_id": "T08",
+      "issue_date": "2023-05-01",
+      "subject": "Periodic KYC Re-verification and Video-KYC Norms",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2020/DIR/181",
+      "degradation_tier": "hard",
+      "page_ids": [
+        "MFCA_2023_DIR_292_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2025/DIR/402",
+      "chain_id": "T08",
+      "issue_date": "2025-11-15",
+      "subject": "Periodic KYC Re-verification and Video-KYC Norms",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2023/DIR/292",
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2025_DIR_402_p1",
+        "MFCA_2025_DIR_402_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2020/DIR/194",
+      "chain_id": "T09",
+      "issue_date": "2020-08-01",
+      "subject": "Cheque Truncation and Clearing Settlement Timelines",
+      "relation": "initial",
+      "target_circular": null,
+      "degradation_tier": "hard",
+      "page_ids": [
+        "MFCA_2020_DIR_194_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2023/DIR/305",
+      "chain_id": "T09",
+      "issue_date": "2023-06-15",
+      "subject": "Cheque Truncation and Clearing Settlement Timelines",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2020/DIR/194",
+      "degradation_tier": "clean",
+      "page_ids": [
+        "MFCA_2023_DIR_305_p1",
+        "MFCA_2023_DIR_305_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2026/DIR/415",
+      "chain_id": "T09",
+      "issue_date": "2026-02-10",
+      "subject": "Cheque Truncation and Clearing Settlement Timelines",
+      "relation": "amends",
+      "target_circular": "MFCA/2023/DIR/305",
+      "degradation_tier": "hard",
+      "page_ids": [
+        "MFCA_2026_DIR_415_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2019/DIR/199",
+      "chain_id": "T10",
+      "issue_date": "2019-10-01",
+      "subject": "NBFC Net Owned Fund and Leverage Ratio Norms",
+      "relation": "initial",
+      "target_circular": null,
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2019_DIR_199_p1"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2022/DIR/309",
+      "chain_id": "T10",
+      "issue_date": "2022-10-01",
+      "subject": "NBFC Net Owned Fund and Leverage Ratio Norms",
+      "relation": "supersedes",
+      "target_circular": "MFCA/2019/DIR/199",
+      "degradation_tier": "medium",
+      "page_ids": [
+        "MFCA_2022_DIR_309_p1",
+        "MFCA_2022_DIR_309_p2"
+      ]
+    },
+    {
+      "circular_no": "MFCA/2026/DIR/428",
+      "chain_id": "T10",
+      "issue_date": "2026-04-01",
+      "subject": "NBFC Net Owned Fund and Leverage Ratio Norms",
+      "relation": "amends",
+      "target_circular": "MFCA/2022/DIR/309",
+      "degradation_tier": "hard",
+      "page_ids": [
+        "MFCA_2026_DIR_428_p1",
+        "MFCA_2026_DIR_428_p2"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "page_id": "MFCA_2019_DIR_104_p1",
+      "circular_no": "MFCA/2019/DIR/104",
+      "chain_id": "T01",
+      "issue_date": "2019-05-15",
+      "page_num": 1,
+      "total_pages": 1,
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2019_DIR_104_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2019/DIR/104\nEffective Date: 2019-05-15\nSubject: Gold Loan Valuation and LTV Norms\n\n## 1. Loan-to-Value Ceiling\nLenders advancing credit against household gold ornaments shall ensure that\nthe sanctioned facility never exceeds 75% of the assessed metal value. The\nreference price shall be the 30-day average closing bullion rate published by\nthe domestic bullion association, reviewed at the close of every quarter.\n\n## 2. Repayment and Collateral Standards\nMaximum bullet repayment loan: INR 1 lakh\nMinimum gold purity accepted: 18 karat\n\nWhere a borrower defaults beyond 90 days, the lender must serve a registered\nauction notice giving at least 14 days prior to listing the pledged items.\nBranch managers shall submit quarterly gold portfolio returns within 15 days\nof quarter-end to the regional supervisory desk."
+    },
+    {
+      "page_id": "MFCA_2021_DIR_218_p1",
+      "circular_no": "MFCA/2021/DIR/218",
+      "chain_id": "T01",
+      "issue_date": "2021-08-10",
+      "page_num": 1,
+      "total_pages": 2,
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2021_DIR_218_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2021/DIR/218\nEffective Date: 2021-08-10\nSubject: Gold Loan Valuation and LTV Norms\nSupersession: Issued in supersession of MFCA/2019/DIR/104 dated 2019-05-15.\n\n## 1. Revised Margin and Bullet Limits\nTo ease household liquidity pressures, MFCA revises the prudential ceilings\nfor retail gold-backed loans across all scheduled commercial banks.\n\n| Parameter | Limit |\n| --- | --- |\n| Maximum LTV ratio | 80% |\n| Bullet repayment cap | INR 2 lakh |\n| Minimum gold purity | 18 karat |\n\nValuation certificates must be signed by an empanelled assayer and retained\nin the branch vault dossier for 5 years from loan closure."
+    },
+    {
+      "page_id": "MFCA_2021_DIR_218_p2",
+      "circular_no": "MFCA/2021/DIR/218",
+      "chain_id": "T01",
+      "issue_date": "2021-08-10",
+      "page_num": 2,
+      "total_pages": 2,
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2021_DIR_218_p2.png",
+      "markdown": "# Gold Loan Valuation and LTV Norms\nCircular No.: MFCA/2021/DIR/218\nEffective Date: 2021-08-10\n\n## 2. Auction Safeguards and Reporting\n1. Before conducting a public auction of pledged ornaments, the branch must\nissue a written notice of at least 21 days to the borrower's last recorded\naddress and publish the schedule in two local newspapers.\n2. Surplus auction proceeds shall be credited to the borrower's account\nwithin 10 working days of settlement.\n3. Internal audit teams must verify at least 10% of active gold packets\nduring every half-yearly branch inspection cycle."
+    },
+    {
+      "page_id": "MFCA_2025_DIR_311_p1",
+      "circular_no": "MFCA/2025/DIR/311",
+      "chain_id": "T01",
+      "issue_date": "2025-02-01",
+      "page_num": 1,
+      "total_pages": 2,
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2025_DIR_311_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2025/DIR/311\nEffective Date: 2025-02-01\nSubject: Gold Loan Valuation and LTV Norms\nSupersession: Issued in supersession of MFCA/2021/DIR/218 dated 2021-08-10.\n\n## 1. Tightened LTV Framework\nFollowing elevated bullion price volatility, lenders shall maintain a strict\nloan-to-value ceiling of 72% throughout the tenure of every retail gold loan.\nDaily mark-to-market monitoring is mandatory for exposures above INR 5 lakh,\nwith board risk committees reviewing aggregate concentration every 6 months.\n\n## 2. Eligibility and Bullet Cap\nMinimum gold purity accepted: 18 karat\nUnder the revised scheme, no bullet-repayment gold loan shall exceed\nINR 3 lakh per borrower across all branches of the lender."
+    },
+    {
+      "page_id": "MFCA_2025_DIR_311_p2",
+      "circular_no": "MFCA/2025/DIR/311",
+      "chain_id": "T01",
+      "issue_date": "2025-02-01",
+      "page_num": 2,
+      "total_pages": 2,
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2025_DIR_311_p2.png",
+      "markdown": "# Gold Loan Valuation and LTV Norms\nCircular No.: MFCA/2025/DIR/311\nEffective Date: 2025-02-01\n\n## 3. Auction Notice and Custody Rules\n| Auction Requirement | Standard |\n| --- | --- |\n| Prior notice to borrower | 30 days |\n| Surplus refund timeline | 7 working days |\n| Vault packet audit | 15% per quarter |\n\nBranches must hand back pledged jewellery within 3 working days after full\nrepayment, failing which a daily delay compensation applies. Quarterly\ncompliance certificates are due by the 12th of the following month."
+    },
+    {
+      "page_id": "MFCA_2019_DIR_119_p1",
+      "circular_no": "MFCA/2019/DIR/119",
+      "chain_id": "T02",
+      "issue_date": "2019-09-02",
+      "page_num": 1,
+      "total_pages": 1,
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2019_DIR_119_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2019/DIR/119\nEffective Date: 2019-09-02\nSubject: Education Loan Margin and Moratorium Norms\n\n## 1. Security and Margin Requirements\nBanks shall extend education loans up to INR 4 lakh without requiring any\nthird-party guarantee or tangible collateral security. For overseas degree\nprogrammes above this threshold, the borrower margin shall be 15% of the\ntotal sanctioned cost, while domestic programmes carry a 5% margin.\n\n## 2. Moratorium and Repayment\nPost-course repayment moratorium: 6 months\nMaximum repayment tenure: 15 years\n\nLoan applications received at designated branches must be disposed of within\n20 working days, and rejected cases require a written reason signed by the\nzonal credit officer within 5 working days."
+    },
+    {
+      "page_id": "MFCA_2022_DIR_224_p1",
+      "circular_no": "MFCA/2022/DIR/224",
+      "chain_id": "T02",
+      "issue_date": "2022-04-18",
+      "page_num": 1,
+      "total_pages": 1,
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2022_DIR_224_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2022/DIR/224\nEffective Date: 2022-04-18\nSubject: Education Loan Margin and Moratorium Norms\nSupersession: Issued in supersession of MFCA/2019/DIR/119 dated 2019-09-02.\n\n## 1. Revised Education Credit Parameters\nTo reflect rising tuition fees, MFCA updates the core terms governing retail\neducation loans for accredited domestic and international institutions.\n\n| Term | Requirement |\n| --- | --- |\n| Collateral-free limit | INR 7.5 lakh |\n| Overseas study margin | 12% |\n| Post-course moratorium | 9 months |\n| Maximum repayment tenure | 15 years |\n\nSimple interest accrued during the study period may be serviced optionally\nby the student for a 1% rate concession. Banks shall file half-yearly\neducation portfolio statistics within 25 days of the close of each half-year."
+    },
+    {
+      "page_id": "MFCA_2025_DIR_329_p1",
+      "circular_no": "MFCA/2025/DIR/329",
+      "chain_id": "T02",
+      "issue_date": "2025-07-01",
+      "page_num": 1,
+      "total_pages": 2,
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2025_DIR_329_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2025/DIR/329\nEffective Date: 2025-07-01\nSubject: Education Loan Margin and Moratorium Norms\nSupersession: Issued in supersession of MFCA/2022/DIR/224 dated 2022-04-18.\n\n## 1. Enhanced Collateral-Free Threshold\n1. Scheduled banks shall not demand collateral security or third-party\nguarantees for education loans up to INR 10 lakh sanctioned for recognised\nhigher education courses.\n2. For loans financing overseas study above the collateral-free limit, the\nmandatory borrower contribution margin is reduced to 10%.\n3. Scholarships and assistantships received by the student may be counted\ntoward fulfilling the margin requirement on a pro-rata basis.\n\nProcessing timelines for complete applications shall not exceed 15 working\ndays from submission of admission proof."
+    },
+    {
+      "page_id": "MFCA_2025_DIR_329_p2",
+      "circular_no": "MFCA/2025/DIR/329",
+      "chain_id": "T02",
+      "issue_date": "2025-07-01",
+      "page_num": 2,
+      "total_pages": 2,
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2025_DIR_329_p2.png",
+      "markdown": "# Education Loan Margin and Moratorium Norms\nCircular No.: MFCA/2025/DIR/329\nEffective Date: 2025-07-01\n\n## 2. Moratorium and Repayment Schedule\nBorrowers shall be granted a post-course repayment moratorium of 12 months\nafter completion of the degree, or 6 months after securing employment,\nwhichever occurs earlier.\n\nMaximum repayment tenure: 15 years\n\nLenders shall review their education loan interest spread policy annually\nwith board approval and submit a compliance attestation to MFCA by May 31\nof each financial year."
+    },
+    {
+      "page_id": "MFCA_2019_DIR_132_p1",
+      "circular_no": "MFCA/2019/DIR/132",
+      "chain_id": "T03",
+      "issue_date": "2019-11-01",
+      "page_num": 1,
+      "total_pages": 2,
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2019_DIR_132_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2019/DIR/132\nEffective Date: 2019-11-01\nSubject: Priority Sector Agriculture Lending Sub-Targets\n\n## 1. Agriculture Portfolio Targets\nDomestic commercial banks shall maintain an overall agriculture lending\ntarget of 18% of Adjusted Net Bank Credit (ANBC). Within this allocation,\na sub-target of 8% of ANBC is mandated exclusively for small and marginal\nfarmers holding up to 2 hectares of cultivable land.\n\nShortfalls at financial year-end shall be deposited into the Rural\nInfrastructure Refinance Fund within 30 days of MFCA's assessment notice."
+    },
+    {
+      "page_id": "MFCA_2019_DIR_132_p2",
+      "circular_no": "MFCA/2019/DIR/132",
+      "chain_id": "T03",
+      "issue_date": "2019-11-01",
+      "page_num": 2,
+      "total_pages": 2,
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2019_DIR_132_p2.png",
+      "markdown": "# Priority Sector Agriculture Lending Sub-Targets\nCircular No.: MFCA/2019/DIR/132\nEffective Date: 2019-11-01\n\n## 2. Collateral Waiver and Subvention Claims\nCollateral-free farm loan limit: INR 1.6 lakh\n\nBanks claiming seasonal interest subvention on prompt crop loan repayments\nmust lodge audited claim statements within 45 days of the close of the\nagricultural season. Regional offices shall conduct sample field checks on\nat least 5% of kisan credit accounts every year."
+    },
+    {
+      "page_id": "MFCA_2022_DIR_241_p1",
+      "circular_no": "MFCA/2022/DIR/241",
+      "chain_id": "T03",
+      "issue_date": "2022-07-01",
+      "page_num": 1,
+      "total_pages": 1,
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2022_DIR_241_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2022/DIR/241\nEffective Date: 2022-07-01\nSubject: Priority Sector Agriculture Lending Sub-Targets\nSupersession: Issued in supersession of MFCA/2019/DIR/132 dated 2019-11-01.\n\n## 1. Updated Farm Credit Benchmarks\nTo deepen credit flow to smallholder cultivators, MFCA revises the priority\nsector agriculture norms for all domestic scheduled banks.\n\n| Metric | Mandated Value |\n| --- | --- |\n| Overall agriculture target | 18% |\n| Small/marginal sub-target | 9.5% |\n| Collateral-free farm limit | INR 2 lakh |\n| Subvention claim window | 60 days |\n\nQuarterly priority sector achievement returns must be uploaded to the MFCA\nreporting portal within 18 days after the end of each calendar quarter."
+    },
+    {
+      "page_id": "MFCA_2025_DIR_345_p1",
+      "circular_no": "MFCA/2025/DIR/345",
+      "chain_id": "T03",
+      "issue_date": "2025-10-01",
+      "page_num": 1,
+      "total_pages": 2,
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2025_DIR_345_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2025/DIR/345\nEffective Date: 2025-10-01\nSubject: Priority Sector Agriculture Lending Sub-Targets\nSupersession: Issued in supersession of MFCA/2022/DIR/241 dated 2022-07-01.\n\n## 1. Revised Sub-Targets for Smallholders\n1. While the overall agriculture lending target remains unchanged at 18% of\nANBC, banks shall achieve a raised sub-target of 10.5% of ANBC for small\nand marginal farmers starting from the current assessment cycle.\n2. Allied activities including dairy, fisheries, and apiculture may count\ntoward the overall agriculture quota up to a ceiling of 4% of ANBC.\n\nBoards must review priority sector progress every quarter and place\nremedial action plans before the audit committee if shortfalls exceed 1%."
+    },
+    {
+      "page_id": "MFCA_2025_DIR_345_p2",
+      "circular_no": "MFCA/2025/DIR/345",
+      "chain_id": "T03",
+      "issue_date": "2025-10-01",
+      "page_num": 2,
+      "total_pages": 2,
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2025_DIR_345_p2.png",
+      "markdown": "# Priority Sector Agriculture Lending Sub-Targets\nCircular No.: MFCA/2025/DIR/345\nEffective Date: 2025-10-01\n\n## 2. Collateral-Free Credit and Subvention\nTo account for higher input costs, branches shall sanction collateral-free\ncrop and allied agriculture loans up to INR 2.5 lakh per farmer without\ninsisting on land mortgage.\n\nInterest subvention claim window: 30 days\n\nClaims submitted beyond the prescribed window shall attract an automatic\nprocessing deduction of 0.25% unless condoned by the regional director."
+    },
+    {
+      "page_id": "MFCA_2020_DIR_147_p1",
+      "circular_no": "MFCA/2020/DIR/147",
+      "chain_id": "T04",
+      "issue_date": "2020-01-15",
+      "page_num": 1,
+      "total_pages": 1,
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2020_DIR_147_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2020/DIR/147\nEffective Date: 2020-01-15\nSubject: Fixed Deposit Premature Withdrawal and Bulk Norms\n\n## 1. Bulk Deposit Classification\nSingle rupee term deposits of INR 2 crore and above shall be classified as\nbulk deposits, for which banks may offer differential card rates approved\nby the Asset-Liability Committee every month.\n\n## 2. Premature Closure and Maturity Notice\nRetail depositors breaking a term deposit prior to maturity shall not be\ncharged a premature withdrawal penalty exceeding 1.0% below the applicable\nrate for the period actually run.\n\nAuto-renewal advance notice: 7 days\nUnclaimed deposit transfer period: 10 years\n\nBanks shall publish updated term deposit rate cards on their websites at\nleast 24 hours before any rate revision takes effect."
+    },
+    {
+      "page_id": "MFCA_2023_DIR_253_p1",
+      "circular_no": "MFCA/2023/DIR/253",
+      "chain_id": "T04",
+      "issue_date": "2023-03-01",
+      "page_num": 1,
+      "total_pages": 2,
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2023_DIR_253_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2023/DIR/253\nEffective Date: 2023-03-01\nSubject: Fixed Deposit Premature Withdrawal and Bulk Norms\nSupersession: Issued in supersession of MFCA/2020/DIR/147 dated 2020-01-15.\n\n## 1. Revised Thresholds and Penalties\nMFCA revises the classification threshold for bulk term deposits and lowers\nthe ceiling on retail premature withdrawal penalties.\n\n| Deposit Rule | Standard |\n| --- | --- |\n| Bulk deposit threshold | INR 3 crore |\n| Premature penalty cap | 0.75% |\n| Unclaimed transfer period | 10 years |\n\nNon-callable deposits may only be offered for amounts above INR 1 crore\nwith explicit signed consent from the depositor at account opening."
+    },
+    {
+      "page_id": "MFCA_2023_DIR_253_p2",
+      "circular_no": "MFCA/2023/DIR/253",
+      "chain_id": "T04",
+      "issue_date": "2023-03-01",
+      "page_num": 2,
+      "total_pages": 2,
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2023_DIR_253_p2.png",
+      "markdown": "# Fixed Deposit Premature Withdrawal and Bulk Norms\nCircular No.: MFCA/2023/DIR/253\nEffective Date: 2023-03-01\n\n## 2. Maturity Alerts and Dormant Balances\n1. Branches must dispatch an electronic or SMS maturity alert at least\n10 days before the scheduled auto-renewal date of any retail fixed deposit.\n2. Overdue deposits left unclaimed after maturity shall earn the savings\naccount rate or the contracted deposit rate, whichever is lower.\n3. Deposit insurance coverage statements shall be emailed to retail\ncustomers once every 12 months."
+    },
+    {
+      "page_id": "MFCA_2026_DIR_362_p1",
+      "circular_no": "MFCA/2026/DIR/362",
+      "chain_id": "T04",
+      "issue_date": "2026-01-20",
+      "page_num": 1,
+      "total_pages": 1,
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2026_DIR_362_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2026/DIR/362\nEffective Date: 2026-01-20\nSubject: Fixed Deposit Premature Withdrawal and Bulk Norms\nSupersession: Issued in supersession of MFCA/2023/DIR/253 dated 2023-03-01.\n\n## 1. Bulk Threshold and Retail Liquidity\nSingle rupee term deposits of INR 5 crore and above shall hereafter be\nclassified as bulk deposits across scheduled commercial banks. For retail\nfixed deposits closed before maturity, the penalty cap is further reduced\nto 0.5%, with zero penalty permitted on deposits held for under 14 days\nwhere no interest is paid.\n\n## 2. Customer Notices and Unclaimed Funds\nBanks must notify depositors at least 15 days ahead of automatic renewal\nso customers can revise maturity instructions. Balances remaining unclaimed\nfor 10 years shall continue to be transferred to the Depositor Education\nFund within 30 days of completing the tenth year."
+    },
+    {
+      "page_id": "MFCA_2019_DIR_158_p1",
+      "circular_no": "MFCA/2019/DIR/158",
+      "chain_id": "T05",
+      "issue_date": "2019-07-22",
+      "page_num": 1,
+      "total_pages": 1,
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2019_DIR_158_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2019/DIR/158\nEffective Date: 2019-07-22\nSubject: Housing Finance Exposure and Teaser Rate Norms\n\n## 1. Retail Housing LTV and Provisioning\nFor affordable housing loans up to INR 30 lakh, lenders may extend a\nmaximum LTV ratio of 85% of the registered property value, excluding stamp\nduty and registration charges. Housing loans carrying introductory teaser\ninterest rates shall attract a standard asset provisioning of 2.0%.\n\n## 2. Exposure Limits and Revaluation\nSingle builder group exposure cap: 15%\nProperty valuation reassessment interval: 3 years\n\nLenders shall stress-test their residential mortgage portfolio for a 200\nbasis point rate shock every 6 months and file summaries with MFCA."
+    },
+    {
+      "page_id": "MFCA_2022_DIR_266_p1",
+      "circular_no": "MFCA/2022/DIR/266",
+      "chain_id": "T05",
+      "issue_date": "2022-09-12",
+      "page_num": 1,
+      "total_pages": 1,
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2022_DIR_266_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2022/DIR/266\nEffective Date: 2022-09-12\nSubject: Housing Finance Exposure and Teaser Rate Norms\nSupersession: Issued in supersession of MFCA/2019/DIR/158 dated 2019-07-22.\n\n## 1. Updated Housing Prudential Norms\nTo support first-time homebuyers while preserving underwriting discipline,\nMFCA revises housing finance exposure and provisioning limits.\n\n| Housing Parameter | Revised Limit |\n| --- | --- |\n| Affordable housing LTV cap | 90% |\n| Teaser loan provisioning | 1.5% |\n| Builder group exposure cap | 15% |\n| Revaluation interval | 5 years |\n\nDisbursals to under-construction projects must be linked to verified\nconstruction milestones certified by an independent architect within 10 days."
+    },
+    {
+      "page_id": "MFCA_2025_DIR_374_p1",
+      "circular_no": "MFCA/2025/DIR/374",
+      "chain_id": "T05",
+      "issue_date": "2025-05-15",
+      "page_num": 1,
+      "total_pages": 2,
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2025_DIR_374_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2025/DIR/374\nEffective Date: 2025-05-15\nSubject: Housing Finance Exposure and Teaser Rate Norms\nSupersession: Issued in supersession of MFCA/2022/DIR/266 dated 2022-09-12.\n\n## 1. Moderated LTV and Teaser Provisioning\n1. Amid rapid urban property appreciation, the maximum LTV ratio for\naffordable housing loans is moderated to 80% of the realizable property\nvalue for all fresh sanctions.\n2. Standard asset provisioning on teaser-rate housing loans is raised to\n2.5% during the introductory fixed-rate window and for 1 year thereafter.\n\nAll housing finance subsidiaries must reconcile builder escrow accounts on\na monthly basis and report deviations above 5% within 7 working days."
+    },
+    {
+      "page_id": "MFCA_2025_DIR_374_p2",
+      "circular_no": "MFCA/2025/DIR/374",
+      "chain_id": "T05",
+      "issue_date": "2025-05-15",
+      "page_num": 2,
+      "total_pages": 2,
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2025_DIR_374_p2.png",
+      "markdown": "# Housing Finance Exposure and Teaser Rate Norms\nCircular No.: MFCA/2025/DIR/374\nEffective Date: 2025-05-15\n\n## 2. Builder Caps and Collateral Reassessment\nSingle builder group exposure cap: 15% of Tier-1 capital remains in force.\n\nTo keep collateral records current, lenders shall complete an independent\nproperty valuation reassessment every 2 years for all mortgage exposures\nexceeding INR 1 crore. Annual board reviews of geographic concentration\nshall be completed by June 30 each year."
+    },
+    {
+      "page_id": "MFCA_2020_DIR_163_p1",
+      "circular_no": "MFCA/2020/DIR/163",
+      "chain_id": "T06",
+      "issue_date": "2020-04-01",
+      "page_num": 1,
+      "total_pages": 2,
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2020_DIR_163_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2020/DIR/163\nEffective Date: 2020-04-01\nSubject: Credit Card Billing, Grace Period and Closure Rules\n\n## 1. Billing Statements and Grace Period\nCard issuers shall provide a minimum interest-free grace period of 15 days\nfrom the statement generation date to the payment due date for retail\npurchases where the previous balance was paid in full.\n\nBilling cycle change notice: 30 days\n\nStatements must be dispatched electronically at least 12 days prior to the\ndue date, with a clear summary of annualized percentage finance charges."
+    },
+    {
+      "page_id": "MFCA_2020_DIR_163_p2",
+      "circular_no": "MFCA/2020/DIR/163",
+      "chain_id": "T06",
+      "issue_date": "2020-04-01",
+      "page_num": 2,
+      "total_pages": 2,
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2020_DIR_163_p2.png",
+      "markdown": "# Credit Card Billing, Grace Period and Closure Rules\nCircular No.: MFCA/2020/DIR/163\nEffective Date: 2020-04-01\n\n## 2. Account Closure and Compensation\nUpon receiving a cardholder's closure request with nil outstanding dues,\nthe issuer must complete account closure within 15 working days. Any delay\nattributable to the issuer shall attract compensation of INR 250 per day\ncredited directly to the customer's linked bank account.\n\nIssuers shall submit quarterly card complaint metrics within 20 days of\nquarter-end."
+    },
+    {
+      "page_id": "MFCA_2022_DIR_279_p1",
+      "circular_no": "MFCA/2022/DIR/279",
+      "chain_id": "T06",
+      "issue_date": "2022-11-01",
+      "page_num": 1,
+      "total_pages": 1,
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2022_DIR_279_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2022/DIR/279\nEffective Date: 2022-11-01\nSubject: Credit Card Billing, Grace Period and Closure Rules\nSupersession: Issued in supersession of MFCA/2020/DIR/163 dated 2020-04-01.\n\n## 1. Strengthened Cardholder Protections\nMFCA tightens turnaround standards and customer compensation for retail\ncredit card operations across banks and non-bank issuers.\n\n| Card Standard | Mandate |\n| --- | --- |\n| Minimum grace period | 18 days |\n| Closure turnaround time | 7 working days |\n| Late closure penalty | INR 500 per day |\n| Cycle change notice | 30 days |\n\nCardholders must be offered a one-time option to modify their billing cycle\nthrough mobile banking without paying any administrative fee."
+    },
+    {
+      "page_id": "MFCA_2025_DIR_388_p1",
+      "circular_no": "MFCA/2025/DIR/388",
+      "chain_id": "T06",
+      "issue_date": "2025-09-01",
+      "page_num": 1,
+      "total_pages": 2,
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2025_DIR_388_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2025/DIR/388\nEffective Date: 2025-09-01\nSubject: Credit Card Billing, Grace Period and Closure Rules\nSupersession: Issued in supersession of MFCA/2022/DIR/279 dated 2022-11-01.\n\n## 1. Extended Interest-Free Window\n1. Every credit card issuer shall guarantee a minimum interest-free grace\nperiod of 21 days from the billing statement date to the payment due date.\n2. Issuers shall continue to give at least 30 days advance written notice\nbefore altering any billing cycle rule or late-fee slab.\n3. No late payment fee may be levied unless the minimum amount due remains\nunpaid for more than 3 days past the due date."
+    },
+    {
+      "page_id": "MFCA_2025_DIR_388_p2",
+      "circular_no": "MFCA/2025/DIR/388",
+      "chain_id": "T06",
+      "issue_date": "2025-09-01",
+      "page_num": 2,
+      "total_pages": 2,
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2025_DIR_388_p2.png",
+      "markdown": "# Credit Card Billing, Grace Period and Closure Rules\nCircular No.: MFCA/2025/DIR/388\nEffective Date: 2025-09-01\n\n## 2. Faster Closure and Higher Delay Compensation\nCard closure turnaround time: 5 working days\n\nWhere an issuer fails to close a zero-balance card within the stipulated\nturnaround window, the issuer shall pay the customer INR 750 per day of\ndelay until formal closure confirmation is sent via SMS and email.\n\nAnnual audit reports on card billing accuracy must be placed before the\ncustomer service committee within 45 days of financial year-end."
+    },
+    {
+      "page_id": "MFCA_2019_DIR_175_p1",
+      "circular_no": "MFCA/2019/DIR/175",
+      "chain_id": "T07",
+      "issue_date": "2019-12-10",
+      "page_num": 1,
+      "total_pages": 1,
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2019_DIR_175_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2019/DIR/175\nEffective Date: 2019-12-10\nSubject: Safe Deposit Locker Rent, Security Deposit and Liability\n\n## 1. Security Deposit and Liability Ceiling\nAt the time of allotment, a bank may collect a fixed-deposit security cover\nnot exceeding 2 years rent plus standard break-open charges. In cases of\nfire, theft, or building collapse arising from bank negligence, the bank's\nliability shall be capped at 50 times the prevailing annual locker rent.\n\n## 2. Dormant Locker Procedure\nInactivity trigger for break-open review: 7 years\nMandatory break-open advance notice: 60 days\n\nBranches shall maintain a digital waitlist of locker applicants updated\nevery Monday and display vacant locker counts on the branch notice board."
+    },
+    {
+      "page_id": "MFCA_2022_DIR_284_p1",
+      "circular_no": "MFCA/2022/DIR/284",
+      "chain_id": "T07",
+      "issue_date": "2022-01-15",
+      "page_num": 1,
+      "total_pages": 2,
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2022_DIR_284_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2022/DIR/284\nEffective Date: 2022-01-15\nSubject: Safe Deposit Locker Rent, Security Deposit and Liability\nSupersession: Issued in supersession of MFCA/2019/DIR/175 dated 2019-12-10.\n\n## 1. Revised Locker Terms\nFollowing judicial guidance on custodial responsibility, MFCA updates the\nsecurity deposit ceiling and negligence compensation framework for lockers.\n\n| Locker Term | Limit |\n| --- | --- |\n| Max security deposit | 3 years rent |\n| Negligence compensation | 100 times |\n| Inactivity review trigger | 7 years |\n\nExisting locker agreements shall be renewed on the revised stamp-paper\nformat within 12 months, with branches bearing the franking cost."
+    },
+    {
+      "page_id": "MFCA_2022_DIR_284_p2",
+      "circular_no": "MFCA/2022/DIR/284",
+      "chain_id": "T07",
+      "issue_date": "2022-01-15",
+      "page_num": 2,
+      "total_pages": 2,
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2022_DIR_284_p2.png",
+      "markdown": "# Safe Deposit Locker Rent, Security Deposit and Liability\nCircular No.: MFCA/2022/DIR/284\nEffective Date: 2022-01-15\n\n## 2. Break-Open Protocol and Vault Security\n1. If a locker remains unoperated for 7 years and the hirer cannot be\nlocated, the bank must issue registered notices and newspaper ads giving at\nleast 90 days before breaking open the locker in the presence of two\nindependent witnesses.\n2. CCTV footage of the strong-room entry corridor shall be preserved for a\nminimum of 180 days.\n3. SMS and email alerts must be triggered within 30 minutes of each access."
+    },
+    {
+      "page_id": "MFCA_2026_DIR_395_p1",
+      "circular_no": "MFCA/2026/DIR/395",
+      "chain_id": "T07",
+      "issue_date": "2026-03-01",
+      "page_num": 1,
+      "total_pages": 2,
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2026_DIR_395_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2026/DIR/395\nEffective Date: 2026-03-01\nSubject: Safe Deposit Locker Rent, Security Deposit and Liability\nSupersession: Issued in supersession of MFCA/2022/DIR/284 dated 2022-01-15.\n\n## 1. Updated Deposit Cover and Compensation\nBanks allotting new safe deposit lockers may obtain a term deposit security\ncover of up to 4 years rent to protect against rent arrears and break-open\nexpenses. Where loss of locker contents is caused by bank negligence or\nemployee fraud, compensation shall be paid at 120 times the prevailing\nannual locker rent within 30 days of claim verification.\n\n## 2. Vault Audit Mandate\nStrong-room fire suppression systems shall be tested every 6 months, with\ninspection certificates filed at the zonal office within 15 days."
+    },
+    {
+      "page_id": "MFCA_2026_DIR_395_p2",
+      "circular_no": "MFCA/2026/DIR/395",
+      "chain_id": "T07",
+      "issue_date": "2026-03-01",
+      "page_num": 2,
+      "total_pages": 2,
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2026_DIR_395_p2.png",
+      "markdown": "# Safe Deposit Locker Rent, Security Deposit and Liability\nCircular No.: MFCA/2026/DIR/395\nEffective Date: 2026-03-01\n\n## 3. Dormant Locker Break-Open Safeguards\n| Dormancy Rule | Requirement |\n| --- | --- |\n| Inactivity review trigger | 7 years |\n| Break-open advance notice | 120 days |\n| Video recording retention | 3 years |\n\nInventory lists of broken-open lockers shall be signed by the branch head\nand two independent witnesses and archived in the central legal repository."
+    },
+    {
+      "page_id": "MFCA_2020_DIR_181_p1",
+      "circular_no": "MFCA/2020/DIR/181",
+      "chain_id": "T08",
+      "issue_date": "2020-06-15",
+      "page_num": 1,
+      "total_pages": 1,
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2020_DIR_181_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2020/DIR/181\nEffective Date: 2020-06-15\nSubject: Periodic KYC Re-verification and Video-KYC Norms\n\n## 1. Risk-Based KYC Updation Cycles\nRegulated entities shall re-verify customer identity records at intervals\naligned to risk categorization. High-risk accounts require KYC updation\nevery 2 years, medium-risk accounts every 8 years, and low-risk accounts\nevery 10 years.\n\n## 2. Video-KYC and Registry Uploads\nVideo-KYC concurrent audit window: 7 days\nCKYC registry upload deadline: 15 days\n\nBranches shall send three reminder alerts beginning 60 days prior to a\ncustomer's scheduled KYC due date before imposing any partial freeze."
+    },
+    {
+      "page_id": "MFCA_2023_DIR_292_p1",
+      "circular_no": "MFCA/2023/DIR/292",
+      "chain_id": "T08",
+      "issue_date": "2023-05-01",
+      "page_num": 1,
+      "total_pages": 1,
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2023_DIR_292_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2023/DIR/292\nEffective Date: 2023-05-01\nSubject: Periodic KYC Re-verification and Video-KYC Norms\nSupersession: Issued in supersession of MFCA/2020/DIR/181 dated 2020-06-15.\n\n## 1. Tightened KYC Surveillance Timelines\nTo strengthen anti-money-laundering controls across digital onboarding\nchannels, MFCA updates periodic KYC and video-KYC verification standards.\n\n| KYC Obligation | Timeline |\n| --- | --- |\n| High-risk KYC update | 18 months |\n| Low-risk KYC update | 10 years |\n| Video-KYC audit window | 3 days |\n| CKYC upload deadline | 10 days |\n\nAll video-KYC sessions must be geo-tagged within national borders and\narchived in encrypted storage for at least 5 years after account closure."
+    },
+    {
+      "page_id": "MFCA_2025_DIR_402_p1",
+      "circular_no": "MFCA/2025/DIR/402",
+      "chain_id": "T08",
+      "issue_date": "2025-11-15",
+      "page_num": 1,
+      "total_pages": 2,
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2025_DIR_402_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2025/DIR/402\nEffective Date: 2025-11-15\nSubject: Periodic KYC Re-verification and Video-KYC Norms\nSupersession: Issued in supersession of MFCA/2023/DIR/292 dated 2023-05-01.\n\n## 1. Annual High-Risk Re-verification\n1. Regulated entities shall complete periodic KYC updation for high-risk\ncustomers once every 1 year without exception.\n2. Medium-risk customer records shall be refreshed every 6 years, while\nlow-risk customer records continue to be updated every 10 years.\n3. Self-declaration through authenticated mobile banking is permitted for\nlow-risk customers when there is no change in address or identity details.\n\nCompliance officers shall submit quarterly KYC pendency dashboards to the\nboard audit committee within 14 days of quarter-end."
+    },
+    {
+      "page_id": "MFCA_2025_DIR_402_p2",
+      "circular_no": "MFCA/2025/DIR/402",
+      "chain_id": "T08",
+      "issue_date": "2025-11-15",
+      "page_num": 2,
+      "total_pages": 2,
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2025_DIR_402_p2.png",
+      "markdown": "# Periodic KYC Re-verification and Video-KYC Norms\nCircular No.: MFCA/2025/DIR/402\nEffective Date: 2025-11-15\n\n## 2. Video-KYC Audit and CKYC Uploads\nEvery video-based customer identification session must pass an independent\nconcurrent audit within 24 hours of onboarding before full debit privileges\nare activated.\n\nCKYC registry upload deadline: 5 days\n\nFailure to upload verified records within the stipulated deadline across\nmore than 2% of monthly onboardings shall trigger supervisory review."
+    },
+    {
+      "page_id": "MFCA_2020_DIR_194_p1",
+      "circular_no": "MFCA/2020/DIR/194",
+      "chain_id": "T09",
+      "issue_date": "2020-08-01",
+      "page_num": 1,
+      "total_pages": 1,
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2020_DIR_194_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2020/DIR/194\nEffective Date: 2020-08-01\nSubject: Cheque Truncation and Clearing Settlement Timelines\n\n## 1. Clearing Cycle and Positive Pay\nAll cheque clearing grids shall settle local truncated cheques within a\nturnaround time of T+2 days from presentation. Banks shall enforce the\nPositive Pay confirmation mechanism for all cheques valued at INR 5 lakh\nand above before honouring the instrument.\n\n## 2. Return Memos and Validity\nCheque return memo dispatch: 48 hours\nCheque validity period: 3 months\n\nClearing houses shall conduct disaster-recovery switchover drills twice a\nyear and file drill completion reports within 10 working days."
+    },
+    {
+      "page_id": "MFCA_2023_DIR_305_p1",
+      "circular_no": "MFCA/2023/DIR/305",
+      "chain_id": "T09",
+      "issue_date": "2023-06-15",
+      "page_num": 1,
+      "total_pages": 2,
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2023_DIR_305_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2023/DIR/305\nEffective Date: 2023-06-15\nSubject: Cheque Truncation and Clearing Settlement Timelines\nSupersession: Issued in supersession of MFCA/2020/DIR/194 dated 2020-08-01.\n\n## 1. Accelerated Clearing and Lower Positive Pay Cap\nTo curb cheque alteration fraud and accelerate retail fund availability,\nMFCA revises cheque truncation and settlement benchmarks nationwide.\n\n| Clearing Parameter | Standard |\n| --- | --- |\n| Local clearing turnaround | T+1 day |\n| Positive Pay threshold | INR 2 lakh |\n| Cheque validity period | 3 months |\n\nBanks must display Positive Pay submission instructions on all newly issued\ncheque book covers and corporate internet banking portals."
+    },
+    {
+      "page_id": "MFCA_2023_DIR_305_p2",
+      "circular_no": "MFCA/2023/DIR/305",
+      "chain_id": "T09",
+      "issue_date": "2023-06-15",
+      "page_num": 2,
+      "total_pages": 2,
+      "degradation_tier": "clean",
+      "image_path": "pages/MFCA_2023_DIR_305_p2.png",
+      "markdown": "# Cheque Truncation and Clearing Settlement Timelines\nCircular No.: MFCA/2023/DIR/305\nEffective Date: 2023-06-15\n\n## 2. Dishonour Memos and Customer Compensation\n1. Where a cheque is returned unpaid, the collecting bank must dispatch the\ncheque return memo along with the physical or imaged instrument within\n24 hours of receiving return confirmation from the drawee bank.\n2. Any delay in crediting cleared funds beyond the clearing timeline shall\nearn savings-rate interest for the delayed days.\n3. Monthly cheque return ratio reports shall be filed by the 8th of the\nnext month."
+    },
+    {
+      "page_id": "MFCA_2026_DIR_415_p1",
+      "circular_no": "MFCA/2026/DIR/415",
+      "chain_id": "T09",
+      "issue_date": "2026-02-10",
+      "page_num": 1,
+      "total_pages": 1,
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2026_DIR_415_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2026/DIR/415\nEffective Date: 2026-02-10\nSubject: Cheque Truncation and Clearing Settlement Timelines\nModification: Amends MFCA/2023/DIR/305 dated 2023-06-15.\n\n## 1. Continuous Clearing Upgrade\nWith the rollout of continuous cheque scanning across all clearing grids,\nClause 1 of MFCA/2023/DIR/305 is amended as follows:\n\n1. Local cheque clearing turnaround is shortened to 4 hours during clearing\nsession windows from the time of image capture at the presenting branch.\n2. Mandatory Positive Pay confirmation shall now apply to all cheques of\nINR 1 lakh and above.\n\n## 2. Unchanged Provisions\nCheque validity period: 3 months (unchanged). All other provisions of\nMFCA/2023/DIR/305, including dishonour memo dispatch timelines and\nmonthly reporting schedules, remain unaltered and in full force."
+    },
+    {
+      "page_id": "MFCA_2019_DIR_199_p1",
+      "circular_no": "MFCA/2019/DIR/199",
+      "chain_id": "T10",
+      "issue_date": "2019-10-01",
+      "page_num": 1,
+      "total_pages": 1,
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2019_DIR_199_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2019/DIR/199\nEffective Date: 2019-10-01\nSubject: NBFC Net Owned Fund and Leverage Ratio Norms\n\n## 1. Capital Base and Leverage Ceiling\nEvery registered Non-Banking Financial Company (NBFC) shall maintain a\nminimum Net Owned Fund (NOF) of INR 2 crore at all times. Middle-layer\nNBFCs shall keep their outside-liabilities-to-owned-funds leverage ratio\nat or below 7 times.\n\n## 2. Capital Adequacy and Governance\nMinimum capital adequacy ratio (CRAR): 15%\nBoard risk committee meetings: 2 per year\n\nStatutory auditors shall certify NOF and CRAR compliance in the annual\nreturn submitted within 30 days of board adoption of financial statements."
+    },
+    {
+      "page_id": "MFCA_2022_DIR_309_p1",
+      "circular_no": "MFCA/2022/DIR/309",
+      "chain_id": "T10",
+      "issue_date": "2022-10-01",
+      "page_num": 1,
+      "total_pages": 2,
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2022_DIR_309_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2022/DIR/309\nEffective Date: 2022-10-01\nSubject: NBFC Net Owned Fund and Leverage Ratio Norms\nSupersession: Issued in supersession of MFCA/2019/DIR/199 dated 2019-10-01.\n\n## 1. Strengthened NBFC Capital Thresholds\nUnder the scale-based supervisory framework, MFCA revises capital and\nleverage requirements for registered NBFCs.\n\n| Prudential Metric | Mandate |\n| --- | --- |\n| Minimum Net Owned Fund | INR 5 crore |\n| Max leverage ratio | 6 times |\n| Minimum CRAR | 15% |\n\nNBFCs whose asset size crosses INR 500 crore must appoint a dedicated Chief\nRisk Officer within 90 days of crossing the threshold."
+    },
+    {
+      "page_id": "MFCA_2022_DIR_309_p2",
+      "circular_no": "MFCA/2022/DIR/309",
+      "chain_id": "T10",
+      "issue_date": "2022-10-01",
+      "page_num": 2,
+      "total_pages": 2,
+      "degradation_tier": "medium",
+      "image_path": "pages/MFCA_2022_DIR_309_p2.png",
+      "markdown": "# NBFC Net Owned Fund and Leverage Ratio Norms\nCircular No.: MFCA/2022/DIR/309\nEffective Date: 2022-10-01\n\n## 2. Board Risk Governance\n1. The Board Risk Management Committee of every middle-layer NBFC shall\nconvene at least 4 per year to evaluate asset-liability mismatches,\nconcentration risks, and liquidity buffers.\n2. Minutes of each committee meeting shall be archived for 8 years and made\navailable during MFCA supervisory inspections.\n3. Half-yearly leverage returns must be submitted within 21 days of period\nclose."
+    },
+    {
+      "page_id": "MFCA_2026_DIR_428_p1",
+      "circular_no": "MFCA/2026/DIR/428",
+      "chain_id": "T10",
+      "issue_date": "2026-04-01",
+      "page_num": 1,
+      "total_pages": 2,
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2026_DIR_428_p1.png",
+      "markdown": "# MERIDIAN FINANCIAL & CREDIT AUTHORITY (MFCA) — SYNTHETIC\nCircular No.: MFCA/2026/DIR/428\nEffective Date: 2026-04-01\nSubject: NBFC Net Owned Fund and Leverage Ratio Norms\nModification: Amends MFCA/2022/DIR/309 dated 2022-10-01.\n\n## 1. Phase-II Capital and Leverage Amendments\nIn partial modification of MFCA/2022/DIR/309, the prudential thresholds in\nSection 1 are amended to strengthen balance-sheet resilience:\n\nMinimum Net Owned Fund (NOF): INR 10 crore\n\nMiddle-layer NBFCs shall restrict their leverage ratio to no more than\n5 times owned funds, measured at the close of each calendar quarter.\nNBFCs with legacy borrowings above this cap shall submit a deleveraging\nroadmap within 45 days."
+    },
+    {
+      "page_id": "MFCA_2026_DIR_428_p2",
+      "circular_no": "MFCA/2026/DIR/428",
+      "chain_id": "T10",
+      "issue_date": "2026-04-01",
+      "page_num": 2,
+      "total_pages": 2,
+      "degradation_tier": "hard",
+      "image_path": "pages/MFCA_2026_DIR_428_p2.png",
+      "markdown": "# NBFC Net Owned Fund and Leverage Ratio Norms\nCircular No.: MFCA/2026/DIR/428\nEffective Date: 2026-04-01\n\n## 2. Continuing Requirements\n| Continuing Rule | Status |\n| --- | --- |\n| Minimum CRAR | 15% |\n| Supervisory return filing | 21 days |\n\nAll other stipulations of MFCA/2022/DIR/309, including the Board Risk\nManagement Committee meeting frequency and Chief Risk Officer appointment\nthresholds, remain unchanged and fully operative."
+    }
+  ]
+}

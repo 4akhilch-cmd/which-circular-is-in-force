@@ -1,0 +1,1555 @@
+[
+  {
+    "question_id": "U001",
+    "question": "What is the highest LTV percentage we are allowed to sanction on a retail gold loan right now?",
+    "qtype": "current",
+    "gold_answer": "72%",
+    "gold_circular": "MFCA/2025/DIR/311",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "75%",
+      "80%"
+    ],
+    "chain_id": "T01",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U002",
+    "question": "How much advance notice do we have to send a defaulting gold loan customer before auctioning their jewellery?",
+    "qtype": "current",
+    "gold_answer": "30 days",
+    "gold_circular": "MFCA/2025/DIR/311",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "14 days",
+      "21 days"
+    ],
+    "chain_id": "T01",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U003",
+    "question": "What is the maximum bullet-repayment gold loan amount a single borrower can take across our branches?",
+    "qtype": "current",
+    "gold_answer": "INR 3 lakh",
+    "gold_circular": "MFCA/2025/DIR/311",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "INR 1 lakh",
+      "INR 2 lakh"
+    ],
+    "chain_id": "T01",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U004",
+    "question": "Up to what amount can we approve an education loan without asking the student for collateral or a guarantor?",
+    "qtype": "current",
+    "gold_answer": "INR 10 lakh",
+    "gold_circular": "MFCA/2025/DIR/329",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "INR 4 lakh",
+      "INR 7.5 lakh"
+    ],
+    "chain_id": "T02",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "U005",
+    "question": "What borrower margin percentage applies to overseas education loans above the collateral-free limit?",
+    "qtype": "current",
+    "gold_answer": "10%",
+    "gold_circular": "MFCA/2025/DIR/329",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "15%",
+      "12%"
+    ],
+    "chain_id": "T02",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "U006",
+    "question": "How long is the post-course repayment moratorium currently allowed on student loans?",
+    "qtype": "current",
+    "gold_answer": "12 months",
+    "gold_circular": "MFCA/2025/DIR/329",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "6 months",
+      "9 months"
+    ],
+    "chain_id": "T02",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "U007",
+    "question": "What percentage of ANBC must our bank lend specifically to small and marginal farmers today?",
+    "qtype": "current",
+    "gold_answer": "10.5%",
+    "gold_circular": "MFCA/2025/DIR/345",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "8%",
+      "9.5%"
+    ],
+    "chain_id": "T03",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U008",
+    "question": "What is the current ceiling for sanctioning a crop loan without taking a land mortgage?",
+    "qtype": "current",
+    "gold_answer": "INR 2.5 lakh",
+    "gold_circular": "MFCA/2025/DIR/345",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "INR 1.6 lakh",
+      "INR 2 lakh"
+    ],
+    "chain_id": "T03",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U009",
+    "question": "Within how many days after the crop season ends must we submit our interest subvention claims?",
+    "qtype": "current",
+    "gold_answer": "30 days",
+    "gold_circular": "MFCA/2025/DIR/345",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "45 days",
+      "60 days"
+    ],
+    "chain_id": "T03",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U010",
+    "question": "Starting at what single deposit amount is a rupee fixed deposit treated as a bulk deposit?",
+    "qtype": "current",
+    "gold_answer": "INR 5 crore",
+    "gold_circular": "MFCA/2026/DIR/362",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "INR 2 crore",
+      "INR 3 crore"
+    ],
+    "chain_id": "T04",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "U011",
+    "question": "What is the maximum penalty rate we can charge a retail customer who breaks their FD early?",
+    "qtype": "current",
+    "gold_answer": "0.5%",
+    "gold_circular": "MFCA/2026/DIR/362",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "1.0%",
+      "0.75%"
+    ],
+    "chain_id": "T04",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "U012",
+    "question": "How many days ahead of an FD auto-renewal do we need to alert the depositor?",
+    "qtype": "current",
+    "gold_answer": "15 days",
+    "gold_circular": "MFCA/2026/DIR/362",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "7 days",
+      "10 days"
+    ],
+    "chain_id": "T04",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "U013",
+    "question": "What is the current LTV ceiling for fresh affordable housing loan sanctions?",
+    "qtype": "current",
+    "gold_answer": "80%",
+    "gold_circular": "MFCA/2025/DIR/374",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "85%",
+      "90%"
+    ],
+    "chain_id": "T05",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U014",
+    "question": "What standard asset provisioning rate do we have to hold on teaser-rate home loans now?",
+    "qtype": "current",
+    "gold_answer": "2.5%",
+    "gold_circular": "MFCA/2025/DIR/374",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "2.0%",
+      "1.5%"
+    ],
+    "chain_id": "T05",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U015",
+    "question": "How often do we need to get properties revalued for mortgages over INR 1 crore?",
+    "qtype": "current",
+    "gold_answer": "2 years",
+    "gold_circular": "MFCA/2025/DIR/374",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "3 years",
+      "5 years"
+    ],
+    "chain_id": "T05",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U016",
+    "question": "What is the minimum interest-free grace period we must give credit card customers from the statement date?",
+    "qtype": "current",
+    "gold_answer": "21 days",
+    "gold_circular": "MFCA/2025/DIR/388",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "15 days",
+      "18 days"
+    ],
+    "chain_id": "T06",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "U017",
+    "question": "Within how many working days must our card operations team close a zero-dues credit card after a request?",
+    "qtype": "current",
+    "gold_answer": "5 working days",
+    "gold_circular": "MFCA/2025/DIR/388",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "15 working days",
+      "7 working days"
+    ],
+    "chain_id": "T06",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "U018",
+    "question": "What daily compensation do we owe a cardholder if we miss the credit card closure deadline?",
+    "qtype": "current",
+    "gold_answer": "INR 750 per day",
+    "gold_circular": "MFCA/2025/DIR/388",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "INR 250 per day",
+      "INR 500 per day"
+    ],
+    "chain_id": "T06",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "U019",
+    "question": "What is the maximum locker security deposit we can ask from a new locker customer?",
+    "qtype": "current",
+    "gold_answer": "4 years rent",
+    "gold_circular": "MFCA/2026/DIR/395",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "2 years rent",
+      "3 years rent"
+    ],
+    "chain_id": "T07",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "U020",
+    "question": "How many times the annual locker rent is the bank liable to pay if contents are lost due to our negligence?",
+    "qtype": "current",
+    "gold_answer": "120 times",
+    "gold_circular": "MFCA/2026/DIR/395",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "50 times",
+      "100 times"
+    ],
+    "chain_id": "T07",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "U021",
+    "question": "How much prior notice is mandatory before breaking open a long-dormant safe deposit locker?",
+    "qtype": "current",
+    "gold_answer": "120 days",
+    "gold_circular": "MFCA/2026/DIR/395",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "60 days",
+      "90 days"
+    ],
+    "chain_id": "T07",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "U022",
+    "question": "How frequently do we need to refresh KYC records for high-risk customers?",
+    "qtype": "current",
+    "gold_answer": "1 year",
+    "gold_circular": "MFCA/2025/DIR/402",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "2 years",
+      "18 months"
+    ],
+    "chain_id": "T08",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U023",
+    "question": "Within what timeframe must a video-KYC onboarding session go through concurrent audit?",
+    "qtype": "current",
+    "gold_answer": "24 hours",
+    "gold_circular": "MFCA/2025/DIR/402",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "7 days",
+      "3 days"
+    ],
+    "chain_id": "T08",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U024",
+    "question": "How many days do we have to upload verified customer KYC data to the CKYC registry?",
+    "qtype": "current",
+    "gold_answer": "5 days",
+    "gold_circular": "MFCA/2025/DIR/402",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "15 days",
+      "10 days"
+    ],
+    "chain_id": "T08",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U025",
+    "question": "What is the current clearing turnaround time for local truncated cheques during clearing hours?",
+    "qtype": "current",
+    "gold_answer": "4 hours",
+    "gold_circular": "MFCA/2026/DIR/415",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "T+2 days",
+      "T+1 day"
+    ],
+    "chain_id": "T09",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "U026",
+    "question": "From what cheque amount onwards is Positive Pay confirmation mandatory right now?",
+    "qtype": "current",
+    "gold_answer": "INR 1 lakh",
+    "gold_circular": "MFCA/2026/DIR/415",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "INR 5 lakh",
+      "INR 2 lakh"
+    ],
+    "chain_id": "T09",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "U027",
+    "question": "Within how many hours must our branch dispatch a cheque return memo for a bounced cheque today?",
+    "qtype": "current",
+    "gold_answer": "24 hours",
+    "gold_circular": "MFCA/2023/DIR/305",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "48 hours"
+    ],
+    "chain_id": "T09",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "U028",
+    "question": "What is the minimum Net Owned Fund a registered NBFC is required to hold today?",
+    "qtype": "current",
+    "gold_answer": "INR 10 crore",
+    "gold_circular": "MFCA/2026/DIR/428",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "INR 2 crore",
+      "INR 5 crore"
+    ],
+    "chain_id": "T10",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "U029",
+    "question": "What is the current maximum leverage ratio permitted for a middle-layer NBFC?",
+    "qtype": "current",
+    "gold_answer": "5 times",
+    "gold_circular": "MFCA/2026/DIR/428",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "7 times",
+      "6 times"
+    ],
+    "chain_id": "T10",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "U030",
+    "question": "How many times a year must a middle-layer NBFC's Board Risk Management Committee meet under current rules?",
+    "qtype": "current",
+    "gold_answer": "4 per year",
+    "gold_circular": "MFCA/2022/DIR/309",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "2 per year"
+    ],
+    "chain_id": "T10",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U031",
+    "question": "As of 2020-03-10, what was the maximum LTV ratio allowed on retail gold loans?",
+    "qtype": "as_of_date",
+    "gold_answer": "75%",
+    "gold_circular": "MFCA/2019/DIR/104",
+    "gold_page": 1,
+    "as_of": "2020-03-10",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "80%",
+      "72%"
+    ],
+    "chain_id": "T01",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "U032",
+    "question": "As of 2023-06-01, how many days of prior notice were required before auctioning pledged gold?",
+    "qtype": "as_of_date",
+    "gold_answer": "21 days",
+    "gold_circular": "MFCA/2021/DIR/218",
+    "gold_page": 2,
+    "as_of": "2023-06-01",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "14 days",
+      "30 days"
+    ],
+    "chain_id": "T01",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U033",
+    "question": "As of 2020-11-15, what was the collateral-free limit for education loans?",
+    "qtype": "as_of_date",
+    "gold_answer": "INR 4 lakh",
+    "gold_circular": "MFCA/2019/DIR/119",
+    "gold_page": 1,
+    "as_of": "2020-11-15",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "INR 7.5 lakh",
+      "INR 10 lakh"
+    ],
+    "chain_id": "T02",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "U034",
+    "question": "As of 2024-02-20, what borrower margin percentage applied to overseas education loans?",
+    "qtype": "as_of_date",
+    "gold_answer": "12%",
+    "gold_circular": "MFCA/2022/DIR/224",
+    "gold_page": 1,
+    "as_of": "2024-02-20",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "15%",
+      "10%"
+    ],
+    "chain_id": "T02",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "U035",
+    "question": "As of 2021-01-12, what was the priority sector sub-target for small and marginal farmers?",
+    "qtype": "as_of_date",
+    "gold_answer": "8%",
+    "gold_circular": "MFCA/2019/DIR/132",
+    "gold_page": 1,
+    "as_of": "2021-01-12",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "9.5%",
+      "10.5%"
+    ],
+    "chain_id": "T03",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U036",
+    "question": "As of 2024-05-10, how many days did banks have to submit agriculture interest subvention claims?",
+    "qtype": "as_of_date",
+    "gold_answer": "60 days",
+    "gold_circular": "MFCA/2022/DIR/241",
+    "gold_page": 1,
+    "as_of": "2024-05-10",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "45 days",
+      "30 days"
+    ],
+    "chain_id": "T03",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U037",
+    "question": "As of 2021-09-05, what deposit size qualified as a bulk fixed deposit?",
+    "qtype": "as_of_date",
+    "gold_answer": "INR 2 crore",
+    "gold_circular": "MFCA/2020/DIR/147",
+    "gold_page": 1,
+    "as_of": "2021-09-05",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "INR 3 crore",
+      "INR 5 crore"
+    ],
+    "chain_id": "T04",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U038",
+    "question": "As of 2024-08-18, how many days before auto-renewal did banks have to alert fixed deposit holders?",
+    "qtype": "as_of_date",
+    "gold_answer": "10 days",
+    "gold_circular": "MFCA/2023/DIR/253",
+    "gold_page": 2,
+    "as_of": "2024-08-18",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "7 days",
+      "15 days"
+    ],
+    "chain_id": "T04",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "U039",
+    "question": "As of 2020-12-01, what standard asset provisioning applied to teaser-rate housing loans?",
+    "qtype": "as_of_date",
+    "gold_answer": "2.0%",
+    "gold_circular": "MFCA/2019/DIR/158",
+    "gold_page": 1,
+    "as_of": "2020-12-01",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "1.5%",
+      "2.5%"
+    ],
+    "chain_id": "T05",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U040",
+    "question": "As of 2023-11-22, what was the maximum LTV cap on affordable housing loans?",
+    "qtype": "as_of_date",
+    "gold_answer": "90%",
+    "gold_circular": "MFCA/2022/DIR/266",
+    "gold_page": 1,
+    "as_of": "2023-11-22",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "85%",
+      "80%"
+    ],
+    "chain_id": "T05",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U041",
+    "question": "As of 2021-06-14, how many working days did an issuer get to close a credit card account?",
+    "qtype": "as_of_date",
+    "gold_answer": "15 working days",
+    "gold_circular": "MFCA/2020/DIR/163",
+    "gold_page": 2,
+    "as_of": "2021-06-14",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "7 working days",
+      "5 working days"
+    ],
+    "chain_id": "T06",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "U042",
+    "question": "As of 2024-03-25, what was the daily penalty for delayed credit card closure?",
+    "qtype": "as_of_date",
+    "gold_answer": "INR 500 per day",
+    "gold_circular": "MFCA/2022/DIR/279",
+    "gold_page": 1,
+    "as_of": "2024-03-25",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "INR 250 per day",
+      "INR 750 per day"
+    ],
+    "chain_id": "T06",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U043",
+    "question": "As of 2021-04-08, what was the maximum negligence compensation multiple for safe deposit lockers?",
+    "qtype": "as_of_date",
+    "gold_answer": "50 times",
+    "gold_circular": "MFCA/2019/DIR/175",
+    "gold_page": 1,
+    "as_of": "2021-04-08",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "100 times",
+      "120 times"
+    ],
+    "chain_id": "T07",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "U044",
+    "question": "As of 2024-07-19, how much advance notice was needed before breaking open a dormant locker?",
+    "qtype": "as_of_date",
+    "gold_answer": "90 days",
+    "gold_circular": "MFCA/2022/DIR/284",
+    "gold_page": 2,
+    "as_of": "2024-07-19",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "60 days",
+      "120 days"
+    ],
+    "chain_id": "T07",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "U045",
+    "question": "As of 2022-02-11, how many days did banks have to upload KYC records to the CKYC registry?",
+    "qtype": "as_of_date",
+    "gold_answer": "15 days",
+    "gold_circular": "MFCA/2020/DIR/181",
+    "gold_page": 1,
+    "as_of": "2022-02-11",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "10 days",
+      "5 days"
+    ],
+    "chain_id": "T08",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "U046",
+    "question": "As of 2024-09-30, what was the periodic KYC re-verification interval for high-risk customers?",
+    "qtype": "as_of_date",
+    "gold_answer": "18 months",
+    "gold_circular": "MFCA/2023/DIR/292",
+    "gold_page": 1,
+    "as_of": "2024-09-30",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "2 years",
+      "1 year"
+    ],
+    "chain_id": "T08",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "U047",
+    "question": "As of 2021-10-05, what was the Positive Pay threshold for cheques?",
+    "qtype": "as_of_date",
+    "gold_answer": "INR 5 lakh",
+    "gold_circular": "MFCA/2020/DIR/194",
+    "gold_page": 1,
+    "as_of": "2021-10-05",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "INR 2 lakh",
+      "INR 1 lakh"
+    ],
+    "chain_id": "T09",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "U048",
+    "question": "As of 2025-01-15, what was the local cheque clearing turnaround time?",
+    "qtype": "as_of_date",
+    "gold_answer": "T+1 day",
+    "gold_circular": "MFCA/2023/DIR/305",
+    "gold_page": 1,
+    "as_of": "2025-01-15",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "T+2 days",
+      "4 hours"
+    ],
+    "chain_id": "T09",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "U049",
+    "question": "As of 2021-05-20, what was the minimum Net Owned Fund required for an NBFC?",
+    "qtype": "as_of_date",
+    "gold_answer": "INR 2 crore",
+    "gold_circular": "MFCA/2019/DIR/199",
+    "gold_page": 1,
+    "as_of": "2021-05-20",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "INR 5 crore",
+      "INR 10 crore"
+    ],
+    "chain_id": "T10",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U050",
+    "question": "As of 2024-11-10, what was the maximum leverage ratio allowed for middle-layer NBFCs?",
+    "qtype": "as_of_date",
+    "gold_answer": "6 times",
+    "gold_circular": "MFCA/2022/DIR/309",
+    "gold_page": 1,
+    "as_of": "2024-11-10",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "7 times",
+      "5 times"
+    ],
+    "chain_id": "T10",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U051",
+    "question": "Under the latest gold loan circular, what did the maximum LTV cap change to from the previous circular?",
+    "qtype": "what_changed",
+    "gold_answer": "72%",
+    "gold_circular": "MFCA/2025/DIR/311",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "80%",
+    "stale_values": [
+      "75%",
+      "80%"
+    ],
+    "chain_id": "T01",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U052",
+    "question": "How did the bullet-repayment gold loan limit change in the latest 2025 update compared to the 2021 rule?",
+    "qtype": "what_changed",
+    "gold_answer": "INR 3 lakh",
+    "gold_circular": "MFCA/2025/DIR/311",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "INR 2 lakh",
+    "stale_values": [
+      "INR 1 lakh",
+      "INR 2 lakh"
+    ],
+    "chain_id": "T01",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U053",
+    "question": "What did the collateral-free education loan threshold increase to in the latest circular compared to before?",
+    "qtype": "what_changed",
+    "gold_answer": "INR 10 lakh",
+    "gold_circular": "MFCA/2025/DIR/329",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "INR 7.5 lakh",
+    "stale_values": [
+      "INR 4 lakh",
+      "INR 7.5 lakh"
+    ],
+    "chain_id": "T02",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "U054",
+    "question": "What is the revised post-course moratorium on education loans now, and what was it in the prior version?",
+    "qtype": "what_changed",
+    "gold_answer": "12 months",
+    "gold_circular": "MFCA/2025/DIR/329",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": "9 months",
+    "stale_values": [
+      "6 months",
+      "9 months"
+    ],
+    "chain_id": "T02",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "U055",
+    "question": "What did the small and marginal farmer lending sub-target move to in the 2025 circular from the earlier target?",
+    "qtype": "what_changed",
+    "gold_answer": "10.5%",
+    "gold_circular": "MFCA/2025/DIR/345",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "9.5%",
+    "stale_values": [
+      "8%",
+      "9.5%"
+    ],
+    "chain_id": "T03",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U056",
+    "question": "How did the agriculture interest subvention claim window change in the latest circular versus the previous one?",
+    "qtype": "what_changed",
+    "gold_answer": "30 days",
+    "gold_circular": "MFCA/2025/DIR/345",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": "60 days",
+    "stale_values": [
+      "45 days",
+      "60 days"
+    ],
+    "chain_id": "T03",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U057",
+    "question": "What did the bulk fixed deposit threshold change to in the 2026 circular compared to the 2023 rule?",
+    "qtype": "what_changed",
+    "gold_answer": "INR 5 crore",
+    "gold_circular": "MFCA/2026/DIR/362",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "INR 3 crore",
+    "stale_values": [
+      "INR 2 crore",
+      "INR 3 crore"
+    ],
+    "chain_id": "T04",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "U058",
+    "question": "What is the new cap on retail FD premature withdrawal penalties after the latest revision, replacing what rate?",
+    "qtype": "what_changed",
+    "gold_answer": "0.5%",
+    "gold_circular": "MFCA/2026/DIR/362",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "0.75%",
+    "stale_values": [
+      "1.0%",
+      "0.75%"
+    ],
+    "chain_id": "T04",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "U059",
+    "question": "What did the standard provisioning rate for teaser-rate housing loans change to in the latest circular from before?",
+    "qtype": "what_changed",
+    "gold_answer": "2.5%",
+    "gold_circular": "MFCA/2025/DIR/374",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "1.5%",
+    "stale_values": [
+      "2.0%",
+      "1.5%"
+    ],
+    "chain_id": "T05",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U060",
+    "question": "How did the mortgage property revaluation interval change in the 2025 housing circular compared to the 2022 rule?",
+    "qtype": "what_changed",
+    "gold_answer": "2 years",
+    "gold_circular": "MFCA/2025/DIR/374",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": "5 years",
+    "stale_values": [
+      "3 years",
+      "5 years"
+    ],
+    "chain_id": "T05",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U061",
+    "question": "What did the minimum credit card interest-free grace period change to in the 2025 update from the prior circular?",
+    "qtype": "what_changed",
+    "gold_answer": "21 days",
+    "gold_circular": "MFCA/2025/DIR/388",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "18 days",
+    "stale_values": [
+      "15 days",
+      "18 days"
+    ],
+    "chain_id": "T06",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "U062",
+    "question": "What is the revised daily penalty for late credit card closure, and what earlier amount did it replace?",
+    "qtype": "what_changed",
+    "gold_answer": "INR 750 per day",
+    "gold_circular": "MFCA/2025/DIR/388",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": "INR 500 per day",
+    "stale_values": [
+      "INR 250 per day",
+      "INR 500 per day"
+    ],
+    "chain_id": "T06",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "U063",
+    "question": "What did the bank negligence compensation multiple for lockers change to in the 2026 circular compared to 2022?",
+    "qtype": "what_changed",
+    "gold_answer": "120 times",
+    "gold_circular": "MFCA/2026/DIR/395",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "100 times",
+    "stale_values": [
+      "50 times",
+      "100 times"
+    ],
+    "chain_id": "T07",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "U064",
+    "question": "How did the maximum security deposit multiple for new lockers change in the latest update from the prior version?",
+    "qtype": "what_changed",
+    "gold_answer": "4 years rent",
+    "gold_circular": "MFCA/2026/DIR/395",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "3 years rent",
+    "stale_values": [
+      "2 years rent",
+      "3 years rent"
+    ],
+    "chain_id": "T07",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "U065",
+    "question": "What did the video-KYC concurrent audit window tighten to in the 2025 circular from the previous timeline?",
+    "qtype": "what_changed",
+    "gold_answer": "24 hours",
+    "gold_circular": "MFCA/2025/DIR/402",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": "3 days",
+    "stale_values": [
+      "7 days",
+      "3 days"
+    ],
+    "chain_id": "T08",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U066",
+    "question": "What is the new CKYC registry upload deadline after the latest revision, replacing what earlier deadline?",
+    "qtype": "what_changed",
+    "gold_answer": "5 days",
+    "gold_circular": "MFCA/2025/DIR/402",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": "10 days",
+    "stale_values": [
+      "15 days",
+      "10 days"
+    ],
+    "chain_id": "T08",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U067",
+    "question": "Under the 2026 cheque clearing amendment, what did the local clearing turnaround shorten to from before?",
+    "qtype": "what_changed",
+    "gold_answer": "4 hours",
+    "gold_circular": "MFCA/2026/DIR/415",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "T+1 day",
+    "stale_values": [
+      "T+2 days",
+      "T+1 day"
+    ],
+    "chain_id": "T09",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "U068",
+    "question": "What did the mandatory Positive Pay cheque threshold change to in the 2026 amendment compared to the 2023 rule?",
+    "qtype": "what_changed",
+    "gold_answer": "INR 1 lakh",
+    "gold_circular": "MFCA/2026/DIR/415",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "INR 2 lakh",
+    "stale_values": [
+      "INR 5 lakh",
+      "INR 2 lakh"
+    ],
+    "chain_id": "T09",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "U069",
+    "question": "Under the 2026 NBFC amendment, what did the minimum Net Owned Fund requirement rise to from the 2022 rule?",
+    "qtype": "what_changed",
+    "gold_answer": "INR 10 crore",
+    "gold_circular": "MFCA/2026/DIR/428",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "INR 5 crore",
+    "stale_values": [
+      "INR 2 crore",
+      "INR 5 crore"
+    ],
+    "chain_id": "T10",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "U070",
+    "question": "What did the middle-layer NBFC leverage ratio ceiling change to in the latest amendment compared to before?",
+    "qtype": "what_changed",
+    "gold_answer": "5 times",
+    "gold_circular": "MFCA/2026/DIR/428",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "6 times",
+    "stale_values": [
+      "7 times",
+      "6 times"
+    ],
+    "chain_id": "T10",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "U071",
+    "question": "आज के नियम के हिसाब से गोल्ड लोन पर अधिकतम LTV सीमा कितनी है?",
+    "qtype": "hindi",
+    "gold_answer": "72%",
+    "gold_circular": "MFCA/2025/DIR/311",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "75%",
+      "80%"
+    ],
+    "chain_id": "T01",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U072",
+    "question": "गिरवी रखे सोने की नीलामी से पहले ग्राहक को कम से कम कितने दिन का नोटिस देना जरूरी है?",
+    "qtype": "hindi",
+    "gold_answer": "30 days",
+    "gold_circular": "MFCA/2025/DIR/311",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "14 days",
+      "21 days"
+    ],
+    "chain_id": "T01",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U073",
+    "question": "बिना किसी गारंटी या कॉलेटरल के अधिकतम कितने रुपये तक का एजुकेशन लोन मिल सकता है?",
+    "qtype": "hindi",
+    "gold_answer": "INR 10 lakh",
+    "gold_circular": "MFCA/2025/DIR/329",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "INR 4 lakh",
+      "INR 7.5 lakh"
+    ],
+    "chain_id": "T02",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "U074",
+    "question": "पढ़ाई पूरी होने के बाद एजुकेशन लोन चुकाने के लिए अभी कितने महीने का मोरेटोरियम मिलता है?",
+    "qtype": "hindi",
+    "gold_answer": "12 months",
+    "gold_circular": "MFCA/2025/DIR/329",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "6 months",
+      "9 months"
+    ],
+    "chain_id": "T02",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "U075",
+    "question": "छोटे और सीमांत किसानों के लिए बैंकों का मौजूदा कृषि ऋण उप-लक्ष्य कितना प्रतिशत है?",
+    "qtype": "hindi",
+    "gold_answer": "10.5%",
+    "gold_circular": "MFCA/2025/DIR/345",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "8%",
+      "9.5%"
+    ],
+    "chain_id": "T03",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U076",
+    "question": "बिना जमीन गिरवी रखे किसान को अधिकतम कितने रुपये तक का फसल लोन दिया जा सकता है?",
+    "qtype": "hindi",
+    "gold_answer": "INR 2.5 lakh",
+    "gold_circular": "MFCA/2025/DIR/345",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "INR 1.6 lakh",
+      "INR 2 lakh"
+    ],
+    "chain_id": "T03",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U077",
+    "question": "कितनी राशि से ऊपर की फिक्स्ड डिपॉजिट को अब बल्क डिपॉजिट माना जाता है?",
+    "qtype": "hindi",
+    "gold_answer": "INR 5 crore",
+    "gold_circular": "MFCA/2026/DIR/362",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "INR 2 crore",
+      "INR 3 crore"
+    ],
+    "chain_id": "T04",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "U078",
+    "question": "रिटेल एफडी समय से पहले तुड़वाने पर बैंक अधिकतम कितनी पेनल्टी लगा सकता है?",
+    "qtype": "hindi",
+    "gold_answer": "0.5%",
+    "gold_circular": "MFCA/2026/DIR/362",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "1.0%",
+      "0.75%"
+    ],
+    "chain_id": "T04",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "U079",
+    "question": "अफोर्डेबल हाउसिंग लोन के लिए अभी अधिकतम LTV सीमा कितनी तय है?",
+    "qtype": "hindi",
+    "gold_answer": "80%",
+    "gold_circular": "MFCA/2025/DIR/374",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "85%",
+      "90%"
+    ],
+    "chain_id": "T05",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U080",
+    "question": "बकाया न होने पर क्रेडिट कार्ड बंद करने का अनुरोध कितने कार्यदिवसों में पूरा होना चाहिए?",
+    "qtype": "hindi",
+    "gold_answer": "5 working days",
+    "gold_circular": "MFCA/2025/DIR/388",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "15 working days",
+      "7 working days"
+    ],
+    "chain_id": "T06",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "U081",
+    "question": "बैंक की लापरवाही से लॉकर के सामान को नुकसान होने पर वार्षिक किराये का कितने गुना मुआवजा देना होगा?",
+    "qtype": "hindi",
+    "gold_answer": "120 times",
+    "gold_circular": "MFCA/2026/DIR/395",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "50 times",
+      "100 times"
+    ],
+    "chain_id": "T07",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "U082",
+    "question": "निष्क्रिय लॉकर को तोड़कर खोलने से पहले कितने दिन का पूर्व नोटिस देना अनिवार्य है?",
+    "qtype": "hindi",
+    "gold_answer": "120 days",
+    "gold_circular": "MFCA/2026/DIR/395",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "60 days",
+      "90 days"
+    ],
+    "chain_id": "T07",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "U083",
+    "question": "हाई-रिस्क ग्राहकों का केवाईसी अपडेट अभी कितने समय में कराना जरूरी है?",
+    "qtype": "hindi",
+    "gold_answer": "1 year",
+    "gold_circular": "MFCA/2025/DIR/402",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "2 years",
+      "18 months"
+    ],
+    "chain_id": "T08",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "U084",
+    "question": "अब कितनी राशि या उससे अधिक के चेक के लिए पॉजिटिव पे कन्फर्मेशन अनिवार्य है?",
+    "qtype": "hindi",
+    "gold_answer": "INR 1 lakh",
+    "gold_circular": "MFCA/2026/DIR/415",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "INR 5 lakh",
+      "INR 2 lakh"
+    ],
+    "chain_id": "T09",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "U085",
+    "question": "रजिस्टर्ड एनबीएफसी के लिए न्यूनतम नेट ओन्ड फंड की मौजूदा सीमा क्या है?",
+    "qtype": "hindi",
+    "gold_answer": "INR 10 crore",
+    "gold_circular": "MFCA/2026/DIR/428",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [
+      "INR 2 crore",
+      "INR 5 crore"
+    ],
+    "chain_id": "T10",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "U086",
+    "question": "What is the maximum annual interest rate a bank is permitted to charge on retail gold loans?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "T01",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "U087",
+    "question": "What is the maximum weight of gold coins per borrower that a branch may accept as collateral?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "T01",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "U088",
+    "question": "What is the maximum processing fee a bank can charge on an overseas education loan application?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "T02",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "U089",
+    "question": "What is the minimum entrance exam percentile required to qualify for a collateral-free student loan?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "T02",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "U090",
+    "question": "What is the ceiling on tractor loan repayment tenure under the priority sector agriculture scheme?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "T03",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "U091",
+    "question": "What extra interest rate percentage must banks offer senior citizens on 5-year fixed deposits?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "T04",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "U092",
+    "question": "What is the minimum lock-in period for tax-saver retail fixed deposits under MFCA rules?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "T04",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "U093",
+    "question": "What is the maximum debt-to-income ratio allowed when underwriting a salaried borrower's home loan?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "T05",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "U094",
+    "question": "What is the maximum foreign currency markup fee a credit card issuer can levy on overseas spends?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "T06",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "U095",
+    "question": "What is the minimum credit bureau score required to approve a retail credit card application?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "T06",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "U096",
+    "question": "What is the maximum annual rent a metro branch is permitted to charge for a large safe deposit locker?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "T07",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "U097",
+    "question": "What is the maximum monthly cash withdrawal limit on a basic savings account pending KYC updation?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "T08",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "U098",
+    "question": "What is the maximum service charge a bank can levy on a customer for an outward cheque bounce?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "T09",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "U099",
+    "question": "What is the maximum dividend payout ratio permitted for a middle-layer NBFC in a financial year?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "T10",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "U100",
+    "question": "What is the minimum liquidity buffer an NBFC must hold in government treasury bills?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "T10",
+    "degradation_tier": "clean"
+  }
+]

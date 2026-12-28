@@ -1,0 +1,1902 @@
+[
+  {
+    "question_id": "Q001_current",
+    "question": "What is the priority sector micro-enterprise lending cap per borrower?",
+    "qtype": "current",
+    "gold_answer": "INR 40 lakh",
+    "gold_circular": "MFCA/2025/CIR/003",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "INR 25 lakh",
+    "stale_values": [
+      "INR 15 lakh",
+      "INR 25 lakh"
+    ],
+    "chain_id": "chain_01_micro_lending",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "Q002_current",
+    "question": "What is the mandatory micro-enterprise sub-target allocation ratio?",
+    "qtype": "current",
+    "gold_answer": "10.0%",
+    "gold_circular": "MFCA/2025/CIR/003",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "8.5%",
+    "stale_values": [
+      "7.5%",
+      "8.5%"
+    ],
+    "chain_id": "chain_01_micro_lending",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "Q003_current",
+    "question": "What is the collateral margin for Tier 2 micro-enterprise loans?",
+    "qtype": "current",
+    "gold_answer": "15%",
+    "gold_circular": "MFCA/2025/CIR/003",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": "12%",
+    "stale_values": [
+      "10%",
+      "12%"
+    ],
+    "chain_id": "chain_01_micro_lending",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "Q004_as_of",
+    "question": "As of 2022-04-27, what is the priority sector micro-enterprise lending cap per borrower?",
+    "qtype": "as_of_date",
+    "gold_answer": "INR 15 lakh",
+    "gold_circular": "MFCA/2021/CIR/001",
+    "gold_page": 1,
+    "as_of": "2022-04-27",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "INR 25 lakh",
+      "INR 40 lakh"
+    ],
+    "chain_id": "chain_01_micro_lending",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "Q005_as_of",
+    "question": "As of 2024-03-24, what is the collateral margin for Tier 2 micro-enterprise loans?",
+    "qtype": "as_of_date",
+    "gold_answer": "12%",
+    "gold_circular": "MFCA/2023/CIR/002",
+    "gold_page": 2,
+    "as_of": "2024-03-24",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "10%",
+      "15%"
+    ],
+    "chain_id": "chain_01_micro_lending",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q006_changed",
+    "question": "What changed for the priority sector micro-enterprise lending cap in the latest circular?",
+    "qtype": "what_changed",
+    "gold_answer": "INR 40 lakh",
+    "gold_circular": "MFCA/2025/CIR/003",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "INR 25 lakh",
+    "stale_values": [
+      "INR 15 lakh",
+      "INR 25 lakh"
+    ],
+    "chain_id": "chain_01_micro_lending",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "Q007_changed",
+    "question": "What changed for Tier 2 in the micro-enterprise collateral margin schedule?",
+    "qtype": "what_changed",
+    "gold_answer": "15%",
+    "gold_circular": "MFCA/2025/CIR/003",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": "12%",
+    "stale_values": [
+      "10%",
+      "12%"
+    ],
+    "chain_id": "chain_01_micro_lending",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "Q008_current",
+    "question": "What is the digital wallet per-transaction limit for full-KYC accounts?",
+    "qtype": "current",
+    "gold_answer": "INR 75,000",
+    "gold_circular": "MFCA/2025/CIR/007",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "INR 50,000",
+    "stale_values": [
+      "INR 20,000",
+      "INR 35,000",
+      "INR 50,000"
+    ],
+    "chain_id": "chain_02_digital_wallet",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q009_current",
+    "question": "What is the digital wallet monthly aggregate limit?",
+    "qtype": "current",
+    "gold_answer": "INR 4,00,000",
+    "gold_circular": "MFCA/2025/CIR/007",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "INR 2,50,000",
+    "stale_values": [
+      "INR 1,00,000",
+      "INR 1,50,000",
+      "INR 2,50,000"
+    ],
+    "chain_id": "chain_02_digital_wallet",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q010_current",
+    "question": "What is the maximum balance for Tier 2 digital wallet accounts?",
+    "qtype": "current",
+    "gold_answer": "INR 2,00,000",
+    "gold_circular": "MFCA/2025/CIR/007",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": "INR 1,25,000",
+    "stale_values": [
+      "INR 50,000",
+      "INR 75,000",
+      "INR 1,25,000"
+    ],
+    "chain_id": "chain_02_digital_wallet",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q011_as_of",
+    "question": "As of 2022-01-21, what is the digital wallet per-transaction limit for full-KYC accounts?",
+    "qtype": "as_of_date",
+    "gold_answer": "INR 20,000",
+    "gold_circular": "MFCA/2021/CIR/004",
+    "gold_page": 1,
+    "as_of": "2022-01-21",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "INR 35,000",
+      "INR 50,000",
+      "INR 75,000"
+    ],
+    "chain_id": "chain_02_digital_wallet",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q012_as_of",
+    "question": "As of 2023-06-16, what is the maximum balance for Tier 2 digital wallet accounts?",
+    "qtype": "as_of_date",
+    "gold_answer": "INR 75,000",
+    "gold_circular": "MFCA/2022/CIR/005",
+    "gold_page": 2,
+    "as_of": "2023-06-16",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "INR 50,000",
+      "INR 1,25,000",
+      "INR 2,00,000"
+    ],
+    "chain_id": "chain_02_digital_wallet",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q013_changed",
+    "question": "What changed for the digital wallet per-transaction limit in the latest circular?",
+    "qtype": "what_changed",
+    "gold_answer": "INR 75,000",
+    "gold_circular": "MFCA/2025/CIR/007",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "INR 50,000",
+    "stale_values": [
+      "INR 20,000",
+      "INR 35,000",
+      "INR 50,000"
+    ],
+    "chain_id": "chain_02_digital_wallet",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q014_changed",
+    "question": "What changed for Tier 2 in the digital wallet balance ceiling schedule?",
+    "qtype": "what_changed",
+    "gold_answer": "INR 2,00,000",
+    "gold_circular": "MFCA/2025/CIR/007",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": "INR 1,25,000",
+    "stale_values": [
+      "INR 50,000",
+      "INR 75,000",
+      "INR 1,25,000"
+    ],
+    "chain_id": "chain_02_digital_wallet",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q015_current",
+    "question": "What is the minimum short-term liquidity coverage ratio (LCR)?",
+    "qtype": "current",
+    "gold_answer": "110%",
+    "gold_circular": "MFCA/2025/CIR/010",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "100%",
+    "stale_values": [
+      "90%",
+      "100%"
+    ],
+    "chain_id": "chain_03_liquidity_lcr",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q016_current",
+    "question": "What is the high-quality liquid asset buffer floor?",
+    "qtype": "current",
+    "gold_answer": "22%",
+    "gold_circular": "MFCA/2025/CIR/010",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "18%",
+    "stale_values": [
+      "15%",
+      "18%"
+    ],
+    "chain_id": "chain_03_liquidity_lcr",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q017_current",
+    "question": "What is the liquidity run-off factor for Slab B uninsured digital deposits?",
+    "qtype": "current",
+    "gold_answer": "20%",
+    "gold_circular": "MFCA/2025/CIR/010",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": "15%",
+    "stale_values": [
+      "12%",
+      "15%"
+    ],
+    "chain_id": "chain_03_liquidity_lcr",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q018_as_of",
+    "question": "As of 2022-04-08, what is the minimum short-term liquidity coverage ratio (LCR)?",
+    "qtype": "as_of_date",
+    "gold_answer": "90%",
+    "gold_circular": "MFCA/2021/CIR/008",
+    "gold_page": 1,
+    "as_of": "2022-04-08",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "100%",
+      "110%"
+    ],
+    "chain_id": "chain_03_liquidity_lcr",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "Q019_as_of",
+    "question": "As of 2024-01-13, what is the liquidity run-off factor for Slab B uninsured digital deposits?",
+    "qtype": "as_of_date",
+    "gold_answer": "15%",
+    "gold_circular": "MFCA/2023/CIR/009",
+    "gold_page": 2,
+    "as_of": "2024-01-13",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "12%",
+      "20%"
+    ],
+    "chain_id": "chain_03_liquidity_lcr",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "Q020_changed",
+    "question": "What changed for the minimum liquidity coverage ratio (lcr) in the latest circular?",
+    "qtype": "what_changed",
+    "gold_answer": "110%",
+    "gold_circular": "MFCA/2025/CIR/010",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "100%",
+    "stale_values": [
+      "90%",
+      "100%"
+    ],
+    "chain_id": "chain_03_liquidity_lcr",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q021_changed",
+    "question": "What changed for Slab B in the liquidity run-off factor schedule?",
+    "qtype": "what_changed",
+    "gold_answer": "20%",
+    "gold_circular": "MFCA/2025/CIR/010",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": "15%",
+    "stale_values": [
+      "12%",
+      "15%"
+    ],
+    "chain_id": "chain_03_liquidity_lcr",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q022_current",
+    "question": "What is the grace window for late regulatory filing?",
+    "qtype": "current",
+    "gold_answer": "2 days",
+    "gold_circular": "MFCA/2024/CIR/013",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "3 days",
+    "stale_values": [
+      "5 days",
+      "3 days"
+    ],
+    "chain_id": "chain_04_filing_penalty",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q023_current",
+    "question": "What is the repeat late filing escalation surcharge?",
+    "qtype": "current",
+    "gold_answer": "20%",
+    "gold_circular": "MFCA/2024/CIR/013",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "15%",
+    "stale_values": [
+      "10%",
+      "15%"
+    ],
+    "chain_id": "chain_04_filing_penalty",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q024_current",
+    "question": "What is the daily late filing penalty for Slab B overdue returns?",
+    "qtype": "current",
+    "gold_answer": "INR 7,500",
+    "gold_circular": "MFCA/2024/CIR/013",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": "INR 4,500",
+    "stale_values": [
+      "INR 2,500",
+      "INR 4,500"
+    ],
+    "chain_id": "chain_04_filing_penalty",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q025_as_of",
+    "question": "As of 2022-06-03, what is the grace window for late regulatory filing?",
+    "qtype": "as_of_date",
+    "gold_answer": "5 days",
+    "gold_circular": "MFCA/2021/CIR/011",
+    "gold_page": 1,
+    "as_of": "2022-06-03",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "3 days",
+      "2 days"
+    ],
+    "chain_id": "chain_04_filing_penalty",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "Q026_as_of",
+    "question": "As of 2024-01-24, what is the daily late filing penalty for Slab B overdue returns?",
+    "qtype": "as_of_date",
+    "gold_answer": "INR 4,500",
+    "gold_circular": "MFCA/2023/CIR/012",
+    "gold_page": 2,
+    "as_of": "2024-01-24",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "INR 2,500",
+      "INR 7,500"
+    ],
+    "chain_id": "chain_04_filing_penalty",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q027_changed",
+    "question": "What changed for the standard late regulatory filing grace window in the latest circular?",
+    "qtype": "what_changed",
+    "gold_answer": "2 days",
+    "gold_circular": "MFCA/2024/CIR/013",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "3 days",
+    "stale_values": [
+      "5 days",
+      "3 days"
+    ],
+    "chain_id": "chain_04_filing_penalty",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q028_changed",
+    "question": "What changed for Slab B in the late filing daily penalty schedule?",
+    "qtype": "what_changed",
+    "gold_answer": "INR 7,500",
+    "gold_circular": "MFCA/2024/CIR/013",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": "INR 4,500",
+    "stale_values": [
+      "INR 2,500",
+      "INR 4,500"
+    ],
+    "chain_id": "chain_04_filing_penalty",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q029_current",
+    "question": "What is the rural branch overnight cash retention limit?",
+    "qtype": "current",
+    "gold_answer": "INR 24 lakh",
+    "gold_circular": "MFCA/2025/CIR/017",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "INR 18 lakh",
+    "stale_values": [
+      "INR 8 lakh",
+      "INR 12 lakh",
+      "INR 18 lakh"
+    ],
+    "chain_id": "chain_05_rural_cash",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q030_current",
+    "question": "What is the rural branch vault insurance minimum coverage?",
+    "qtype": "current",
+    "gold_answer": "INR 35 lakh",
+    "gold_circular": "MFCA/2025/CIR/017",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "INR 25 lakh",
+    "stale_values": [
+      "INR 12 lakh",
+      "INR 18 lakh",
+      "INR 25 lakh"
+    ],
+    "chain_id": "chain_05_rural_cash",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q031_current",
+    "question": "What is the cash transit ceiling for Tier 2 standard rural branches?",
+    "qtype": "current",
+    "gold_answer": "INR 30 lakh",
+    "gold_circular": "MFCA/2025/CIR/017",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": "INR 22 lakh",
+    "stale_values": [
+      "INR 10 lakh",
+      "INR 15 lakh",
+      "INR 22 lakh"
+    ],
+    "chain_id": "chain_05_rural_cash",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q032_as_of",
+    "question": "As of 2022-04-16, what is the rural branch overnight cash retention limit?",
+    "qtype": "as_of_date",
+    "gold_answer": "INR 8 lakh",
+    "gold_circular": "MFCA/2021/CIR/014",
+    "gold_page": 1,
+    "as_of": "2022-04-16",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "INR 12 lakh",
+      "INR 18 lakh",
+      "INR 24 lakh"
+    ],
+    "chain_id": "chain_05_rural_cash",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q033_as_of",
+    "question": "As of 2023-08-13, what is the cash transit ceiling for Tier 2 standard rural branches?",
+    "qtype": "as_of_date",
+    "gold_answer": "INR 15 lakh",
+    "gold_circular": "MFCA/2022/CIR/015",
+    "gold_page": 2,
+    "as_of": "2023-08-13",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "INR 10 lakh",
+      "INR 22 lakh",
+      "INR 30 lakh"
+    ],
+    "chain_id": "chain_05_rural_cash",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q034_changed",
+    "question": "What changed for the rural branch overnight cash retention limit in the latest circular?",
+    "qtype": "what_changed",
+    "gold_answer": "INR 24 lakh",
+    "gold_circular": "MFCA/2025/CIR/017",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "INR 18 lakh",
+    "stale_values": [
+      "INR 8 lakh",
+      "INR 12 lakh",
+      "INR 18 lakh"
+    ],
+    "chain_id": "chain_05_rural_cash",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q035_changed",
+    "question": "What changed for Tier 2 in the rural branch cash transit ceiling table?",
+    "qtype": "what_changed",
+    "gold_answer": "INR 30 lakh",
+    "gold_circular": "MFCA/2025/CIR/017",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": "INR 22 lakh",
+    "stale_values": [
+      "INR 10 lakh",
+      "INR 15 lakh",
+      "INR 22 lakh"
+    ],
+    "chain_id": "chain_05_rural_cash",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q036_current",
+    "question": "What is the baseline risk weight for unsecured consumer credit?",
+    "qtype": "current",
+    "gold_answer": "135%",
+    "gold_circular": "MFCA/2025/CIR/020",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "120%",
+    "stale_values": [
+      "100%",
+      "120%"
+    ],
+    "chain_id": "chain_06_consumer_risk",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q037_current",
+    "question": "What is the risk weight for personal credit card receivables?",
+    "qtype": "current",
+    "gold_answer": "150%",
+    "gold_circular": "MFCA/2025/CIR/020",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "135%",
+    "stale_values": [
+      "115%",
+      "135%"
+    ],
+    "chain_id": "chain_06_consumer_risk",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q038_current",
+    "question": "What is the unsecured consumer credit risk weight for Band 2 borrowers?",
+    "qtype": "current",
+    "gold_answer": "145%",
+    "gold_circular": "MFCA/2025/CIR/020",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": "130%",
+    "stale_values": [
+      "110%",
+      "130%"
+    ],
+    "chain_id": "chain_06_consumer_risk",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q039_as_of",
+    "question": "As of 2022-09-02, what is the baseline risk weight for unsecured consumer credit?",
+    "qtype": "as_of_date",
+    "gold_answer": "100%",
+    "gold_circular": "MFCA/2021/CIR/018",
+    "gold_page": 1,
+    "as_of": "2022-09-02",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "120%",
+      "135%"
+    ],
+    "chain_id": "chain_06_consumer_risk",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "Q040_as_of",
+    "question": "As of 2024-05-17, what is the unsecured consumer credit risk weight for Band 2 borrowers?",
+    "qtype": "as_of_date",
+    "gold_answer": "130%",
+    "gold_circular": "MFCA/2023/CIR/019",
+    "gold_page": 2,
+    "as_of": "2024-05-17",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "110%",
+      "145%"
+    ],
+    "chain_id": "chain_06_consumer_risk",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q041_changed",
+    "question": "What changed for the baseline unsecured consumer credit risk weight in the latest circular?",
+    "qtype": "what_changed",
+    "gold_answer": "135%",
+    "gold_circular": "MFCA/2025/CIR/020",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "120%",
+    "stale_values": [
+      "100%",
+      "120%"
+    ],
+    "chain_id": "chain_06_consumer_risk",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q042_changed",
+    "question": "What changed for Band 2 in the unsecured consumer credit risk weight bands?",
+    "qtype": "what_changed",
+    "gold_answer": "145%",
+    "gold_circular": "MFCA/2025/CIR/020",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": "130%",
+    "stale_values": [
+      "110%",
+      "130%"
+    ],
+    "chain_id": "chain_06_consumer_risk",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q043_current",
+    "question": "What is the customer grievance redressal turnaround window?",
+    "qtype": "current",
+    "gold_answer": "7 days",
+    "gold_circular": "MFCA/2024/CIR/023",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "10 days",
+    "stale_values": [
+      "15 days",
+      "10 days"
+    ],
+    "chain_id": "chain_07_grievance_sla",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q044_current",
+    "question": "What is the delayed grievance compensation per day?",
+    "qtype": "current",
+    "gold_answer": "INR 250",
+    "gold_circular": "MFCA/2024/CIR/023",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "INR 150",
+    "stale_values": [
+      "INR 100",
+      "INR 150"
+    ],
+    "chain_id": "chain_07_grievance_sla",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q045_current",
+    "question": "What is the resolution window for Tier 2 failed settlement grievance disputes?",
+    "qtype": "current",
+    "gold_answer": "5 days",
+    "gold_circular": "MFCA/2024/CIR/023",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": "7 days",
+    "stale_values": [
+      "10 days",
+      "7 days"
+    ],
+    "chain_id": "chain_07_grievance_sla",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q046_as_of",
+    "question": "As of 2022-08-21, what is the customer grievance redressal turnaround window?",
+    "qtype": "as_of_date",
+    "gold_answer": "15 days",
+    "gold_circular": "MFCA/2021/CIR/021",
+    "gold_page": 1,
+    "as_of": "2022-08-21",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "10 days",
+      "7 days"
+    ],
+    "chain_id": "chain_07_grievance_sla",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q047_as_of",
+    "question": "As of 2024-03-06, what is the resolution window for Tier 2 failed settlement grievance disputes?",
+    "qtype": "as_of_date",
+    "gold_answer": "7 days",
+    "gold_circular": "MFCA/2023/CIR/022",
+    "gold_page": 2,
+    "as_of": "2024-03-06",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "10 days",
+      "5 days"
+    ],
+    "chain_id": "chain_07_grievance_sla",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q048_changed",
+    "question": "What changed for the customer grievance redressal turnaround window in the latest circular?",
+    "qtype": "what_changed",
+    "gold_answer": "7 days",
+    "gold_circular": "MFCA/2024/CIR/023",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "10 days",
+    "stale_values": [
+      "15 days",
+      "10 days"
+    ],
+    "chain_id": "chain_07_grievance_sla",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q049_changed",
+    "question": "What changed for Tier 2 in the grievance escalation sla table?",
+    "qtype": "what_changed",
+    "gold_answer": "5 days",
+    "gold_circular": "MFCA/2024/CIR/023",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": "7 days",
+    "stale_values": [
+      "10 days",
+      "7 days"
+    ],
+    "chain_id": "chain_07_grievance_sla",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q050_current",
+    "question": "What is the mandatory merchant QR settlement window?",
+    "qtype": "current",
+    "gold_answer": "T+0 days",
+    "gold_circular": "MFCA/2025/CIR/027",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "T+1 days",
+    "stale_values": [
+      "T+3 days",
+      "T+2 days",
+      "T+1 days"
+    ],
+    "chain_id": "chain_08_merchant_qr",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q051_current",
+    "question": "What is the merchant QR interchange fee cap?",
+    "qtype": "current",
+    "gold_answer": "0.35%",
+    "gold_circular": "MFCA/2025/CIR/027",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "0.50%",
+    "stale_values": [
+      "0.90%",
+      "0.70%",
+      "0.50%"
+    ],
+    "chain_id": "chain_08_merchant_qr",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q052_current",
+    "question": "What is the merchant QR interchange fee for Slab B transactions?",
+    "qtype": "current",
+    "gold_answer": "0.25%",
+    "gold_circular": "MFCA/2025/CIR/027",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": "0.35%",
+    "stale_values": [
+      "0.55%",
+      "0.45%",
+      "0.35%"
+    ],
+    "chain_id": "chain_08_merchant_qr",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q053_as_of",
+    "question": "As of 2022-05-12, what is the mandatory merchant QR settlement window?",
+    "qtype": "as_of_date",
+    "gold_answer": "T+3 days",
+    "gold_circular": "MFCA/2021/CIR/024",
+    "gold_page": 1,
+    "as_of": "2022-05-12",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "T+2 days",
+      "T+1 days",
+      "T+0 days"
+    ],
+    "chain_id": "chain_08_merchant_qr",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q054_as_of",
+    "question": "As of 2023-06-17, what is the merchant QR interchange fee for Slab B transactions?",
+    "qtype": "as_of_date",
+    "gold_answer": "0.45%",
+    "gold_circular": "MFCA/2022/CIR/025",
+    "gold_page": 2,
+    "as_of": "2023-06-17",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "0.55%",
+      "0.35%",
+      "0.25%"
+    ],
+    "chain_id": "chain_08_merchant_qr",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q055_changed",
+    "question": "What changed for the merchant qr settlement window in the latest circular?",
+    "qtype": "what_changed",
+    "gold_answer": "T+0 days",
+    "gold_circular": "MFCA/2025/CIR/027",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "T+1 days",
+    "stale_values": [
+      "T+3 days",
+      "T+2 days",
+      "T+1 days"
+    ],
+    "chain_id": "chain_08_merchant_qr",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q056_changed",
+    "question": "What changed for Slab B in the merchant qr interchange slab schedule?",
+    "qtype": "what_changed",
+    "gold_answer": "0.25%",
+    "gold_circular": "MFCA/2025/CIR/027",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": "0.35%",
+    "stale_values": [
+      "0.55%",
+      "0.45%",
+      "0.35%"
+    ],
+    "chain_id": "chain_08_merchant_qr",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q057_current",
+    "question": "What is the green bond minimum verified project allocation ratio?",
+    "qtype": "current",
+    "gold_answer": "88%",
+    "gold_circular": "MFCA/2025/CIR/030",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "80%",
+    "stale_values": [
+      "70%",
+      "80%"
+    ],
+    "chain_id": "chain_09_green_bond",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q058_current",
+    "question": "What is the required green bond impact audit frequency?",
+    "qtype": "current",
+    "gold_answer": "6 months",
+    "gold_circular": "MFCA/2025/CIR/030",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "9 months",
+    "stale_values": [
+      "12 months",
+      "9 months"
+    ],
+    "chain_id": "chain_09_green_bond",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q059_current",
+    "question": "What is the minimum green share for Band 2 large corporate green bond issuers?",
+    "qtype": "current",
+    "gold_answer": "90%",
+    "gold_circular": "MFCA/2025/CIR/030",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": "82%",
+    "stale_values": [
+      "72%",
+      "82%"
+    ],
+    "chain_id": "chain_09_green_bond",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q060_as_of",
+    "question": "As of 2022-11-05, what is the green bond minimum verified project allocation ratio?",
+    "qtype": "as_of_date",
+    "gold_answer": "70%",
+    "gold_circular": "MFCA/2022/CIR/028",
+    "gold_page": 1,
+    "as_of": "2022-11-05",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "80%",
+      "88%"
+    ],
+    "chain_id": "chain_09_green_bond",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q061_as_of",
+    "question": "As of 2024-06-17, what is the minimum green share for Band 2 large corporate green bond issuers?",
+    "qtype": "as_of_date",
+    "gold_answer": "82%",
+    "gold_circular": "MFCA/2023/CIR/029",
+    "gold_page": 2,
+    "as_of": "2024-06-17",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "72%",
+      "90%"
+    ],
+    "chain_id": "chain_09_green_bond",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "Q062_changed",
+    "question": "What changed for the green bond minimum verified project allocation in the latest circular?",
+    "qtype": "what_changed",
+    "gold_answer": "88%",
+    "gold_circular": "MFCA/2025/CIR/030",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "80%",
+    "stale_values": [
+      "70%",
+      "80%"
+    ],
+    "chain_id": "chain_09_green_bond",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q063_changed",
+    "question": "What changed for Band 2 in the green bond sectoral minimum allocation table?",
+    "qtype": "what_changed",
+    "gold_answer": "90%",
+    "gold_circular": "MFCA/2025/CIR/030",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": "82%",
+    "stale_values": [
+      "72%",
+      "82%"
+    ],
+    "chain_id": "chain_09_green_bond",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q064_current",
+    "question": "What is the cross-border personal remittance annual ceiling per remitter?",
+    "qtype": "current",
+    "gold_answer": "USD 225,000",
+    "gold_circular": "MFCA/2025/CIR/033",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "USD 175,000",
+    "stale_values": [
+      "USD 120,000",
+      "USD 175,000"
+    ],
+    "chain_id": "chain_10_remittance",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q065_current",
+    "question": "What is the cross-border remittance per-transfer cap?",
+    "qtype": "current",
+    "gold_answer": "USD 45,000",
+    "gold_circular": "MFCA/2025/CIR/033",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "USD 30,000",
+    "stale_values": [
+      "USD 20,000",
+      "USD 30,000"
+    ],
+    "chain_id": "chain_10_remittance",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q066_current",
+    "question": "What is the single-transfer cap for Tier 2 overseas education remittance?",
+    "qtype": "current",
+    "gold_answer": "USD 75,000",
+    "gold_circular": "MFCA/2025/CIR/033",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": "USD 55,000",
+    "stale_values": [
+      "USD 40,000",
+      "USD 55,000"
+    ],
+    "chain_id": "chain_10_remittance",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q067_as_of",
+    "question": "As of 2022-04-15, what is the cross-border personal remittance annual ceiling per remitter?",
+    "qtype": "as_of_date",
+    "gold_answer": "USD 120,000",
+    "gold_circular": "MFCA/2021/CIR/031",
+    "gold_page": 1,
+    "as_of": "2022-04-15",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "USD 175,000",
+      "USD 225,000"
+    ],
+    "chain_id": "chain_10_remittance",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q068_as_of",
+    "question": "As of 2024-02-17, what is the single-transfer cap for Tier 2 overseas education remittance?",
+    "qtype": "as_of_date",
+    "gold_answer": "USD 55,000",
+    "gold_circular": "MFCA/2023/CIR/032",
+    "gold_page": 2,
+    "as_of": "2024-02-17",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "USD 40,000",
+      "USD 75,000"
+    ],
+    "chain_id": "chain_10_remittance",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q069_changed",
+    "question": "What changed for the cross-border personal remittance annual ceiling in the latest circular?",
+    "qtype": "what_changed",
+    "gold_answer": "USD 225,000",
+    "gold_circular": "MFCA/2025/CIR/033",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "USD 175,000",
+    "stale_values": [
+      "USD 120,000",
+      "USD 175,000"
+    ],
+    "chain_id": "chain_10_remittance",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q070_changed",
+    "question": "What changed for Tier 2 in the cross-border remittance reporting thresholds?",
+    "qtype": "what_changed",
+    "gold_answer": "USD 75,000",
+    "gold_circular": "MFCA/2025/CIR/033",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": "USD 55,000",
+    "stale_values": [
+      "USD 40,000",
+      "USD 55,000"
+    ],
+    "chain_id": "chain_10_remittance",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q071_current",
+    "question": "What is the co-lending originator minimum risk retention ratio?",
+    "qtype": "current",
+    "gold_answer": "30%",
+    "gold_circular": "MFCA/2025/CIR/037",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "25%",
+    "stale_values": [
+      "15%",
+      "20%",
+      "25%"
+    ],
+    "chain_id": "chain_11_colending",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q072_current",
+    "question": "What is the co-lending escrow reconciliation window?",
+    "qtype": "current",
+    "gold_answer": "1 days",
+    "gold_circular": "MFCA/2025/CIR/037",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "2 days",
+    "stale_values": [
+      "5 days",
+      "3 days",
+      "2 days"
+    ],
+    "chain_id": "chain_11_colending",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q073_current",
+    "question": "What is the co-lending minimum retention for Slab B working capital lines?",
+    "qtype": "current",
+    "gold_answer": "32%",
+    "gold_circular": "MFCA/2025/CIR/037",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": "28%",
+    "stale_values": [
+      "18%",
+      "22%",
+      "28%"
+    ],
+    "chain_id": "chain_11_colending",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q074_as_of",
+    "question": "As of 2022-02-05, what is the co-lending originator minimum risk retention ratio?",
+    "qtype": "as_of_date",
+    "gold_answer": "15%",
+    "gold_circular": "MFCA/2021/CIR/034",
+    "gold_page": 1,
+    "as_of": "2022-02-05",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "20%",
+      "25%",
+      "30%"
+    ],
+    "chain_id": "chain_11_colending",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q075_as_of",
+    "question": "As of 2023-07-21, what is the co-lending minimum retention for Slab B working capital lines?",
+    "qtype": "as_of_date",
+    "gold_answer": "22%",
+    "gold_circular": "MFCA/2022/CIR/035",
+    "gold_page": 2,
+    "as_of": "2023-07-21",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "18%",
+      "28%",
+      "32%"
+    ],
+    "chain_id": "chain_11_colending",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q076_changed",
+    "question": "What changed for the co-lending originator minimum risk retention ratio in the latest circular?",
+    "qtype": "what_changed",
+    "gold_answer": "30%",
+    "gold_circular": "MFCA/2025/CIR/037",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "25%",
+    "stale_values": [
+      "15%",
+      "20%",
+      "25%"
+    ],
+    "chain_id": "chain_11_colending",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q077_changed",
+    "question": "What changed for Slab B in the co-lending partner retention schedule?",
+    "qtype": "what_changed",
+    "gold_answer": "32%",
+    "gold_circular": "MFCA/2025/CIR/037",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": "28%",
+    "stale_values": [
+      "18%",
+      "22%",
+      "28%"
+    ],
+    "chain_id": "chain_11_colending",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q078_current",
+    "question": "What is the mandatory cyber incident reporting window to MFCA?",
+    "qtype": "current",
+    "gold_answer": "3 hours",
+    "gold_circular": "MFCA/2025/CIR/040",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "6 hours",
+    "stale_values": [
+      "12 hours",
+      "6 hours"
+    ],
+    "chain_id": "chain_12_cyber_incident",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "Q079_current",
+    "question": "What is the cyber incident forensic root-cause filing deadline?",
+    "qtype": "current",
+    "gold_answer": "5 days",
+    "gold_circular": "MFCA/2025/CIR/040",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "10 days",
+    "stale_values": [
+      "14 days",
+      "10 days"
+    ],
+    "chain_id": "chain_12_cyber_incident",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "Q080_current",
+    "question": "What is the board notification window for Tier 2 core payment cyber outages?",
+    "qtype": "current",
+    "gold_answer": "6 hours",
+    "gold_circular": "MFCA/2025/CIR/040",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": "12 hours",
+    "stale_values": [
+      "24 hours",
+      "12 hours"
+    ],
+    "chain_id": "chain_12_cyber_incident",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "Q081_as_of",
+    "question": "As of 2022-12-08, what is the mandatory cyber incident reporting window to MFCA?",
+    "qtype": "as_of_date",
+    "gold_answer": "12 hours",
+    "gold_circular": "MFCA/2022/CIR/038",
+    "gold_page": 1,
+    "as_of": "2022-12-08",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "6 hours",
+      "3 hours"
+    ],
+    "chain_id": "chain_12_cyber_incident",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q082_as_of",
+    "question": "As of 2024-06-15, what is the board notification window for Tier 2 core payment cyber outages?",
+    "qtype": "as_of_date",
+    "gold_answer": "12 hours",
+    "gold_circular": "MFCA/2023/CIR/039",
+    "gold_page": 2,
+    "as_of": "2024-06-15",
+    "gold_replaced_value": null,
+    "stale_values": [
+      "24 hours",
+      "6 hours"
+    ],
+    "chain_id": "chain_12_cyber_incident",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q083_changed",
+    "question": "What changed for the mandatory cyber incident reporting window in the latest circular?",
+    "qtype": "what_changed",
+    "gold_answer": "3 hours",
+    "gold_circular": "MFCA/2025/CIR/040",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "6 hours",
+    "stale_values": [
+      "12 hours",
+      "6 hours"
+    ],
+    "chain_id": "chain_12_cyber_incident",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "Q084_changed",
+    "question": "What changed for Tier 2 in the cyber incident board notification schedule?",
+    "qtype": "what_changed",
+    "gold_answer": "6 hours",
+    "gold_circular": "MFCA/2025/CIR/040",
+    "gold_page": 2,
+    "as_of": null,
+    "gold_replaced_value": "12 hours",
+    "stale_values": [
+      "24 hours",
+      "12 hours"
+    ],
+    "chain_id": "chain_12_cyber_incident",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "Q085_not_found",
+    "question": "What is the MFCA capital adequacy requirement for cryptocurrency staking custodians?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "none",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q086_not_found",
+    "question": "What is the minimum maritime hull reinsurance retention ratio under MFCA rules?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "none",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q087_not_found",
+    "question": "What is the MFCA aviation fuel derivative hedging margin ceiling?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "none",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q088_not_found",
+    "question": "What is the sovereign gold bond early redemption lock-in period under MFCA?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "none",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q089_not_found",
+    "question": "What is the agricultural warehouse receipt collateral haircut prescribed by MFCA?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "none",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q090_not_found",
+    "question": "What is the MFCA statutory limit on offshore satellite spectrum leasing loans?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "none",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q091_not_found",
+    "question": "What is the maximum solar panel tariff securitization tenor permitted by MFCA?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "none",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q092_not_found",
+    "question": "What is the MFCA minimum reserve requirement for municipal water utility bonds?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "none",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q093_not_found",
+    "question": "What is the prescribed MFCA fee cap for biometric passport verification kiosks?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "none",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q094_not_found",
+    "question": "What is the MFCA mandatory downtime ceiling for railway freight clearinghouses?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "none",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q095_not_found",
+    "question": "What is the MFCA carbon credit spot auction settlement fee for steel producers?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "none",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q096_not_found",
+    "question": "What is the minimum MFCA solvency margin for pet health micro-insurance pools?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "none",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q097_not_found",
+    "question": "What is the MFCA maximum leverage ratio for residential rooftop battery leases?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "none",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q098_not_found",
+    "question": "What is the MFCA cooling-off period for fractional commercial timber trusts?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "none",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q099_not_found",
+    "question": "What is the MFCA annual reporting fee for autonomous drone delivery insurers?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "none",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q100_not_found",
+    "question": "What is the MFCA minimum liquidity buffer for film production completion bonds?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "none",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q101_not_found",
+    "question": "What is the MFCA maximum penalty for delayed geothermal royalty filings?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "none",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q102_not_found",
+    "question": "What is the MFCA prescribed margin for deep-sea mineral exploration letters of credit?",
+    "qtype": "not_found",
+    "gold_answer": "not found",
+    "gold_circular": null,
+    "gold_page": null,
+    "as_of": null,
+    "gold_replaced_value": null,
+    "stale_values": [],
+    "chain_id": "none",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q103_hindi",
+    "question": "सूक्ष्म उद्यम ऋण के लिए अधिकतम सीमा क्या है?",
+    "qtype": "hindi",
+    "gold_answer": "INR 40 lakh",
+    "gold_circular": "MFCA/2025/CIR/003",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "INR 25 lakh",
+    "stale_values": [
+      "INR 15 lakh",
+      "INR 25 lakh"
+    ],
+    "chain_id": "chain_01_micro_lending",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "Q104_hindi",
+    "question": "सूक्ष्म उद्यम ऋण का न्यूनतम अनुपात क्या है?",
+    "qtype": "hindi",
+    "gold_answer": "10.0%",
+    "gold_circular": "MFCA/2025/CIR/003",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "8.5%",
+    "stale_values": [
+      "7.5%",
+      "8.5%"
+    ],
+    "chain_id": "chain_01_micro_lending",
+    "degradation_tier": "hard"
+  },
+  {
+    "question_id": "Q105_hindi",
+    "question": "डिजिटल वॉलेट के लिए प्रति लेनदेन अधिकतम सीमा क्या है?",
+    "qtype": "hindi",
+    "gold_answer": "INR 75,000",
+    "gold_circular": "MFCA/2025/CIR/007",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "INR 50,000",
+    "stale_values": [
+      "INR 20,000",
+      "INR 35,000",
+      "INR 50,000"
+    ],
+    "chain_id": "chain_02_digital_wallet",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q106_hindi",
+    "question": "डिजिटल वॉलेट की मासिक सीमा क्या है?",
+    "qtype": "hindi",
+    "gold_answer": "INR 4,00,000",
+    "gold_circular": "MFCA/2025/CIR/007",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "INR 2,50,000",
+    "stale_values": [
+      "INR 1,00,000",
+      "INR 1,50,000",
+      "INR 2,50,000"
+    ],
+    "chain_id": "chain_02_digital_wallet",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q107_hindi",
+    "question": "न्यूनतम तरलता अनुपात क्या है?",
+    "qtype": "hindi",
+    "gold_answer": "110%",
+    "gold_circular": "MFCA/2025/CIR/010",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "100%",
+    "stale_values": [
+      "90%",
+      "100%"
+    ],
+    "chain_id": "chain_03_liquidity_lcr",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q108_hindi",
+    "question": "तरलता अनुपात का न्यूनतम बफर क्या है?",
+    "qtype": "hindi",
+    "gold_answer": "22%",
+    "gold_circular": "MFCA/2025/CIR/010",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "18%",
+    "stale_values": [
+      "15%",
+      "18%"
+    ],
+    "chain_id": "chain_03_liquidity_lcr",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q109_hindi",
+    "question": "विलंब जुर्माना के लिए छूट अवधि क्या है?",
+    "qtype": "hindi",
+    "gold_answer": "2 days",
+    "gold_circular": "MFCA/2024/CIR/013",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "3 days",
+    "stale_values": [
+      "5 days",
+      "3 days"
+    ],
+    "chain_id": "chain_04_filing_penalty",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q110_hindi",
+    "question": "विलंब जुर्माना का अतिरिक्त प्रतिशत क्या है?",
+    "qtype": "hindi",
+    "gold_answer": "20%",
+    "gold_circular": "MFCA/2024/CIR/013",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "15%",
+    "stale_values": [
+      "10%",
+      "15%"
+    ],
+    "chain_id": "chain_04_filing_penalty",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q111_hindi",
+    "question": "ग्रामीण शाखा में नकद रखने की अधिकतम सीमा क्या है?",
+    "qtype": "hindi",
+    "gold_answer": "INR 24 lakh",
+    "gold_circular": "MFCA/2025/CIR/017",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "INR 18 lakh",
+    "stale_values": [
+      "INR 8 lakh",
+      "INR 12 lakh",
+      "INR 18 lakh"
+    ],
+    "chain_id": "chain_05_rural_cash",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q112_hindi",
+    "question": "ग्रामीण शाखा नकद बीमा की न्यूनतम सीमा क्या है?",
+    "qtype": "hindi",
+    "gold_answer": "INR 35 lakh",
+    "gold_circular": "MFCA/2025/CIR/017",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "INR 25 lakh",
+    "stale_values": [
+      "INR 12 lakh",
+      "INR 18 lakh",
+      "INR 25 lakh"
+    ],
+    "chain_id": "chain_05_rural_cash",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q113_hindi",
+    "question": "उपभोक्ता ऋण के लिए जोखिम भार प्रतिशत क्या है?",
+    "qtype": "hindi",
+    "gold_answer": "135%",
+    "gold_circular": "MFCA/2025/CIR/020",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "120%",
+    "stale_values": [
+      "100%",
+      "120%"
+    ],
+    "chain_id": "chain_06_consumer_risk",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q114_hindi",
+    "question": "उपभोक्ता क्रेडिट कार्ड ऋण का जोखिम भार क्या है?",
+    "qtype": "hindi",
+    "gold_answer": "150%",
+    "gold_circular": "MFCA/2025/CIR/020",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "135%",
+    "stale_values": [
+      "115%",
+      "135%"
+    ],
+    "chain_id": "chain_06_consumer_risk",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q115_hindi",
+    "question": "शिकायत निवारण की अधिकतम अवधि क्या है?",
+    "qtype": "hindi",
+    "gold_answer": "7 days",
+    "gold_circular": "MFCA/2024/CIR/023",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "10 days",
+    "stale_values": [
+      "15 days",
+      "10 days"
+    ],
+    "chain_id": "chain_07_grievance_sla",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q116_hindi",
+    "question": "व्यापारी QR निपटान की अवधि क्या है?",
+    "qtype": "hindi",
+    "gold_answer": "T+0 days",
+    "gold_circular": "MFCA/2025/CIR/027",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "T+1 days",
+    "stale_values": [
+      "T+3 days",
+      "T+2 days",
+      "T+1 days"
+    ],
+    "chain_id": "chain_08_merchant_qr",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q117_hindi",
+    "question": "ग्रीन बॉन्ड के लिए न्यूनतम आवंटन अनुपात क्या है?",
+    "qtype": "hindi",
+    "gold_answer": "88%",
+    "gold_circular": "MFCA/2025/CIR/030",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "80%",
+    "stale_values": [
+      "70%",
+      "80%"
+    ],
+    "chain_id": "chain_09_green_bond",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q118_hindi",
+    "question": "प्रेषण के लिए वार्षिक अधिकतम सीमा क्या है?",
+    "qtype": "hindi",
+    "gold_answer": "USD 225,000",
+    "gold_circular": "MFCA/2025/CIR/033",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "USD 175,000",
+    "stale_values": [
+      "USD 120,000",
+      "USD 175,000"
+    ],
+    "chain_id": "chain_10_remittance",
+    "degradation_tier": "clean"
+  },
+  {
+    "question_id": "Q119_hindi",
+    "question": "सह-ऋण के लिए न्यूनतम अनुपात क्या है?",
+    "qtype": "hindi",
+    "gold_answer": "30%",
+    "gold_circular": "MFCA/2025/CIR/037",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "25%",
+    "stale_values": [
+      "15%",
+      "20%",
+      "25%"
+    ],
+    "chain_id": "chain_11_colending",
+    "degradation_tier": "medium"
+  },
+  {
+    "question_id": "Q120_hindi",
+    "question": "साइबर घटना रिपोर्टिंग की अधिकतम अवधि क्या है?",
+    "qtype": "hindi",
+    "gold_answer": "3 hours",
+    "gold_circular": "MFCA/2025/CIR/040",
+    "gold_page": 1,
+    "as_of": null,
+    "gold_replaced_value": "6 hours",
+    "stale_values": [
+      "12 hours",
+      "6 hours"
+    ],
+    "chain_id": "chain_12_cyber_incident",
+    "degradation_tier": "hard"
+  }
+]
