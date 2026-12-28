@@ -946,7 +946,7 @@
       </p>
       </div>
       <dl class="head-result">
-        <div><dd>84%</dd><dt>right on new questions, replaced rules filtered out</dt></div>
+        <div><dd>84%</dd><dt>right on 80 new questions about fictional circulars</dt></div>
         <div><dd>71%</dd><dt>right if you just take the newest match</dt></div>
         <div><dd>43%</dd><dt>right with ordinary search</dt></div>
       </dl>
@@ -964,7 +964,7 @@
       <form id="ask-form" class="ask-form" novalidate>
         <div class="field-group">
           <label for="ask-input">Your question</label>
-          <input id="ask-input" type="text" maxlength="300" placeholder="Ask in English or Hindi, e.g. wallet limit or डिजिटल वॉलेट की सीमा क्या है?">
+          <input id="ask-input" type="text" maxlength="300" placeholder="Ask in your own words or in Hindi, e.g. wallet limit or डिजिटल वॉलेट की सीमा क्या है?">
         </div>
         <div class="field-group">
           <label for="ask-date">On this date (optional)</label>
@@ -1137,7 +1137,7 @@
     <!-- 5. RESULTS ON OUR TEST -->
     <section id="headline-metrics-panel" class="section-card" aria-labelledby="metrics-heading">
       <div class="metrics-head">
-        <h2 id="metrics-heading">84% right on 80 new questions, against 43% without the in-force filter</h2>
+        <h2 id="metrics-heading">84% right on 80 new questions, against 71% for the newest match and 43% for plain search</h2>
         <p class="metrics-sub">Our third and newest test, on 24 new circulars. Patram read the pages and wrote every answer. Brackets show the 95% range.</p>
       </div>
       <div class="table-scroll">
@@ -1147,6 +1147,7 @@
           </thead>
           <tbody>
             <tr class="highlight"><td>In-force filter</td><td>83.8% <span class="ci">[74.2, 90.3]</span></td><td>4.4% <span class="ci">[1.5, 12.2]</span></td></tr>
+            <tr><td>Newest match (best of five settings)</td><td>71.2% <span class="ci">[60.5, 80.0]</span></td><td>4.4% <span class="ci">[1.5, 12.2]</span></td></tr>
             <tr><td>Plain search</td><td>42.5% <span class="ci">[32.3, 53.4]</span></td><td>55.9% <span class="ci">[44.1, 67.1]</span></td></tr>
           </tbody>
         </table>
@@ -1647,7 +1648,7 @@
           headingEl.removeAttribute("lang");
         }
         const understoodEl = document.getElementById("understood-as");
-        if ((res.language === "hi" || res.language === "hinglish") && res.understood_as) {
+        if ((res.reworded || res.language === "hi" || res.language === "hinglish") && res.understood_as) {
           understoodEl.hidden = false;
           understoodEl.textContent = "Understood as: " + res.understood_as;
         } else {
@@ -1855,6 +1856,7 @@
       const moreSamples = [
         "डिजिटल वॉलेट प्रति लेन-देन सीमा क्या है?",
         "27 अप्रैल 2022 को डिजिटल वॉलेट की सीमा क्या थी?",
+        "How much cash can a village branch keep overnight?",
         "What is the wallet limit for minors?"
       ];
       moreSamples.forEach(function (qText) {

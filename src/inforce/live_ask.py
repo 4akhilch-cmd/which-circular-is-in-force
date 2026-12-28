@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import re
+from collections import Counter
 from dataclasses import dataclass
 from datetime import date
 from functools import lru_cache
@@ -14,6 +15,7 @@ from inforce.answer.base import extract_as_of_date
 from inforce.answer.extractive import ExtractiveBaselineAnswerer
 from inforce.eval.demo_export import clean_page_read
 from inforce.eval.runner import _read_pages_from_cache
+from inforce.everyday import as_rule_question, period_end, rule_names, subject_text
 from inforce.hindi import to_english_query
 from inforce.links.chain import SupersessionChain
 from inforce.models import AnswerResult
@@ -23,30 +25,60 @@ from inforce.retrieve.retriever import CircularRetriever
 
 _ISO_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 _FENCE_RE = re.compile(r"```[a-zA-Z]*\s*|\s*```")
+_ONE_VALUE_RE = re.compile(r"\b\d[\d.]*(?: (?:hours?|days?|months?)\b|%)")
 _REPLACED_WITHOUT_VALUE_RE = re.compile(r"\s*\(replaced [^)\d]*\)$")
 
+_HINDI_SUBJECTS = {
+    "ब्याज": "interest", "byaj": "interest", "interest": "interest", "नाबालिग": "minors", "nabalig": "minors",
+    "minor": "minors", "वरिष्ठ": "senior", "senior": "senior", "छात्र": "student", "student": "student",
+}
 _WORD_RE = re.compile(r"[a-z]{3,}")
 # Words that shape a question but say nothing about its subject.
 _QUESTION_WORDS = frozenset(
     """
     about accounts according all allowed amount and any apply applicable are ask authority before
     borrower can cap change changed changes circular circulars could current currently date
-    day did does each for force from full get give given had has have how into its latest let limit loan loans
+    did does each for force from full get give given had has have how into its latest let limit
     many max maximum may mean min minimum much must need new newest now old older one per please present previous
     ratio regulator replaced required requirement rule rules say send set should show some tell than that the
     their them then there these they this today under until used using value was were what when where which who
     will with would you your rupees inr rate percent percentage number
-    keep hold holds held send store money amounts people person someone customer customers bank banks user users
-    allow permitted possible right upto more less than only time times long often happens happen know want
+    mfca keep hold holds held send store money amounts people person someone customer customers bank banks user users
+    allow permitted possible right upto more less than only tell find pay times long often happens happen know want
     new latest updated update revised revision standard fixed level ceiling cap mandatory compulsory
     """.split()
 )
 
 
-def missing_subject_words(question: str, page_text: str) -> list[str]:
-    """List the question's subject words that the cited page never mentions."""
-    stems = {word[:5] for word in _WORD_RE.findall(page_text.lower())}
-    words = dict.fromkeys(_WORD_RE.findall(question.lower()))
+def _stems(text: str) -> set[str]:
+    return {word[:5] for word in _WORD_RE.findall(subject_text(text))}
+
+
+def _common_stems(texts: list[str]) -> frozenset[str]:
+    """Words printed on a third of the pages or more."""
+    counts = Counter(stem for text in texts for stem in _stems(text))
+    return frozenset(stem for stem, count in counts.items() if count >= len(texts) / 3)
+
+
+def _own_lines(text: str, common: frozenset[str]) -> str:
+    """Drop headings and paragraphs that repeat on most pages: they say nothing about this one."""
+    kept = []
+    for line in text.splitlines():
+        stems = _stems(line)
+        allowed = 0.7 if len(stems) >= 12 else 1.0
+        if rule_names([line]) or len(stems & common) < allowed * len(stems):
+            kept.append(line)
+    return "\n".join(kept)
+
+
+def missing_subject_words(question: str, page_text: str, common: frozenset[str] = frozenset()) -> list[str]:
+    """List the question's subject words that the cited page never mentions, standard wording aside."""
+    stems = _stems(_own_lines(page_text, common))
+    if "lendi" in stems:
+        stems |= {"loan", "loans"}
+    if "filin" in stems:
+        stems.add("retur")
+    words = dict.fromkeys(_WORD_RE.findall(subject_text(question)))
     return [word for word in words if word not in _QUESTION_WORDS and word[:5] not in stems]
 
 
@@ -60,7 +92,9 @@ def _answer_without_note(res: AnswerResult) -> str:
     text = _clean_inline(res.answer)
     note = _clean_inline(res.uncertainty_note)
     text = text.replace(f" ({note})", "") if note else text
-    return _REPLACED_WITHOUT_VALUE_RE.sub("", text)
+    text = _REPLACED_WITHOUT_VALUE_RE.sub("", text)
+    values = _ONE_VALUE_RE.findall(text) if len(text) > 60 else []
+    return values[0] if len(values) == 1 else text
 
 
 def _display_status(raw_status: str | None) -> str:
@@ -80,6 +114,8 @@ class _LiveRuntime:
     pages_by_cno: dict[str, list[PageInput]]
     retriever: CircularRetriever
     answerer: ExtractiveBaselineAnswerer
+    names: list[str]
+    common: frozenset[str]
 
 
 def _default_repo_root() -> Path:
@@ -107,6 +143,8 @@ def _load_runtime(repo_root_str: str) -> _LiveRuntime:
         pages_by_cno=pages_by_cno,
         retriever=retriever,
         answerer=answerer,
+        names=rule_names(page.text for page in all_pages),
+        common=_common_stems([page.text for page in all_pages]),
     )
 
 
@@ -132,7 +170,7 @@ def _validate_inputs(question: str, as_of: str | None) -> tuple[str, str, str, d
 
     english_q, language = to_english_query(clean_q)
     if parsed_date is None:
-        parsed_date = extract_as_of_date(english_q)
+        parsed_date = extract_as_of_date(english_q) or period_end(english_q)
 
     return clean_q, english_q, language, parsed_date
 
@@ -164,17 +202,19 @@ def _format_answer_block(
 
 
 def _refuse_if_off_topic(
-    res: AnswerResult, question: str, store: CacheStore, language: str
+    res: AnswerResult, question: str, rt: _LiveRuntime, language: str, original: str
 ) -> tuple[AnswerResult, list[str]]:
     """Turn an answer into "not found" when its page never mentions what was asked about.
 
-    The word check runs on English questions only: translated Hindi leaves too many stray words.
+    Translated Hindi leaves too many stray words for the full check, so it looks for a few common subjects.
     """
     if res.is_not_found or not res.citations:
         return res, []
-    page = store.get("patram_markdown", res.citations[0].page_id)
+    page = rt.store.get("patram_markdown", res.citations[0].page_id)
     page_text = f"{res.evidence} {page.text if page else ''}"
-    missing = missing_subject_words(question, page_text) if language == "en" else []
+    if language != "en":
+        question = " ".join(english for hindi, english in _HINDI_SUBJECTS.items() if hindi in original.lower())
+    missing = missing_subject_words(question, page_text, rt.common)
     if not missing and any(ch.isdigit() for ch in res.answer):
         return res, []
     return AnswerResult(answer="not found", is_not_found=True), missing
@@ -190,6 +230,8 @@ def ask_live(
     clean_q, english_q, language, as_of_date = _validate_inputs(question, as_of)
     root = Path(repo_root).resolve() if repo_root is not None else _default_repo_root()
     rt = _load_runtime(str(root))
+    asked = as_rule_question(english_q, rt.names) if language == "en" else None
+    english_q = asked or english_q
 
     hits_plain = rt.retriever.search(
         query=english_q,
@@ -221,8 +263,8 @@ def ask_live(
         page_quality=None,
     )
 
-    res_plain, _ = _refuse_if_off_topic(res_plain, english_q, rt.store, language)
-    res_inforce, missing_words = _refuse_if_off_topic(res_inforce, english_q, rt.store, language)
+    res_plain, _ = _refuse_if_off_topic(res_plain, english_q, rt, language, clean_q)
+    res_inforce, missing_words = _refuse_if_off_topic(res_inforce, english_q, rt, language, clean_q)
 
     primary_cit = (
         res_inforce.citations[0]
@@ -252,6 +294,7 @@ def ask_live(
         "question": clean_q,
         "understood_as": english_q,
         "language": language,
+        "reworded": asked is not None,
         "as_of": as_of_date.isoformat() if as_of_date else None,
         "plain": _format_answer_block(res_plain, rt.chain, as_of_date, include_replaced=False),
         "inforce": _format_answer_block(res_inforce, rt.chain, as_of_date, include_replaced=True),

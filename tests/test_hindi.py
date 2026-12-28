@@ -339,7 +339,8 @@ def test_english_questions_unchanged(question: str) -> None:
 
     res = ask_live(question)
     assert res["language"] == "en"
-    assert res["understood_as"] == question.strip()
+    # An English question is never translated; it may only be reworded with a rule name from the page.
+    assert res["reworded"] or res["understood_as"] == question.strip()
 
 
 def test_hindi_not_found_out_of_domain() -> None:
@@ -351,7 +352,7 @@ def test_hindi_not_found_out_of_domain() -> None:
 
 def test_demo_html_hindi_ui_elements() -> None:
     html = (REPO_ROOT / "demo" / "index.html").read_text(encoding="utf-8")
-    assert "Ask in English or Hindi" in html
+    assert "Ask in your own words or in Hindi" in html
     assert "Understood as: " in html
     assert 'lang = "hi"' in html or 'lang="hi"' in html
     assert "डिजिटल वॉलेट प्रति लेन-देन सीमा क्या है?" in html
