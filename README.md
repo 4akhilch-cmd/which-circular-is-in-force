@@ -139,7 +139,7 @@ python eval.py
 
 This recomputes every table above from the saved Patram, Tesseract and Docling outputs in `cache/`. The benchmark's own questions and pages are not included, because its dataset page states no licence. For that reason ANLS is averaged from saved per-question scores, while page finding and citations are recomputed from the saved page lists.
 
-To run the whole benchmark again from the page images, use `scripts/kaggle_mmlongbench.py` on a Kaggle T4 x2 machine (a little over two hours).
+To run the whole benchmark again from the page images, run `pip install transformers==4.57.6 pypdfium2 pytesseract`, then `scripts/kaggle_mmlongbench.py`, on a Kaggle T4 x2 machine (a little over two hours). Newer versions of `transformers` could not load Patram 1.5 when we tried.
 
 ## Try your own documents
 
