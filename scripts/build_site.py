@@ -154,11 +154,11 @@ def build_site(
     cache_dst.parent.mkdir(parents=True, exist_ok=True)
     shutil.copy2(root / "cache" / "recorded_cache.json", cache_dst)
 
-    # 5. synth_corpus/corpus.json
-    corpus_src = root / "synth_corpus" / "corpus.json"
-    corpus_dst = target / "synth_corpus" / "corpus.json"
-    corpus_dst.parent.mkdir(parents=True, exist_ok=True)
-    shutil.copy2(corpus_src, corpus_dst)
+    # 5. synth_corpus: the circular list, and the questions Patram's recorded answers belong to
+    corpus_dst = target / "synth_corpus"
+    corpus_dst.mkdir(parents=True, exist_ok=True)
+    for name in ("corpus.json", "questions.json"):
+        shutil.copy2(root / "synth_corpus" / name, corpus_dst / name)
 
     # 6. requirements.txt (pillow only)
     (target / "requirements.txt").write_text("pillow\n", encoding="utf-8")

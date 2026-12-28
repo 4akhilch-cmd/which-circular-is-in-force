@@ -90,6 +90,19 @@ def as_rule_question(question: str, names: list[str]) -> str | None:
     return f"What changed for the {name}?" if _CHANGED_RE.search(question) else f"What is the {name}?"
 
 
+def closest_names(question: str, names: list[str], limit: int = 3) -> list[str]:
+    """Rules that share the most subject words with the question, in page order."""
+    words = [w for w in dict.fromkeys(_WORD_RE.findall(subject_text(question))) if w not in _IGNORED and w not in _HINTS]
+    scored = []
+    for name in names:
+        parts = re.findall(r"[a-z]{3,}", name.lower())
+        shared = sum(any(part.startswith((word[: max(4, len(word) - 2)], *_SAME_AS.get(word, ()))) for part in parts) for word in words)
+        if shared:
+            scored.append((shared, name))
+    best = max((shared for shared, _ in scored), default=0)
+    return [name for shared, name in scored if shared == best][:limit]
+
+
 def period_end(question: str) -> date | None:
     """Read "in 2022" or "in March 2022" as the last day of that period."""
     match = _PERIOD_RE.search(question)

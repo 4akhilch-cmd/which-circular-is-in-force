@@ -300,6 +300,14 @@
       overflow-wrap: anywhere;
     }
     .understood-as[hidden] { display: none; }
+
+    .patram-own { margin-top: 0.75rem; padding: 0.6rem 0.8rem; border-radius: 8px; border: 1px solid var(--ok-border); background: var(--card-inner); }
+    .patram-own[hidden], .nearby-rules[hidden] { display: none; }
+    .patram-own p { margin: 0; }
+    .patram-own-label { font-size: 0.875rem; font-weight: 700; color: var(--ok-ink); }
+    .patram-own-answer { font-size: 1.15rem; font-weight: 700; }
+    .patram-own-note { font-size: 0.875rem; color: var(--muted); }
+    .nearby-rules { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: 0.65rem; }
     .expected-answer {
       margin: 0.3rem 0 0;
       font-size: 1rem;
@@ -973,12 +981,13 @@
         <button id="ask-btn" class="btn btn-primary" type="submit">Ask</button>
       </form>
       <p id="ask-status" class="ask-status" role="status" aria-live="polite" hidden></p>
+      <div id="nearby-rules" class="nearby-rules" hidden></div>
       <div class="sample-block">
         <p class="sample-label">Try a sample question:</p>
         <div id="sample-questions" class="sample-row"></div>
       </div>
       <p class="metrics-sub" style="margin-top:0.65rem;">
-        Searches 40 fictional circulars that Patram 1.5 has read. To run without a GPU, this page picks the answer with a simple rule. That rule got 45% of our 80 new questions right; with Patram writing the answers it was 84% (see results below).
+        Searches 40 fictional circulars that Patram 1.5 has read. To run without a GPU, this page picks the answer with a simple rule. That rule got 45% of our 80 new questions right; with Patram writing the answers it was 84% (see results below). Under it you also see what Patram itself answered, when we have recorded that question on a GPU.
       </p>
     </section>
 
@@ -1017,6 +1026,11 @@
           <div id="ours-cit" class="citation-line"></div>
           <div id="ours-replaced" class="citation-line" hidden></div>
           <p id="ours-ev" class="source-sentence"></p>
+          <div id="patram-own" class="patram-own" hidden>
+            <p class="patram-own-label">Patram 1.5’s own answer</p>
+            <p id="patram-own-answer" class="patram-own-answer"></p>
+            <p id="patram-own-note" class="patram-own-note"></p>
+          </div>
           <p id="ours-error" class="error-callout" hidden></p>
         </article>
       </div>
@@ -1544,6 +1558,8 @@
         const understoodEl = document.getElementById("understood-as");
         understoodEl.hidden = true;
         understoodEl.textContent = "";
+        renderPatramOwn(null);
+        renderNearby([]);
         setExpectedAnswer(ex.gold_answer);
         document.getElementById("q-type-pill").textContent = humanQtype(ex.qtype);
         document.getElementById("q-asof-pill").textContent = ex.as_of ? "As of " + ex.as_of : "As of latest";
@@ -1639,7 +1655,35 @@
         el.classList.toggle("long", el.textContent.length > 60);
       }
 
+      function renderPatramOwn(own) {
+        document.getElementById("patram-own").hidden = !own;
+        if (!own) return;
+        document.getElementById("patram-own-answer").textContent = own.answer;
+        document.getElementById("patram-own-note").textContent =
+          (own.document ? "[" + own.document + ", p. " + own.page + "] " : "") +
+          "Recorded on a GPU from the page image, for the question “" + own.asked + "”";
+      }
+
+      function renderNearby(names) {
+        const box = document.getElementById("nearby-rules");
+        box.hidden = !names.length;
+        box.textContent = names.length ? "The circulars do cover: " : "";
+        names.forEach(function (name) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "sample-chip";
+          btn.textContent = name;
+          btn.addEventListener("click", function () {
+            askInput.value = "What is the " + name + "?";
+            submitLiveQuestion(askInput.value, askDate.value);
+          });
+          box.appendChild(btn);
+        });
+      }
+
       function renderLiveResult(res) {
+        renderPatramOwn(res.patram);
+        renderNearby(res.nearby || []);
         const headingEl = document.getElementById("worked-heading");
         headingEl.textContent = res.question || "";
         if (res.language === "hi") {

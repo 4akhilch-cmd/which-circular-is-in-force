@@ -12,12 +12,14 @@ from pathlib import Path
 from typing import Any
 
 from inforce.answer.base import extract_as_of_date
+from inforce.answer.stepped import fix_rupee_misread
 from inforce.answer.extractive import ExtractiveBaselineAnswerer
 from inforce.eval.demo_export import clean_page_read
 from inforce.eval.runner import _read_pages_from_cache
-from inforce.everyday import as_rule_question, period_end, rule_names, subject_text
+from inforce.everyday import as_rule_question, closest_names, period_end, rule_names, subject_text
 from inforce.hindi import to_english_query
 from inforce.links.chain import SupersessionChain
+from inforce.live_patram import RecordedPatram
 from inforce.models import AnswerResult
 from inforce.readers.cached import CachedReader, CacheStore
 from inforce.retrieve.chunkers import PageInput, get_chunker
@@ -93,7 +95,7 @@ def _clean_inline(text: str) -> str:
 
 def _answer_without_note(res: AnswerResult) -> str:
     """Return the answer alone; the uncertainty note is sent as its own flag."""
-    text = _clean_inline(res.answer)
+    text = fix_rupee_misread(_clean_inline(res.answer))
     note = _clean_inline(res.uncertainty_note)
     text = text.replace(f" ({note})", "") if note else text
     text = _REPLACED_WITHOUT_VALUE_RE.sub("", text)
@@ -120,10 +122,20 @@ class _LiveRuntime:
     answerer: ExtractiveBaselineAnswerer
     names: list[str]
     common: frozenset[str]
+    patram: RecordedPatram
 
 
 def _default_repo_root() -> Path:
     return Path(__file__).resolve().parents[2]
+
+
+def _evidence(
+    question: str, retriever: CircularRetriever, answerer: ExtractiveBaselineAnswerer, chain: SupersessionChain, pages: dict[str, list[PageInput]]
+) -> str:
+    """The line the simple rule quotes for a recorded question, which names the rule it is about."""
+    asked, as_of = to_english_query(question)[0], extract_as_of_date(question)
+    hits = retriever.search(query=asked, top_k=5, as_of=as_of, filter_superseded=True)
+    return answerer.answer(question=asked, hits=hits, chain=chain, as_of=as_of, pages_by_circular=pages).evidence
 
 
 @lru_cache(maxsize=4)
@@ -141,6 +153,9 @@ def _load_runtime(repo_root_str: str) -> _LiveRuntime:
     chunks = get_chunker("page").chunk(all_pages)
     retriever = CircularRetriever(chunks=chunks, chain=chain)
     answerer = ExtractiveBaselineAnswerer()
+    patram = RecordedPatram(store, chain, pages_by_cno, retriever)
+    questions = json.loads((corpus_dir / "questions.json").read_text(encoding="utf-8"))
+    patram.learn((q["question"], _evidence(q["question"], retriever, answerer, chain, pages_by_cno)) for q in questions)
     return _LiveRuntime(
         store=store,
         chain=chain,
@@ -148,6 +163,7 @@ def _load_runtime(repo_root_str: str) -> _LiveRuntime:
         retriever=retriever,
         answerer=answerer,
         names=rule_names(page.text for page in all_pages),
+        patram=patram,
         common=_common_stems([page.text for page in all_pages]),
     )
 
@@ -307,6 +323,8 @@ def ask_live(
         "plain": _format_answer_block(res_plain, rt.chain, as_of_date, include_replaced=False),
         "inforce": _format_answer_block(res_inforce, rt.chain, as_of_date, include_replaced=True),
         "missing_words": missing_words,
+        "patram": rt.patram.answer(clean_q, res_inforce, as_of_date),
+        "nearby": closest_names(english_q, rt.names) if res_inforce.is_not_found else [],
         "chain": chain_items,
         "page_image": page_image,
         "patram_text": clean_page_read(patram_pt.text) if patram_pt else "",

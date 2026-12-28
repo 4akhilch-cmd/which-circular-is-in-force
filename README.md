@@ -170,7 +170,7 @@ There is also `inforce clause`, for amendments that change a single paragraph fr
 ## Where it still fails
 
 - **About one answer in six is wrong on new questions.** "What changed?" is weakest (11 of 16 right on the third test), then Hindi (9 of 12).
-- **The simple answer step does not transfer.** It got 39.0% on the second test and about 3% to 6% on MMLongBench-Doc. The live demo uses it, on the first test's circulars.
+- **The simple answer step does not transfer.** It got 39.0% on the second test and about 3% to 6% on MMLongBench-Doc. The live demo uses it, on the first test's circulars. Under that answer it also shows what Patram itself said, replayed from its recorded replies to that test's 120 questions (95.8% right there, but the step was written after seeing that test). A question about a rule or date we did not record gets the simple answer only.
 - **An amendment that changes part of a circular.** Both circulars stay in force, so search can pick the older one. On the third test Patram read the 2026 change correctly (6 months, 5%), but two answers quoted the 2023 circular it changed (9 months, 8%). `inforce clause` handles such changes for RBI-style paragraphs; it is not joined to question answering yet.
 - **Refusing in the live demo.** It checks every subject word of an English question. For Hindi it only knows a few common ones, such as interest, minors and home loans, so other Hindi questions the circulars never cover can still get an answer.
 - **Misread currency.** Patram sometimes reads "INR" as "RIR". The demo includes one of these, labelled.

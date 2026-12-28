@@ -11,6 +11,7 @@ from typing import Any
 
 import pytest
 
+from inforce.answer.stepped import fix_rupee_misread
 from inforce.eval.demo_export import _clean_text
 from inforce.eval.runner import run_eval_matrix
 from inforce.live_ask import ask_live
@@ -78,8 +79,8 @@ def test_ask_live_matches_eval_showcase_for_five_questions() -> None:
     for (q, _off_hits, off_res), (_, _on_hits, on_res) in paired[:8]:
         live = ask_live(q.question)
         assert live["question"] == q.question.strip()
-        assert live["plain"]["answer"] == _clean_text(off_res.answer)
-        assert live["inforce"]["answer"] == _clean_text(on_res.answer)
+        assert live["plain"]["answer"] == fix_rupee_misread(_clean_text(off_res.answer))
+        assert live["inforce"]["answer"] == fix_rupee_misread(_clean_text(on_res.answer))
         assert live["plain"]["not_found"] is off_res.is_not_found
         assert live["inforce"]["not_found"] is on_res.is_not_found
 

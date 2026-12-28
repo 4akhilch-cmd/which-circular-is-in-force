@@ -65,9 +65,14 @@ def build_step_prompt(question: str, chunk: Chunk, compare: bool) -> str:
     return "\n\n".join(lines)
 
 
+def fix_rupee_misread(text: str) -> str:
+    """Patram sometimes reads INR before a number as "RIR" or "₹R"."""
+    return _RUPEE_MISREAD_RE.sub("INR", text)
+
+
 def clean_step_answer(raw: str) -> str | None:
     """Drop citations, fix a misread INR before a number, and turn a miss into None."""
-    text = _RUPEE_MISREAD_RE.sub("INR", _CITATION_RE.sub("", raw)).strip()
+    text = fix_rupee_misread(_CITATION_RE.sub("", raw)).strip()
     return None if not text or _MISSING_RE.search(text) else text
 
 
